@@ -27,7 +27,13 @@
    "model_pick": "a",
    "model_prob": 0.571,
    "kickoff": "2026-11-26T18:00:00+00:00",
-   "id": 0
+   "id": 0,
+   "actual": {
+    "a": 25.3,
+    "b": 9.24
+   },
+   "result": "a",
+   "crowd": {}
   },
   {
    "position": "QB",
@@ -54,7 +60,13 @@
    "model_pick": "a",
    "model_prob": 0.572,
    "kickoff": "2026-11-26T01:00:00+00:00",
-   "id": 1
+   "id": 1,
+   "actual": {
+    "a": 8.62,
+    "b": 20.16
+   },
+   "result": "b",
+   "crowd": {}
   },
   {
    "position": "RB",
@@ -81,7 +93,13 @@
    "model_pick": "b",
    "model_prob": 0.57,
    "kickoff": "2026-11-26T21:30:00+00:00",
-   "id": 2
+   "id": 2,
+   "actual": {
+    "a": 4.0,
+    "b": 33.3
+   },
+   "result": "b",
+   "crowd": {}
   },
   {
    "position": "RB",
@@ -108,7 +126,13 @@
    "model_pick": "b",
    "model_prob": 0.568,
    "kickoff": "2026-11-27T20:00:00+00:00",
-   "id": 3
+   "id": 3,
+   "actual": {
+    "a": 5.6,
+    "b": 44.0
+   },
+   "result": "b",
+   "crowd": {}
   },
   {
    "position": "RB",
@@ -135,7 +159,13 @@
    "model_pick": "a",
    "model_prob": 0.577,
    "kickoff": "2026-11-26T01:00:00+00:00",
-   "id": 4
+   "id": 4,
+   "actual": {
+    "a": 16.5,
+    "b": 11.9
+   },
+   "result": "a",
+   "crowd": {}
   },
   {
    "position": "WR",
@@ -162,7 +192,13 @@
    "model_pick": "a",
    "model_prob": 0.57,
    "kickoff": "2026-11-29T18:00:00+00:00",
-   "id": 5
+   "id": 5,
+   "actual": {
+    "a": 15.4,
+    "b": 22.1
+   },
+   "result": "b",
+   "crowd": {}
   },
   {
    "position": "WR",
@@ -189,7 +225,13 @@
    "model_pick": "b",
    "model_prob": 0.569,
    "kickoff": "2026-11-26T21:30:00+00:00",
-   "id": 6
+   "id": 6,
+   "actual": {
+    "a": 16.8,
+    "b": 43.0
+   },
+   "result": "b",
+   "crowd": {}
   },
   {
    "position": "WR",
@@ -216,7 +258,13 @@
    "model_pick": "a",
    "model_prob": 0.569,
    "kickoff": "2026-11-29T18:00:00+00:00",
-   "id": 7
+   "id": 7,
+   "actual": {
+    "a": null,
+    "b": null
+   },
+   "result": null,
+   "crowd": {}
   },
   {
    "position": "TE",
@@ -243,7 +291,13 @@
    "model_pick": "a",
    "model_prob": 0.57,
    "kickoff": "2026-11-27T20:00:00+00:00",
-   "id": 8
+   "id": 8,
+   "actual": {
+    "a": 1.1,
+    "b": 10.8
+   },
+   "result": "b",
+   "crowd": {}
   },
   {
    "position": "TE",
@@ -270,7 +324,13 @@
    "model_pick": "a",
    "model_prob": 0.569,
    "kickoff": "2026-11-27T01:20:00+00:00",
-   "id": 9
+   "id": 9,
+   "actual": {
+    "a": 11.1,
+    "b": 3.3
+   },
+   "result": "a",
+   "crowd": {}
   }
  ],
  "ou": [
@@ -289,7 +349,10 @@
    "model_pick": "under",
    "model_prob": 0.604,
    "kickoff": "2026-11-26T18:00:00+00:00",
-   "id": 0
+   "id": 0,
+   "actual": 48.2,
+   "result": "over",
+   "crowd": {}
   },
   {
    "player": {
@@ -306,7 +369,10 @@
    "model_pick": "under",
    "model_prob": 0.654,
    "kickoff": "2026-11-29T18:00:00+00:00",
-   "id": 1
+   "id": 1,
+   "actual": 19.14,
+   "result": "under",
+   "crowd": {}
   },
   {
    "player": {
@@ -323,7 +389,10 @@
    "model_pick": "over",
    "model_prob": 0.558,
    "kickoff": "2026-11-29T21:25:00+00:00",
-   "id": 2
+   "id": 2,
+   "actual": 7.1,
+   "result": "under",
+   "crowd": {}
   },
   {
    "player": {
@@ -340,7 +409,10 @@
    "model_pick": "under",
    "model_prob": 0.554,
    "kickoff": "2026-11-27T01:20:00+00:00",
-   "id": 3
+   "id": 3,
+   "actual": 3.54,
+   "result": "under",
+   "crowd": {}
   },
   {
    "player": {
@@ -357,7 +429,10 @@
    "model_pick": "under",
    "model_prob": 0.662,
    "kickoff": "2026-11-29T21:25:00+00:00",
-   "id": 4
+   "id": 4,
+   "actual": 26.8,
+   "result": "over",
+   "crowd": {}
   },
   {
    "player": {
@@ -374,7 +449,10 @@
    "model_pick": "under",
    "model_prob": 0.588,
    "kickoff": "2026-11-29T18:00:00+00:00",
-   "id": 5
+   "id": 5,
+   "actual": 24.54,
+   "result": "over",
+   "crowd": {}
   },
   {
    "player": {
@@ -391,7 +469,10 @@
    "model_pick": "over",
    "model_prob": 0.617,
    "kickoff": "2026-11-30T01:20:00+00:00",
-   "id": 6
+   "id": 6,
+   "actual": 17.4,
+   "result": "over",
+   "crowd": {}
   },
   {
    "player": {
@@ -408,7 +489,10 @@
    "model_pick": "over",
    "model_prob": 0.608,
    "kickoff": "2026-11-29T18:00:00+00:00",
-   "id": 7
+   "id": 7,
+   "actual": 24.42,
+   "result": "over",
+   "crowd": {}
   },
   {
    "player": {
@@ -425,7 +509,10 @@
    "model_pick": "over",
    "model_prob": 0.579,
    "kickoff": "2026-11-27T20:00:00+00:00",
-   "id": 8
+   "id": 8,
+   "actual": 1.46,
+   "result": "under",
+   "crowd": {}
   },
   {
    "player": {
@@ -442,8 +529,20 @@
    "model_pick": "over",
    "model_prob": 0.617,
    "kickoff": "2026-11-29T18:00:00+00:00",
-   "id": 9
+   "id": 9,
+   "actual": 14.44,
+   "result": "over",
+   "crowd": {}
   }
  ],
- "graded": false
+ "graded": true,
+ "model_score": {
+  "h2h": 6,
+  "ou": 5
+ },
+ "crowd_score": {
+  "h2h": 0,
+  "ou": 0
+ },
+ "players": []
 }

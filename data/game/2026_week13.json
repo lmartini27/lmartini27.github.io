@@ -1,0 +1,449 @@
+{
+ "season": 2026,
+ "week": 13,
+ "h2h": [
+  {
+   "position": "QB",
+   "a": {
+    "player_id": "00-0036264",
+    "name": "Jordan Love",
+    "position": "QB",
+    "team": "GB",
+    "opponent": "NO",
+    "projection": 16.62,
+    "low": 6.6,
+    "high": 26.6
+   },
+   "b": {
+    "player_id": "00-0036355",
+    "name": "Justin Herbert",
+    "position": "QB",
+    "team": "LAC",
+    "opponent": "TB",
+    "projection": 13.15,
+    "low": 4.4,
+    "high": 27.0
+   },
+   "model_pick": "a",
+   "model_prob": 0.567,
+   "kickoff": "2026-12-06T18:00:00+00:00",
+   "id": 0
+  },
+  {
+   "position": "QB",
+   "a": {
+    "player_id": "00-0033873",
+    "name": "Patrick Mahomes",
+    "position": "QB",
+    "team": "KC",
+    "opponent": "LA",
+    "projection": 18.15,
+    "low": 7.4,
+    "high": 28.6
+   },
+   "b": {
+    "player_id": "00-0040676",
+    "name": "Cam Ward",
+    "position": "QB",
+    "team": "TEN",
+    "opponent": "WAS",
+    "projection": 15.8,
+    "low": 6.0,
+    "high": 26.3
+   },
+   "model_pick": "a",
+   "model_prob": 0.566,
+   "kickoff": "2026-12-04T01:15:00+00:00",
+   "id": 1
+  },
+  {
+   "position": "RB",
+   "a": {
+    "player_id": "00-0036997",
+    "name": "Javonte Williams",
+    "position": "RB",
+    "team": "DAL",
+    "opponent": "SEA",
+    "projection": 16.68,
+    "low": 5.8,
+    "high": 31.3
+   },
+   "b": {
+    "player_id": "00-0038542",
+    "name": "Bijan Robinson",
+    "position": "RB",
+    "team": "ATL",
+    "opponent": "DET",
+    "projection": 19.48,
+    "low": 7.3,
+    "high": 36.6
+   },
+   "model_pick": "b",
+   "model_prob": 0.571,
+   "kickoff": "2026-12-06T18:00:00+00:00",
+   "id": 2
+  },
+  {
+   "position": "RB",
+   "a": {
+    "player_id": "00-0040784",
+    "name": "Quinshon Judkins",
+    "position": "RB",
+    "team": "CLE",
+    "opponent": "CIN",
+    "projection": 9.26,
+    "low": 2.6,
+    "high": 20.9
+   },
+   "b": {
+    "player_id": "00-0036875",
+    "name": "Rhamondre Stevenson",
+    "position": "RB",
+    "team": "NE",
+    "opponent": "BUF",
+    "projection": 11.39,
+    "low": 3.8,
+    "high": 23.0
+   },
+   "model_pick": "b",
+   "model_prob": 0.568,
+   "kickoff": "2026-12-06T18:00:00+00:00",
+   "id": 3
+  },
+  {
+   "position": "RB",
+   "a": {
+    "player_id": "00-0040719",
+    "name": "Bhayshul Tuten",
+    "position": "RB",
+    "team": "JAX",
+    "opponent": "CHI",
+    "projection": 11.22,
+    "low": 3.5,
+    "high": 22.3
+   },
+   "b": {
+    "player_id": "00-0037840",
+    "name": "Kyren Williams",
+    "position": "RB",
+    "team": "LA",
+    "opponent": "KC",
+    "projection": 13.46,
+    "low": 4.4,
+    "high": 26.6
+   },
+   "model_pick": "b",
+   "model_prob": 0.574,
+   "kickoff": "2026-12-04T01:15:00+00:00",
+   "id": 4
+  },
+  {
+   "position": "WR",
+   "a": {
+    "player_id": "00-0038124",
+    "name": "Christian Watson",
+    "position": "WR",
+    "team": "GB",
+    "opponent": "NO",
+    "projection": 11.8,
+    "low": 3.3,
+    "high": 24.0
+   },
+   "b": {
+    "player_id": "00-0037247",
+    "name": "George Pickens",
+    "position": "WR",
+    "team": "DAL",
+    "opponent": "SEA",
+    "projection": 13.98,
+    "low": 4.0,
+    "high": 29.6
+   },
+   "model_pick": "b",
+   "model_prob": 0.57,
+   "kickoff": "2026-12-06T18:00:00+00:00",
+   "id": 5
+  },
+  {
+   "position": "WR",
+   "a": {
+    "player_id": "00-0038606",
+    "name": "Parker Washington",
+    "position": "WR",
+    "team": "JAX",
+    "opponent": "CHI",
+    "projection": 13.53,
+    "low": 3.6,
+    "high": 27.3
+   },
+   "b": {
+    "player_id": "00-0037240",
+    "name": "Jameson Williams",
+    "position": "WR",
+    "team": "DET",
+    "opponent": "ATL",
+    "projection": 10.66,
+    "low": 3.1,
+    "high": 22.9
+   },
+   "model_pick": "a",
+   "model_prob": 0.575,
+   "kickoff": "2026-12-06T18:00:00+00:00",
+   "id": 6
+  },
+  {
+   "position": "WR",
+   "a": {
+    "player_id": "00-0037238",
+    "name": "Drake London",
+    "position": "WR",
+    "team": "ATL",
+    "opponent": "DET",
+    "projection": 12.76,
+    "low": 3.6,
+    "high": 26.8
+   },
+   "b": {
+    "player_id": "00-0031408",
+    "name": "Mike Evans",
+    "position": "WR",
+    "team": "SF",
+    "opponent": "NYG",
+    "projection": 10.51,
+    "low": 2.6,
+    "high": 22.4
+   },
+   "model_pick": "a",
+   "model_prob": 0.573,
+   "kickoff": "2026-12-06T18:00:00+00:00",
+   "id": 7
+  },
+  {
+   "position": "TE",
+   "a": {
+    "player_id": "00-0038996",
+    "name": "Tucker Kraft",
+    "position": "TE",
+    "team": "GB",
+    "opponent": "NO",
+    "projection": 7.83,
+    "low": 2.1,
+    "high": 17.8
+   },
+   "b": {
+    "player_id": "00-0037838",
+    "name": "Isaiah Likely",
+    "position": "TE",
+    "team": "NYG",
+    "opponent": "SF",
+    "projection": 10.12,
+    "low": 2.5,
+    "high": 20.3
+   },
+   "model_pick": "b",
+   "model_prob": 0.57,
+   "kickoff": "2026-12-06T18:00:00+00:00",
+   "id": 8
+  },
+  {
+   "position": "TE",
+   "a": {
+    "player_id": "00-0034829",
+    "name": "Mike Gesicki",
+    "position": "TE",
+    "team": "CIN",
+    "opponent": "CLE",
+    "projection": 5.79,
+    "low": 1.3,
+    "high": 13.3
+   },
+   "b": {
+    "player_id": "00-0033090",
+    "name": "Hunter Henry",
+    "position": "TE",
+    "team": "NE",
+    "opponent": "BUF",
+    "projection": 6.98,
+    "low": 1.9,
+    "high": 15.9
+   },
+   "model_pick": "b",
+   "model_prob": 0.568,
+   "kickoff": "2026-12-06T18:00:00+00:00",
+   "id": 9
+  }
+ ],
+ "ou": [
+  {
+   "player": {
+    "player_id": "00-0039139",
+    "name": "Jahmyr Gibbs",
+    "position": "RB",
+    "team": "DET",
+    "opponent": "ATL",
+    "projection": 24.48,
+    "low": 9.5,
+    "high": 43.7
+   },
+   "line": 27.5,
+   "model_pick": "under",
+   "model_prob": 0.562,
+   "kickoff": "2026-12-06T18:00:00+00:00",
+   "id": 0
+  },
+  {
+   "player": {
+    "player_id": "00-0036442",
+    "name": "Joe Burrow",
+    "position": "QB",
+    "team": "CIN",
+    "opponent": "CLE",
+    "projection": 19.75,
+    "low": 8.0,
+    "high": 30.3
+   },
+   "line": 23.5,
+   "model_pick": "under",
+   "model_prob": 0.642,
+   "kickoff": "2026-12-06T18:00:00+00:00",
+   "id": 1
+  },
+  {
+   "player": {
+    "player_id": "00-0039361",
+    "name": "Bucky Irving",
+    "position": "RB",
+    "team": "TB",
+    "opponent": "LAC",
+    "projection": 18.89,
+    "low": 6.9,
+    "high": 35.0
+   },
+   "line": 20.5,
+   "model_pick": "under",
+   "model_prob": 0.542,
+   "kickoff": "2026-12-06T18:00:00+00:00",
+   "id": 2
+  },
+  {
+   "player": {
+    "player_id": "00-0039918",
+    "name": "Caleb Williams",
+    "position": "QB",
+    "team": "CHI",
+    "opponent": "JAX",
+    "projection": 18.21,
+    "low": 7.3,
+    "high": 29.3
+   },
+   "line": 15.5,
+   "model_pick": "over",
+   "model_prob": 0.6,
+   "kickoff": "2026-12-06T18:00:00+00:00",
+   "id": 3
+  },
+  {
+   "player": {
+    "player_id": "00-0039163",
+    "name": "C.J. Stroud",
+    "position": "QB",
+    "team": "HOU",
+    "opponent": "PIT",
+    "projection": 17.88,
+    "low": 7.0,
+    "high": 28.9
+   },
+   "line": 20.5,
+   "model_pick": "under",
+   "model_prob": 0.596,
+   "kickoff": "2026-12-07T01:20:00+00:00",
+   "id": 4
+  },
+  {
+   "player": {
+    "player_id": "00-0033280",
+    "name": "Christian McCaffrey",
+    "position": "RB",
+    "team": "SF",
+    "opponent": "NYG",
+    "projection": 17.53,
+    "low": 6.2,
+    "high": 33.1
+   },
+   "line": 21.5,
+   "model_pick": "under",
+   "model_prob": 0.6,
+   "kickoff": "2026-12-06T18:00:00+00:00",
+   "id": 5
+  },
+  {
+   "player": {
+    "player_id": "00-0039923",
+    "name": "J.J. McCarthy",
+    "position": "QB",
+    "team": "NYG",
+    "opponent": "SF",
+    "projection": 15.12,
+    "low": 5.7,
+    "high": 25.7
+   },
+   "line": 12.5,
+   "model_pick": "over",
+   "model_prob": 0.613,
+   "kickoff": "2026-12-06T18:00:00+00:00",
+   "id": 6
+  },
+  {
+   "player": {
+    "player_id": "00-0034855",
+    "name": "Baker Mayfield",
+    "position": "QB",
+    "team": "TB",
+    "opponent": "LAC",
+    "projection": 15.11,
+    "low": 5.9,
+    "high": 25.7
+   },
+   "line": 11.5,
+   "model_pick": "over",
+   "model_prob": 0.658,
+   "kickoff": "2026-12-06T18:00:00+00:00",
+   "id": 7
+  },
+  {
+   "player": {
+    "player_id": "00-0038597",
+    "name": "Chase Brown",
+    "position": "RB",
+    "team": "CIN",
+    "opponent": "CLE",
+    "projection": 12.69,
+    "low": 4.1,
+    "high": 26.1
+   },
+   "line": 10.5,
+   "model_pick": "over",
+   "model_prob": 0.6,
+   "kickoff": "2026-12-06T18:00:00+00:00",
+   "id": 8
+  },
+  {
+   "player": {
+    "player_id": "00-0040666",
+    "name": "Omarion Hampton",
+    "position": "RB",
+    "team": "LAC",
+    "opponent": "TB",
+    "projection": 12.49,
+    "low": 4.5,
+    "high": 25.2
+   },
+   "line": 8.5,
+   "model_pick": "over",
+   "model_prob": 0.7,
+   "kickoff": "2026-12-06T18:00:00+00:00",
+   "id": 9
+  }
+ ],
+ "graded": false
+}
