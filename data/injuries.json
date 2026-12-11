@@ -1,8 +1,28 @@
 {
  "season": 2026,
  "week": 14,
- "updated_at": "2026-12-10T03:49:31+00:00",
+ "updated_at": "2026-12-11T06:31:15+00:00",
  "players": {
+  "00-0035272": {
+   "status": "Out",
+   "injury": "Shoulder"
+  },
+  "00-0035276": {
+   "status": "Questionable",
+   "injury": "Back"
+  },
+  "00-0036222": {
+   "status": "Out",
+   "injury": "Thigh"
+  },
+  "00-0040506": {
+   "status": "Out",
+   "injury": "Groin"
+  },
+  "00-0039851": {
+   "status": "Out",
+   "injury": "Fibula"
+  },
   "00-0031381": {
    "status": "IR",
    "injury": ""
