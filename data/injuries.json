@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 14,
- "updated_at": "2026-12-12T10:52:47+00:00",
+ "updated_at": "2026-12-14T05:48:02+00:00",
  "players": {
   "00-0033945": {
    "status": "Questionable",
@@ -203,6 +203,14 @@
    "status": "Questionable",
    "injury": "Hamstring"
   },
+  "00-0038606": {
+   "status": "Out",
+   "injury": "Shoulder"
+  },
+  "00-0040719": {
+   "status": "Questionable",
+   "injury": "Ankle"
+  },
   "00-0036374": {
    "status": "Out",
    "injury": "Knee"
@@ -323,10 +331,6 @@
    "status": "Out",
    "injury": "Knee"
   },
-  "00-0039384": {
-   "status": "Questionable",
-   "injury": "Hamstring"
-  },
   "00-0040243": {
    "status": "Questionable",
    "injury": "Groin"
@@ -378,6 +382,22 @@
   "00-0039826": {
    "status": "Out",
    "injury": "Concussion"
+  },
+  "00-0036139": {
+   "status": "Questionable",
+   "injury": "Concussion"
+  },
+  "00-0036504": {
+   "status": "Out",
+   "injury": "Quadricep"
+  },
+  "00-0040160": {
+   "status": "Out",
+   "injury": "Knee"
+  },
+  "00-0040232": {
+   "status": "Out",
+   "injury": "Knee"
   },
   "00-0032387": {
    "status": "Doubtful",
@@ -1320,10 +1340,6 @@
    "injury": ""
   },
   "00-0040212": {
-   "status": "IR",
-   "injury": ""
-  },
-  "00-0040232": {
    "status": "IR",
    "injury": ""
   },
