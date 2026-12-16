@@ -48,6 +48,18 @@
     "ou": 0
    },
    "beat_model": 0
+  },
+  "14": {
+   "players": 0,
+   "model": {
+    "h2h": 8,
+    "ou": 7
+   },
+   "crowd": {
+    "h2h": 0,
+    "ou": 0
+   },
+   "beat_model": 0
   }
  },
  "standings": [
@@ -80,6 +92,6 @@
    "beat_model": 0
   }
  ],
- "model_total": 43,
- "updated_at": "2026-12-10T03:49:58+00:00"
+ "model_total": 58,
+ "updated_at": "2026-12-16T21:27:26+00:00"
 }
