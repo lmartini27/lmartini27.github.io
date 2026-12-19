@@ -1,8 +1,44 @@
 {
  "season": 2026,
  "week": 15,
- "updated_at": "2026-12-17T18:18:37+00:00",
+ "updated_at": "2026-12-19T00:05:04+00:00",
  "players": {
+  "00-0036914": {
+   "status": "Questionable",
+   "injury": "Knee"
+  },
+  "00-0040363": {
+   "status": "Out",
+   "injury": "Thumb"
+  },
+  "00-0035357": {
+   "status": "Out",
+   "injury": "Ankle"
+  },
+  "00-0038136": {
+   "status": "Questionable",
+   "injury": "Knee"
+  },
+  "00-0038568": {
+   "status": "Out",
+   "injury": "Knee"
+  },
+  "00-0039840": {
+   "status": "Questionable",
+   "injury": "Oblique"
+  },
+  "00-0040126": {
+   "status": "Out",
+   "injury": "Knee"
+  },
+  "00-0040740": {
+   "status": "Out",
+   "injury": "Foot"
+  },
+  "00-0041170": {
+   "status": "Questionable",
+   "injury": "Abdomen"
+  },
   "00-0034790": {
    "status": "Questionable",
    "injury": "Hamstring"
@@ -22,6 +58,54 @@
   "00-0041058": {
    "status": "Questionable",
    "injury": "Shoulder"
+  },
+  "00-0032580": {
+   "status": "Questionable",
+   "injury": "Ankle"
+  },
+  "00-0034351": {
+   "status": "Out",
+   "injury": "Shoulder"
+  },
+  "00-0037079": {
+   "status": "Out",
+   "injury": "Quadricep"
+  },
+  "00-0039140": {
+   "status": "Out",
+   "injury": "Hamstring"
+  },
+  "00-0040024": {
+   "status": "Out",
+   "injury": "Knee"
+  },
+  "00-0040071": {
+   "status": "Questionable",
+   "injury": "Ankle"
+  },
+  "00-0040587": {
+   "status": "Questionable",
+   "injury": "Knee"
+  },
+  "00-0031411": {
+   "status": "Out",
+   "injury": "Shoulder"
+  },
+  "00-0032387": {
+   "status": "Questionable",
+   "injury": "Toe"
+  },
+  "00-0038765": {
+   "status": "Out",
+   "injury": "Knee"
+  },
+  "00-0039165": {
+   "status": "Questionable",
+   "injury": "Knee"
+  },
+  "00-0039795": {
+   "status": "Out",
+   "injury": "Hamstring"
   },
   "00-0031408": {
    "status": "Questionable",
@@ -623,10 +707,6 @@
    "status": "IR",
    "injury": ""
   },
-  "00-0038136": {
-   "status": "IR",
-   "injury": ""
-  },
   "00-0038393": {
    "status": "IR",
    "injury": ""
@@ -856,6 +936,10 @@
    "injury": ""
   },
   "00-0039438": {
+   "status": "IR",
+   "injury": ""
+  },
+  "00-0039446": {
    "status": "IR",
    "injury": ""
   },
@@ -1280,10 +1364,6 @@
    "injury": ""
   },
   "00-0041159": {
-   "status": "IR",
-   "injury": ""
-  },
-  "00-0041170": {
    "status": "IR",
    "injury": ""
   },
