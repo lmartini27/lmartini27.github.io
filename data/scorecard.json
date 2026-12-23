@@ -4264,6 +4264,398 @@
     "v1_abs": 1493.95,
     "v2_abs": 1409.61
    }
+  },
+  {
+   "report": {
+    "by_position": {
+     "QB": {
+      "n": 40,
+      "model_mae": 6.77,
+      "baseline_mae": 6.26
+     },
+     "RB": {
+      "n": 88,
+      "model_mae": 3.67,
+      "baseline_mae": 3.71
+     },
+     "TE": {
+      "n": 75,
+      "model_mae": 3.28,
+      "baseline_mae": 3.44
+     },
+     "WR": {
+      "n": 138,
+      "model_mae": 4.72,
+      "baseline_mae": 5.26
+     }
+    },
+    "best_calls": [
+     {
+      "name": "Jaxon Smith-Njigba",
+      "position": "WR",
+      "team": "SEA",
+      "projection": 17.1,
+      "actual": 17.5
+     },
+     {
+      "name": "Derrick Henry",
+      "position": "RB",
+      "team": "BAL",
+      "projection": 13.0,
+      "actual": 13.4
+     },
+     {
+      "name": "Geno Smith",
+      "position": "QB",
+      "team": "NYJ",
+      "projection": 13.0,
+      "actual": 12.3
+     }
+    ],
+    "outscored": [
+     {
+      "name": "Tetairoa McMillan",
+      "position": "WR",
+      "team": "CAR",
+      "projection": 12.3,
+      "actual": 34.1
+     },
+     {
+      "name": "DJ Moore",
+      "position": "WR",
+      "team": "BUF",
+      "projection": 9.2,
+      "actual": 29.3
+     },
+     {
+      "name": "Sean Tucker",
+      "position": "RB",
+      "team": "TB",
+      "projection": 1.9,
+      "actual": 21.3
+     }
+    ],
+    "letdowns": [
+     {
+      "name": "Drake London",
+      "position": "WR",
+      "team": "ATL",
+      "projection": 14.5,
+      "actual": 0.0
+     },
+     {
+      "name": "Baker Mayfield",
+      "position": "QB",
+      "team": "TB",
+      "projection": 17.0,
+      "actual": 3.9
+     },
+     {
+      "name": "CeeDee Lamb",
+      "position": "WR",
+      "team": "DAL",
+      "projection": 16.1,
+      "actual": 4.1
+     }
+    ]
+   },
+   "n_graded": 341,
+   "n_projected": 457,
+   "model_mae": 4.376,
+   "baseline_mae": 4.577,
+   "model_r2": 0.417,
+   "baseline_r2": 0.356,
+   "model_closer_pct": 48.7,
+   "week": 15,
+   "type": "live",
+   "updates": {
+    "n": 341,
+    "locked_abs": 1492.2,
+    "updated_abs": 1484.17,
+    "changed_n": 8,
+    "changed_locked_abs": 32.83,
+    "changed_updated_abs": 24.29
+   },
+   "leaderboard": {
+    "model": {
+     "n": 341,
+     "abs_sum": 1492.2,
+     "mae": 4.376,
+     "r2": 0.417,
+     "big": 44,
+     "pairs": 2777,
+     "correct": 1746.0,
+     "pos": {
+      "QB": [
+       40,
+       270.95
+      ],
+      "RB": [
+       88,
+       323.28
+      ],
+      "TE": [
+       75,
+       246.16
+      ],
+      "WR": [
+       138,
+       651.81
+      ]
+     }
+    },
+    "last3": {
+     "n": 341,
+     "abs_sum": 1560.89,
+     "mae": 4.577,
+     "r2": 0.356,
+     "big": 42,
+     "pairs": 2777,
+     "correct": 1693.5,
+     "pos": {
+      "QB": [
+       40,
+       250.25
+      ],
+      "RB": [
+       88,
+       326.55
+      ],
+      "TE": [
+       75,
+       258.0
+      ],
+      "WR": [
+       138,
+       726.09
+      ]
+     }
+    },
+    "season": {
+     "n": 341,
+     "abs_sum": 1509.66,
+     "mae": 4.427,
+     "r2": 0.424,
+     "big": 41,
+     "pairs": 2777,
+     "correct": 1781.0,
+     "pos": {
+      "QB": [
+       40,
+       270.32
+      ],
+      "RB": [
+       88,
+       311.18
+      ],
+      "TE": [
+       75,
+       246.32
+      ],
+      "WR": [
+       138,
+       681.84
+      ]
+     }
+    },
+    "last_game": {
+     "n": 341,
+     "abs_sum": 1928.1,
+     "mae": 5.654,
+     "r2": -0.025,
+     "big": 75,
+     "pairs": 2777,
+     "correct": 1556.5,
+     "pos": {
+      "QB": [
+       40,
+       358.5
+      ],
+      "RB": [
+       88,
+       432.0
+      ],
+      "TE": [
+       75,
+       299.3
+      ],
+      "WR": [
+       138,
+       838.3
+      ]
+     }
+    },
+    "pos_avg": {
+     "n": 341,
+     "abs_sum": 2121.54,
+     "mae": 6.222,
+     "r2": 0.041,
+     "big": 59,
+     "pairs": 2777,
+     "correct": 1388.5,
+     "pos": {
+      "QB": [
+       40,
+       361.54
+      ],
+      "RB": [
+       88,
+       569.45
+      ],
+      "TE": [
+       75,
+       343.68
+      ],
+      "WR": [
+       138,
+       846.87
+      ]
+     }
+    }
+   },
+   "leaderboard_rel": {
+    "model": {
+     "n": 140,
+     "abs_sum": 840.71,
+     "mae": 6.005,
+     "r2": 0.192,
+     "big": 26,
+     "pairs": 2777,
+     "correct": 1746.0,
+     "pos": {
+      "QB": [
+       31,
+       239.6
+      ],
+      "RB": [
+       39,
+       191.38
+      ],
+      "TE": [
+       15,
+       69.61
+      ],
+      "WR": [
+       55,
+       340.12
+      ]
+     }
+    },
+    "last3": {
+     "n": 140,
+     "abs_sum": 878.77,
+     "mae": 6.277,
+     "r2": 0.067,
+     "big": 30,
+     "pairs": 2777,
+     "correct": 1693.5,
+     "pos": {
+      "QB": [
+       31,
+       218.99
+      ],
+      "RB": [
+       39,
+       200.92
+      ],
+      "TE": [
+       15,
+       68.47
+      ],
+      "WR": [
+       55,
+       390.39
+      ]
+     }
+    },
+    "season": {
+     "n": 140,
+     "abs_sum": 824.76,
+     "mae": 5.891,
+     "r2": 0.212,
+     "big": 23,
+     "pairs": 2777,
+     "correct": 1781.0,
+     "pos": {
+      "QB": [
+       31,
+       231.46
+      ],
+      "RB": [
+       39,
+       170.48
+      ],
+      "TE": [
+       15,
+       68.15
+      ],
+      "WR": [
+       55,
+       354.67
+      ]
+     }
+    },
+    "last_game": {
+     "n": 140,
+     "abs_sum": 1135.32,
+     "mae": 8.109,
+     "r2": -0.582,
+     "big": 51,
+     "pairs": 2777,
+     "correct": 1556.5,
+     "pos": {
+      "QB": [
+       31,
+       313.22
+      ],
+      "RB": [
+       39,
+       275.4
+      ],
+      "TE": [
+       15,
+       79.3
+      ],
+      "WR": [
+       55,
+       467.4
+      ]
+     }
+    },
+    "pos_avg": {
+     "n": 140,
+     "abs_sum": 1072.72,
+     "mae": 7.662,
+     "r2": -0.422,
+     "big": 42,
+     "pairs": 2777,
+     "correct": 1388.5,
+     "pos": {
+      "QB": [
+       31,
+       291.77
+      ],
+      "RB": [
+       39,
+       284.95
+      ],
+      "TE": [
+       15,
+       106.98
+      ],
+      "WR": [
+       55,
+       389.03
+      ]
+     }
+    }
+   },
+   "versions": {
+    "n": 341,
+    "v2_live": true,
+    "v1_abs": 1613.98,
+    "v2_abs": 1492.2
+   }
   }
  ],
  "backtest_summary": {
@@ -4273,204 +4665,204 @@
   "baseline_mae": 4.793,
   "model_closer_pct": 50.7
  },
- "updated_at": "2026-12-17T18:18:37+00:00",
+ "updated_at": "2026-12-23T19:24:18+00:00",
  "live_summary": {
-  "weeks": 8,
-  "model_wins": 7,
-  "model_mae": 4.432,
-  "baseline_mae": 4.78,
-  "model_closer_pct": 53.0
+  "weeks": 9,
+  "model_wins": 8,
+  "model_mae": 4.426,
+  "baseline_mae": 4.758,
+  "model_closer_pct": 52.5
  },
  "leaderboard": {
   "live": {
-   "weeks": 8,
-   "players_graded": 2358,
+   "weeks": 9,
+   "players_graded": 2699,
    "methods": [
     {
      "key": "model",
      "label": "My model",
      "about": "The projection published before kickoff that week (model v1 through week 9, v2 from week 10).",
-     "mae": 4.425,
-     "r2": 0.402,
+     "mae": 4.419,
+     "r2": 0.404,
      "pick_pct": 62.8,
-     "big_pct": 10.0,
-     "weeks_best": 6,
+     "big_pct": 10.3,
+     "weeks_best": 7,
      "by_position": {
       "QB": 6.8,
-      "RB": 4.36,
+      "RB": 4.27,
       "TE": 3.31,
-      "WR": 4.49
+      "WR": 4.52
      }
     },
     {
      "key": "season",
      "label": "Season average",
      "about": "The player's average over every game he has played this season.",
-     "mae": 4.504,
-     "r2": 0.393,
-     "pick_pct": 62.7,
-     "big_pct": 11.1,
+     "mae": 4.494,
+     "r2": 0.397,
+     "pick_pct": 62.9,
+     "big_pct": 11.2,
      "weeks_best": 2,
      "by_position": {
-      "QB": 7.01,
-      "RB": 4.53,
-      "TE": 3.46,
-      "WR": 4.44
+      "QB": 6.97,
+      "RB": 4.4,
+      "TE": 3.44,
+      "WR": 4.5
      }
     },
     {
      "key": "last3",
      "label": "Last 3 games average",
      "about": "The player's average over his last three games. The site's main benchmark.",
-     "mae": 4.784,
-     "r2": 0.306,
-     "pick_pct": 59.4,
-     "big_pct": 13.0,
+     "mae": 4.757,
+     "r2": 0.312,
+     "pick_pct": 59.7,
+     "big_pct": 12.9,
      "weeks_best": 0,
      "by_position": {
-      "QB": 7.24,
-      "RB": 4.72,
-      "TE": 3.74,
-      "WR": 4.78
+      "QB": 7.11,
+      "RB": 4.59,
+      "TE": 3.7,
+      "WR": 4.84
      }
     },
     {
      "key": "last_game",
      "label": "Last game",
      "about": "Whatever the player scored in his most recent game.",
-     "mae": 5.607,
-     "r2": 0.009,
-     "pick_pct": 56.5,
-     "big_pct": 18.6,
+     "mae": 5.613,
+     "r2": 0.005,
+     "pick_pct": 56.4,
+     "big_pct": 19.0,
      "weeks_best": 0,
      "by_position": {
-      "QB": 7.76,
-      "RB": 5.6,
-      "TE": 4.34,
-      "WR": 5.78
+      "QB": 7.93,
+      "RB": 5.51,
+      "TE": 4.29,
+      "WR": 5.82
      }
     },
     {
      "key": "pos_avg",
      "label": "Position average",
      "about": "Every player at a position gets the same number: the typical season average at that position.",
-     "mae": 5.934,
-     "r2": 0.072,
+     "mae": 5.97,
+     "r2": 0.069,
      "pick_pct": 50.0,
-     "big_pct": 13.5,
+     "big_pct": 14.0,
      "weeks_best": 0,
      "by_position": {
-      "QB": 7.77,
-      "RB": 6.67,
-      "TE": 4.19,
-      "WR": 6.0
+      "QB": 7.95,
+      "RB": 6.64,
+      "TE": 4.24,
+      "WR": 6.02
      }
     }
    ]
   },
   "all": {
-   "weeks": 11,
-   "players_graded": 3277,
+   "weeks": 12,
+   "players_graded": 3618,
    "methods": [
     {
      "key": "model",
      "label": "My model",
      "about": "The projection published before kickoff that week (model v1 through week 9, v2 from week 10).",
-     "mae": 4.469,
-     "r2": 0.406,
-     "pick_pct": 62.3,
-     "big_pct": 9.7,
-     "weeks_best": 9,
+     "mae": 4.46,
+     "r2": 0.407,
+     "pick_pct": 62.4,
+     "big_pct": 10.0,
+     "weeks_best": 10,
      "by_position": {
-      "QB": 6.55,
-      "RB": 4.44,
-      "TE": 3.52,
-      "WR": 4.5
+      "QB": 6.57,
+      "RB": 4.37,
+      "TE": 3.5,
+      "WR": 4.52
      }
     },
     {
      "key": "season",
      "label": "Season average",
      "about": "The player's average over every game he has played this season.",
-     "mae": 4.563,
-     "r2": 0.372,
-     "pick_pct": 61.7,
+     "mae": 4.55,
+     "r2": 0.376,
+     "pick_pct": 62.0,
      "big_pct": 11.6,
      "weeks_best": 2,
      "by_position": {
-      "QB": 6.96,
-      "RB": 4.56,
-      "TE": 3.62,
-      "WR": 4.5
+      "QB": 6.93,
+      "RB": 4.46,
+      "TE": 3.59,
+      "WR": 4.54
      }
     },
     {
      "key": "last3",
      "label": "Last 3 games average",
      "about": "The player's average over his last three games. The site's main benchmark.",
-     "mae": 4.787,
-     "r2": 0.301,
-     "pick_pct": 59.0,
-     "big_pct": 13.2,
+     "mae": 4.768,
+     "r2": 0.306,
+     "pick_pct": 59.2,
+     "big_pct": 13.1,
      "weeks_best": 0,
      "by_position": {
-      "QB": 7.17,
-      "RB": 4.74,
-      "TE": 3.86,
-      "WR": 4.75
+      "QB": 7.07,
+      "RB": 4.64,
+      "TE": 3.82,
+      "WR": 4.8
      }
     },
     {
      "key": "last_game",
      "label": "Last game",
      "about": "Whatever the player scored in his most recent game.",
-     "mae": 5.6,
-     "r2": -0.002,
+     "mae": 5.605,
+     "r2": -0.004,
      "pick_pct": 55.7,
-     "big_pct": 18.7,
+     "big_pct": 19.0,
      "weeks_best": 0,
      "by_position": {
-      "QB": 7.69,
-      "RB": 5.6,
-      "TE": 4.36,
-      "WR": 5.78
+      "QB": 7.82,
+      "RB": 5.53,
+      "TE": 4.33,
+      "WR": 5.81
      }
     },
     {
      "key": "pos_avg",
      "label": "Position average",
      "about": "Every player at a position gets the same number: the typical season average at that position.",
-     "mae": 5.925,
-     "r2": 0.079,
+     "mae": 5.953,
+     "r2": 0.076,
      "pick_pct": 50.0,
-     "big_pct": 13.3,
+     "big_pct": 13.7,
      "weeks_best": 0,
      "by_position": {
-      "QB": 7.31,
-      "RB": 6.65,
-      "TE": 4.44,
-      "WR": 5.97
+      "QB": 7.49,
+      "RB": 6.63,
+      "TE": 4.46,
+      "WR": 5.99
      }
     }
    ]
   },
   "live_rel": {
-   "weeks": 8,
-   "players_graded": 976,
+   "weeks": 9,
+   "players_graded": 1116,
    "methods": [
     {
      "key": "model",
      "label": "My model",
      "about": "The projection published before kickoff that week (model v1 through week 9, v2 from week 10).",
-     "mae": 6.148,
-     "r2": 0.145,
+     "mae": 6.13,
+     "r2": 0.15,
      "pick_pct": 62.8,
-     "big_pct": 17.2,
+     "big_pct": 17.4,
      "weeks_best": 6,
      "by_position": {
-      "QB": 6.57,
-      "RB": 6.57,
-      "TE": 4.7,
+      "QB": 6.72,
+      "RB": 6.34,
+      "TE": 4.69,
       "WR": 6.18
      }
     },
@@ -4478,85 +4870,85 @@
      "key": "season",
      "label": "Season average",
      "about": "The player's average over every game he has played this season.",
-     "mae": 6.34,
-     "r2": 0.133,
-     "pick_pct": 62.7,
-     "big_pct": 19.6,
-     "weeks_best": 2,
+     "mae": 6.283,
+     "r2": 0.142,
+     "pick_pct": 62.9,
+     "big_pct": 19.2,
+     "weeks_best": 3,
      "by_position": {
-      "QB": 6.81,
-      "RB": 6.88,
-      "TE": 5.01,
-      "WR": 6.22
+      "QB": 6.89,
+      "RB": 6.54,
+      "TE": 4.97,
+      "WR": 6.25
      }
     },
     {
      "key": "last3",
      "label": "Last 3 games average",
      "about": "The player's average over his last three games. The site's main benchmark.",
-     "mae": 6.802,
-     "r2": -0.009,
-     "pick_pct": 59.4,
-     "big_pct": 23.6,
+     "mae": 6.736,
+     "r2": -0.0,
+     "pick_pct": 59.7,
+     "big_pct": 23.3,
      "weeks_best": 0,
      "by_position": {
-      "QB": 7.12,
-      "RB": 7.24,
-      "TE": 5.46,
-      "WR": 6.85
+      "QB": 7.11,
+      "RB": 6.96,
+      "TE": 5.37,
+      "WR": 6.88
      }
     },
     {
      "key": "pos_avg",
      "label": "Position average",
      "about": "Every player at a position gets the same number: the typical season average at that position.",
-     "mae": 7.55,
-     "r2": -0.385,
+     "mae": 7.564,
+     "r2": -0.389,
      "pick_pct": 50.0,
-     "big_pct": 27.2,
+     "big_pct": 27.5,
      "weeks_best": 0,
      "by_position": {
-      "QB": 7.68,
-      "RB": 8.43,
-      "TE": 5.58,
-      "WR": 7.65
+      "QB": 7.9,
+      "RB": 8.28,
+      "TE": 5.73,
+      "WR": 7.57
      }
     },
     {
      "key": "last_game",
      "label": "Last game",
      "about": "Whatever the player scored in his most recent game.",
-     "mae": 8.172,
-     "r2": -0.496,
-     "pick_pct": 56.5,
-     "big_pct": 31.7,
+     "mae": 8.164,
+     "r2": -0.505,
+     "pick_pct": 56.4,
+     "big_pct": 32.3,
      "weeks_best": 0,
      "by_position": {
-      "QB": 7.78,
-      "RB": 8.88,
-      "TE": 6.28,
-      "WR": 8.66
+      "QB": 8.07,
+      "RB": 8.63,
+      "TE": 6.19,
+      "WR": 8.64
      }
     }
    ]
   },
   "all_rel": {
-   "weeks": 11,
-   "players_graded": 1335,
+   "weeks": 12,
+   "players_graded": 1475,
    "methods": [
     {
      "key": "model",
      "label": "My model",
      "about": "The projection published before kickoff that week (model v1 through week 9, v2 from week 10).",
-     "mae": 6.185,
-     "r2": 0.146,
+     "mae": 6.168,
+     "r2": 0.15,
      "pick_pct": 62.5,
-     "big_pct": 16.7,
+     "big_pct": 16.9,
      "weeks_best": 9,
      "by_position": {
-      "QB": 6.36,
-      "RB": 6.64,
-      "TE": 5.01,
+      "QB": 6.49,
+      "RB": 6.45,
+      "TE": 4.98,
       "WR": 6.26
      }
     },
@@ -4564,64 +4956,64 @@
      "key": "season",
      "label": "Season average",
      "about": "The player's average over every game he has played this season.",
-     "mae": 6.491,
-     "r2": 0.098,
-     "pick_pct": 61.8,
-     "big_pct": 20.0,
-     "weeks_best": 2,
+     "mae": 6.434,
+     "r2": 0.108,
+     "pick_pct": 62.1,
+     "big_pct": 19.7,
+     "weeks_best": 3,
      "by_position": {
-      "QB": 6.67,
-      "RB": 6.93,
-      "TE": 5.45,
-      "WR": 6.52
+      "QB": 6.75,
+      "RB": 6.66,
+      "TE": 5.39,
+      "WR": 6.51
      }
     },
     {
      "key": "last3",
      "label": "Last 3 games average",
      "about": "The player's average over his last three games. The site's main benchmark.",
-     "mae": 6.876,
-     "r2": -0.022,
-     "pick_pct": 59.1,
-     "big_pct": 23.5,
+     "mae": 6.819,
+     "r2": -0.014,
+     "pick_pct": 59.3,
+     "big_pct": 23.3,
      "weeks_best": 0,
      "by_position": {
-      "QB": 6.93,
-      "RB": 7.27,
-      "TE": 5.9,
-      "WR": 6.98
+      "QB": 6.94,
+      "RB": 7.05,
+      "TE": 5.8,
+      "WR": 6.99
      }
     },
     {
      "key": "pos_avg",
      "label": "Position average",
      "about": "Every player at a position gets the same number: the typical season average at that position.",
-     "mae": 7.561,
-     "r2": -0.392,
+     "mae": 7.57,
+     "r2": -0.394,
      "pick_pct": 50.0,
-     "big_pct": 27.3,
+     "big_pct": 27.5,
      "weeks_best": 0,
      "by_position": {
-      "QB": 7.31,
-      "RB": 8.65,
-      "TE": 5.94,
-      "WR": 7.65
+      "QB": 7.51,
+      "RB": 8.51,
+      "TE": 6.02,
+      "WR": 7.59
      }
     },
     {
      "key": "last_game",
      "label": "Last game",
      "about": "Whatever the player scored in his most recent game.",
-     "mae": 8.316,
-     "r2": -0.557,
-     "pick_pct": 55.6,
-     "big_pct": 33.3,
+     "mae": 8.296,
+     "r2": -0.559,
+     "pick_pct": 55.7,
+     "big_pct": 33.6,
      "weeks_best": 0,
      "by_position": {
-      "QB": 7.62,
-      "RB": 9.04,
-      "TE": 6.67,
-      "WR": 8.92
+      "QB": 7.86,
+      "RB": 8.83,
+      "TE": 6.58,
+      "WR": 8.88
      }
     }
    ]
@@ -4630,21 +5022,21 @@
   "relevant_min": 8
  },
  "versions": {
-  "weeks": 11,
-  "n": 3313,
-  "v1_mae": 4.642,
-  "v2_mae": 4.303,
-  "v2_better_weeks": 11,
-  "v2_live_weeks": 5
+  "weeks": 12,
+  "n": 3654,
+  "v1_mae": 4.651,
+  "v2_mae": 4.31,
+  "v2_better_weeks": 12,
+  "v2_live_weeks": 6
  },
  "updates": {
-  "weeks": 5,
-  "n": 1532,
-  "changed_n": 63,
-  "locked_mae": 4.326,
-  "updated_mae": 4.313,
-  "changed_locked_mae": 5.239,
-  "changed_updated_mae": 4.984
+  "weeks": 6,
+  "n": 1873,
+  "changed_n": 71,
+  "locked_mae": 4.335,
+  "updated_mae": 4.321,
+  "changed_locked_mae": 5.111,
+  "changed_updated_mae": 4.764
  },
  "v2_start_week": 10
 }

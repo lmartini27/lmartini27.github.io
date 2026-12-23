@@ -1,0 +1,449 @@
+{
+ "season": 2026,
+ "week": 16,
+ "h2h": [
+  {
+   "position": "QB",
+   "a": {
+    "player_id": "00-0039732",
+    "name": "Bo Nix",
+    "position": "QB",
+    "team": "DEN",
+    "opponent": "BUF",
+    "projection": 17.87,
+    "low": 7.1,
+    "high": 28.5
+   },
+   "b": {
+    "player_id": "00-0033119",
+    "name": "Jacoby Brissett",
+    "position": "QB",
+    "team": "BAL",
+    "opponent": "CLE",
+    "projection": 15.27,
+    "low": 5.6,
+    "high": 26.1
+   },
+   "model_pick": "a",
+   "model_prob": 0.57,
+   "kickoff": "2026-12-25T21:30:00+00:00",
+   "id": 0
+  },
+  {
+   "position": "QB",
+   "a": {
+    "player_id": "00-0039164",
+    "name": "Anthony Richardson",
+    "position": "QB",
+    "team": "IND",
+    "opponent": "CIN",
+    "projection": 13.91,
+    "low": 4.5,
+    "high": 25.5
+   },
+   "b": {
+    "player_id": "00-0029604",
+    "name": "Kirk Cousins",
+    "position": "QB",
+    "team": "MIN",
+    "opponent": "WAS",
+    "projection": 17.1,
+    "low": 6.6,
+    "high": 26.0
+   },
+   "model_pick": "b",
+   "model_prob": 0.571,
+   "kickoff": "2026-12-26T21:30:00+00:00",
+   "id": 1
+  },
+  {
+   "position": "RB",
+   "a": {
+    "player_id": "00-0038597",
+    "name": "Chase Brown",
+    "position": "RB",
+    "team": "CIN",
+    "opponent": "IND",
+    "projection": 13.45,
+    "low": 4.7,
+    "high": 27.0
+   },
+   "b": {
+    "player_id": "00-0039361",
+    "name": "Bucky Irving",
+    "position": "RB",
+    "team": "TB",
+    "opponent": "ATL",
+    "projection": 16.13,
+    "low": 5.9,
+    "high": 30.6
+   },
+   "model_pick": "b",
+   "model_prob": 0.569,
+   "kickoff": "2026-12-26T21:30:00+00:00",
+   "id": 2
+  },
+  {
+   "position": "RB",
+   "a": {
+    "player_id": "00-0039139",
+    "name": "Jahmyr Gibbs",
+    "position": "RB",
+    "team": "DET",
+    "opponent": "NYG",
+    "projection": 17.12,
+    "low": 6.1,
+    "high": 37.4
+   },
+   "b": {
+    "player_id": "00-0040122",
+    "name": "Ashton Jeanty",
+    "position": "RB",
+    "team": "LV",
+    "opponent": "TEN",
+    "projection": 15.29,
+    "low": 4.8,
+    "high": 29.7
+   },
+   "model_pick": "a",
+   "model_prob": 0.567,
+   "kickoff": "2026-12-27T21:05:00+00:00",
+   "id": 3
+  },
+  {
+   "position": "RB",
+   "a": {
+    "player_id": "00-0036973",
+    "name": "Travis Etienne",
+    "position": "RB",
+    "team": "NO",
+    "opponent": "ARI",
+    "projection": 11.83,
+    "low": 4.1,
+    "high": 22.5
+   },
+   "b": {
+    "player_id": "00-0036875",
+    "name": "Rhamondre Stevenson",
+    "position": "RB",
+    "team": "NE",
+    "opponent": "NYJ",
+    "projection": 14.12,
+    "low": 4.8,
+    "high": 25.9
+   },
+   "model_pick": "b",
+   "model_prob": 0.569,
+   "kickoff": "2026-12-27T18:00:00+00:00",
+   "id": 4
+  },
+  {
+   "position": "WR",
+   "a": {
+    "player_id": "00-0037261",
+    "name": "Khalil Shakir",
+    "position": "WR",
+    "team": "BUF",
+    "opponent": "DEN",
+    "projection": 10.35,
+    "low": 3.0,
+    "high": 22.1
+   },
+   "b": {
+    "player_id": "00-0040667",
+    "name": "Matthew Golden",
+    "position": "WR",
+    "team": "GB",
+    "opponent": "CHI",
+    "projection": 13.02,
+    "low": 3.3,
+    "high": 26.1
+   },
+   "model_pick": "b",
+   "model_prob": 0.571,
+   "kickoff": "2026-12-25T18:00:00+00:00",
+   "id": 5
+  },
+  {
+   "position": "WR",
+   "a": {
+    "player_id": "00-0037239",
+    "name": "Chris Olave",
+    "position": "WR",
+    "team": "NO",
+    "opponent": "ARI",
+    "projection": 14.3,
+    "low": 4.0,
+    "high": 26.9
+   },
+   "b": {
+    "player_id": "00-0036912",
+    "name": "DeVonta Smith",
+    "position": "WR",
+    "team": "PHI",
+    "opponent": "HOU",
+    "projection": 11.53,
+    "low": 2.9,
+    "high": 24.1
+   },
+   "model_pick": "a",
+   "model_prob": 0.57,
+   "kickoff": "2026-12-25T01:15:00+00:00",
+   "id": 6
+  },
+  {
+   "position": "WR",
+   "a": {
+    "player_id": "00-0036410",
+    "name": "Tee Higgins",
+    "position": "WR",
+    "team": "CIN",
+    "opponent": "IND",
+    "projection": 11.41,
+    "low": 3.2,
+    "high": 23.9
+   },
+   "b": {
+    "player_id": "00-0039064",
+    "name": "Zay Flowers",
+    "position": "WR",
+    "team": "BAL",
+    "opponent": "CLE",
+    "projection": 14.27,
+    "low": 4.0,
+    "high": 28.7
+   },
+   "model_pick": "b",
+   "model_prob": 0.577,
+   "kickoff": "2026-12-26T21:30:00+00:00",
+   "id": 7
+  },
+  {
+   "position": "TE",
+   "a": {
+    "player_id": "00-0040128",
+    "name": "Tyler Warren",
+    "position": "TE",
+    "team": "IND",
+    "opponent": "CIN",
+    "projection": 10.38,
+    "low": 2.9,
+    "high": 22.1
+   },
+   "b": {
+    "player_id": "00-0039338",
+    "name": "Brock Bowers",
+    "position": "TE",
+    "team": "LV",
+    "opponent": "TEN",
+    "projection": 12.83,
+    "low": 3.8,
+    "high": 25.2
+   },
+   "model_pick": "b",
+   "model_prob": 0.57,
+   "kickoff": "2026-12-26T21:30:00+00:00",
+   "id": 8
+  },
+  {
+   "position": "TE",
+   "a": {
+    "player_id": "00-0037838",
+    "name": "Isaiah Likely",
+    "position": "TE",
+    "team": "NYG",
+    "opponent": "DET",
+    "projection": 10.85,
+    "low": 2.8,
+    "high": 22.1
+   },
+   "b": {
+    "player_id": "00-0039065",
+    "name": "Sam LaPorta",
+    "position": "TE",
+    "team": "DET",
+    "opponent": "NYG",
+    "projection": 8.55,
+    "low": 2.4,
+    "high": 18.9
+   },
+   "model_pick": "a",
+   "model_prob": 0.571,
+   "kickoff": "2026-12-29T01:15:00+00:00",
+   "id": 9
+  }
+ ],
+ "ou": [
+  {
+   "player": {
+    "player_id": "00-0037834",
+    "name": "Brock Purdy",
+    "position": "QB",
+    "team": "SF",
+    "opponent": "KC",
+    "projection": 20.11,
+    "low": 8.0,
+    "high": 31.4
+   },
+   "line": 22.5,
+   "model_pick": "under",
+   "model_prob": 0.583,
+   "kickoff": "2026-12-27T21:25:00+00:00",
+   "id": 0
+  },
+  {
+   "player": {
+    "player_id": "00-0039918",
+    "name": "Caleb Williams",
+    "position": "QB",
+    "team": "CHI",
+    "opponent": "GB",
+    "projection": 19.58,
+    "low": 7.8,
+    "high": 31.0
+   },
+   "line": 16.5,
+   "model_pick": "over",
+   "model_prob": 0.604,
+   "kickoff": "2026-12-25T18:00:00+00:00",
+   "id": 1
+  },
+  {
+   "player": {
+    "player_id": "00-0033280",
+    "name": "Christian McCaffrey",
+    "position": "RB",
+    "team": "SF",
+    "opponent": "KC",
+    "projection": 18.87,
+    "low": 6.9,
+    "high": 35.3
+   },
+   "line": 21.5,
+   "model_pick": "under",
+   "model_prob": 0.562,
+   "kickoff": "2026-12-27T21:25:00+00:00",
+   "id": 2
+  },
+  {
+   "player": {
+    "player_id": "00-0036900",
+    "name": "Ja'Marr Chase",
+    "position": "WR",
+    "team": "CIN",
+    "opponent": "IND",
+    "projection": 18.41,
+    "low": 5.7,
+    "high": 36.0
+   },
+   "line": 22.5,
+   "model_pick": "under",
+   "model_prob": 0.592,
+   "kickoff": "2026-12-26T21:30:00+00:00",
+   "id": 3
+  },
+  {
+   "player": {
+    "player_id": "00-0039150",
+    "name": "Bryce Young",
+    "position": "QB",
+    "team": "CAR",
+    "opponent": "PIT",
+    "projection": 17.87,
+    "low": 7.1,
+    "high": 26.9
+   },
+   "line": 20.5,
+   "model_pick": "under",
+   "model_prob": 0.617,
+   "kickoff": "2026-12-27T18:00:00+00:00",
+   "id": 4
+  },
+  {
+   "player": {
+    "player_id": "00-0036442",
+    "name": "Joe Burrow",
+    "position": "QB",
+    "team": "CIN",
+    "opponent": "IND",
+    "projection": 17.84,
+    "low": 6.9,
+    "high": 28.3
+   },
+   "line": 21.5,
+   "model_pick": "under",
+   "model_prob": 0.642,
+   "kickoff": "2026-12-26T21:30:00+00:00",
+   "id": 5
+  },
+  {
+   "player": {
+    "player_id": "00-0036223",
+    "name": "Jonathan Taylor",
+    "position": "RB",
+    "team": "IND",
+    "opponent": "CIN",
+    "projection": 17.36,
+    "low": 6.4,
+    "high": 33.5
+   },
+   "line": 15.5,
+   "model_pick": "over",
+   "model_prob": 0.567,
+   "kickoff": "2026-12-26T21:30:00+00:00",
+   "id": 6
+  },
+  {
+   "player": {
+    "player_id": "00-0036355",
+    "name": "Justin Herbert",
+    "position": "QB",
+    "team": "LAC",
+    "opponent": "MIA",
+    "projection": 16.99,
+    "low": 6.5,
+    "high": 29.1
+   },
+   "line": 10.5,
+   "model_pick": "over",
+   "model_prob": 0.746,
+   "kickoff": "2026-12-27T18:00:00+00:00",
+   "id": 7
+  },
+  {
+   "player": {
+    "player_id": "00-0035261",
+    "name": "Tony Pollard",
+    "position": "RB",
+    "team": "TEN",
+    "opponent": "LV",
+    "projection": 15.99,
+    "low": 5.5,
+    "high": 30.5
+   },
+   "line": 13.5,
+   "model_pick": "over",
+   "model_prob": 0.596,
+   "kickoff": "2026-12-27T21:05:00+00:00",
+   "id": 8
+  },
+  {
+   "player": {
+    "player_id": "00-0034855",
+    "name": "Baker Mayfield",
+    "position": "QB",
+    "team": "TB",
+    "opponent": "ATL",
+    "projection": 15.18,
+    "low": 5.6,
+    "high": 26.5
+   },
+   "line": 11.5,
+   "model_pick": "over",
+   "model_prob": 0.654,
+   "kickoff": "2026-12-27T18:00:00+00:00",
+   "id": 9
+  }
+ ],
+ "graded": false
+}
