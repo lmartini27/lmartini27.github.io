@@ -1,10 +1,10 @@
 {
  "season": 2026,
  "week": 16,
- "generated_at": "2026-12-26T00:53:08+00:00",
+ "generated_at": "2026-12-27T19:54:44+00:00",
  "locked_at": "2026-12-24T19:28:44+00:00",
  "version": "v2",
- "changed": 8,
+ "changed": 29,
  "why_base": 6.69,
  "players": [
   {
@@ -186,7 +186,7 @@
    "av": [
     0.0,
     0.0,
-    0.0,
+    0.3443,
     0.0,
     0.0
    ],
@@ -371,7 +371,7 @@
    "av": [
     0.0,
     0.0,
-    0.0,
+    0.3443,
     0.0,
     0.0
    ],
@@ -927,7 +927,7 @@
    "av": [
     0.0,
     0.0,
-    0.0,
+    0.0243,
     0.0,
     0.0
    ],
@@ -1488,7 +1488,7 @@
    "av": [
     0.0,
     0.0,
-    0.0,
+    0.2434,
     0.0,
     0.0
    ],
@@ -2246,7 +2246,7 @@
    "position": "RB",
    "team": "TEN",
    "opponent": "LV",
-   "projection": 15.99,
+   "projection": 15.75,
    "recent_avg": 18.1,
    "season_avg": 15.71,
    "games": 14,
@@ -2256,8 +2256,8 @@
    "proj_v1": 18.97,
    "opp_rank": 21,
    "opp_n": 32,
-   "low": 5.5,
-   "high": 30.5,
+   "low": 5.4,
+   "high": 30.3,
    "why": [
     [
      "Recent points",
@@ -2277,7 +2277,7 @@
     ],
     [
      "Teammates and QB",
-     0.0
+     -0.24
     ],
     [
      "First game back",
@@ -2312,9 +2312,9 @@
     10.9294,
     1.0,
     0.0,
+    0.0189,
     0.0,
-    0.0,
-    0.0,
+    0.3415,
     0.0,
     0.0,
     0.0,
@@ -2326,105 +2326,12 @@
    ],
    "av": [
     0.0,
-    0.0,
-    0.0,
+    0.0189,
+    0.2434,
     0.0,
     0.0
    ],
    "locked": 15.99
-  },
-  {
-   "player_id": "00-0036997",
-   "name": "Javonte Williams",
-   "position": "RB",
-   "team": "DAL",
-   "opponent": "JAX",
-   "projection": 15.5,
-   "recent_avg": 16.9,
-   "season_avg": 17.29,
-   "games": 14,
-   "last_season_avg": 15.18,
-   "opp_allowed": 10.6,
-   "matchup": "Very tough",
-   "proj_v1": 14.43,
-   "opp_rank": 31,
-   "opp_n": 32,
-   "low": 5.5,
-   "high": 29.6,
-   "why": [
-    [
-     "Recent points",
-     0.16
-    ],
-    [
-     "Recent usage",
-     3.26
-    ],
-    [
-     "Season so far",
-     3.18
-    ],
-    [
-     "Last season",
-     1.12
-    ],
-    [
-     "Teammates and QB",
-     1.36
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     -0.11
-    ],
-    [
-     "Position",
-     -0.16
-    ]
-   ],
-   "x": [
-    16.9,
-    2.6667,
-    19.3333,
-    16.3333,
-    66.0,
-    0.0,
-    2.6667,
-    0.0,
-    1.0,
-    0.0,
-    0.0,
-    10.6,
-    17.2929,
-    2.9286,
-    17.5714,
-    14.0,
-    15.175,
-    1.0,
-    0.0757,
-    0.0,
-    1.2785,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0757,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "locked": 15.5
   },
   {
    "player_id": "00-0036971",
@@ -2513,7 +2420,7 @@
    "av": [
     0.0,
     0.0,
-    0.0,
+    0.0366,
     0.0,
     0.0
    ],
@@ -2606,7 +2513,7 @@
    "av": [
     0.0,
     0.0,
-    0.0159,
+    0.2781,
     0.0,
     0.0
    ],
@@ -2706,6 +2613,99 @@
    "locked": 15.27
   },
   {
+   "player_id": "00-0036358",
+   "name": "CeeDee Lamb",
+   "position": "WR",
+   "team": "DAL",
+   "opponent": "JAX",
+   "projection": 15.24,
+   "recent_avg": 15.13,
+   "season_avg": 21.26,
+   "games": 14,
+   "last_season_avg": 15.45,
+   "opp_allowed": 39.4,
+   "matchup": "Good",
+   "proj_v1": 13.02,
+   "opp_rank": 10,
+   "opp_n": 32,
+   "low": 4.3,
+   "high": 30.5,
+   "why": [
+    [
+     "Recent points",
+     0.13
+    ],
+    [
+     "Recent usage",
+     0.92
+    ],
+    [
+     "Season so far",
+     6.69
+    ],
+    [
+     "Last season",
+     1.15
+    ],
+    [
+     "Teammates and QB",
+     -0.25
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     0.13
+    ],
+    [
+     "Position",
+     -0.23
+    ]
+   ],
+   "x": [
+    15.1333,
+    7.6667,
+    0.0,
+    84.6667,
+    0.0,
+    0.0,
+    4.6667,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    39.4,
+    21.2571,
+    11.1429,
+    0.1429,
+    14.0,
+    15.4538,
+    1.0,
+    0.0113,
+    0.042,
+    0.171,
+    0.6352,
+    0.367,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.0113,
+    0.042,
+    0.0243,
+    0.0,
+    0.0
+   ],
+   "locked": 15.05
+  },
+  {
    "player_id": "00-0034855",
    "name": "Baker Mayfield",
    "position": "QB",
@@ -2797,99 +2797,6 @@
     0.0
    ],
    "locked": 15.18
-  },
-  {
-   "player_id": "00-0036358",
-   "name": "CeeDee Lamb",
-   "position": "WR",
-   "team": "DAL",
-   "opponent": "JAX",
-   "projection": 15.05,
-   "recent_avg": 15.13,
-   "season_avg": 21.26,
-   "games": 14,
-   "last_season_avg": 15.45,
-   "opp_allowed": 39.4,
-   "matchup": "Good",
-   "proj_v1": 13.02,
-   "opp_rank": 10,
-   "opp_n": 32,
-   "low": 4.3,
-   "high": 30.2,
-   "why": [
-    [
-     "Recent points",
-     0.13
-    ],
-    [
-     "Recent usage",
-     0.92
-    ],
-    [
-     "Season so far",
-     6.69
-    ],
-    [
-     "Last season",
-     1.15
-    ],
-    [
-     "Teammates and QB",
-     -0.45
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     0.13
-    ],
-    [
-     "Position",
-     -0.23
-    ]
-   ],
-   "x": [
-    15.1333,
-    7.6667,
-    0.0,
-    84.6667,
-    0.0,
-    0.0,
-    4.6667,
-    0.0,
-    0.0,
-    1.0,
-    0.0,
-    39.4,
-    21.2571,
-    11.1429,
-    0.1429,
-    14.0,
-    15.4538,
-    1.0,
-    0.0,
-    0.042,
-    0.0,
-    0.6352,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0,
-    0.042,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "locked": 15.05
   },
   {
    "player_id": "00-0039376",
@@ -3733,6 +3640,198 @@
    "locked": 14.12
   },
   {
+   "player_id": "00-0036997",
+   "name": "Javonte Williams",
+   "position": "RB",
+   "team": "DAL",
+   "opponent": "JAX",
+   "projection": 14.1,
+   "recent_avg": 16.9,
+   "season_avg": 17.29,
+   "games": 14,
+   "last_season_avg": 15.18,
+   "opp_allowed": 10.6,
+   "matchup": "Very tough",
+   "proj_v1": 14.43,
+   "opp_rank": 31,
+   "opp_n": 32,
+   "low": 4.9,
+   "high": 28.4,
+   "why": [
+    [
+     "Recent points",
+     0.16
+    ],
+    [
+     "Recent usage",
+     3.26
+    ],
+    [
+     "Season so far",
+     3.18
+    ],
+    [
+     "Last season",
+     1.12
+    ],
+    [
+     "Teammates and QB",
+     -0.04
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     -0.11
+    ],
+    [
+     "Position",
+     -0.16
+    ]
+   ],
+   "context": [
+    "Tyler Goodson (RB) back"
+   ],
+   "x": [
+    16.9,
+    2.6667,
+    19.3333,
+    16.3333,
+    66.0,
+    0.0,
+    2.6667,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    10.6,
+    17.2929,
+    2.9286,
+    17.5714,
+    14.0,
+    15.175,
+    1.0,
+    0.0757,
+    0.1188,
+    1.2785,
+    2.0084,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.0757,
+    0.1188,
+    0.0243,
+    0.0,
+    0.0
+   ],
+   "locked": 15.5
+  },
+  {
+   "player_id": "00-0039338",
+   "name": "Brock Bowers",
+   "position": "TE",
+   "team": "LV",
+   "opponent": "TEN",
+   "projection": 13.98,
+   "recent_avg": 10.77,
+   "season_avg": 17.83,
+   "games": 10,
+   "last_season_avg": 14.68,
+   "opp_allowed": 8.8,
+   "matchup": "Very tough",
+   "proj_v1": 10.17,
+   "opp_rank": 26,
+   "opp_n": 32,
+   "low": 4.1,
+   "high": 27.2,
+   "why": [
+    [
+     "Recent points",
+     0.05
+    ],
+    [
+     "Recent usage",
+     0.12
+    ],
+    [
+     "Season so far",
+     4.84
+    ],
+    [
+     "Last season",
+     1.05
+    ],
+    [
+     "Teammates and QB",
+     1.2
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     -0.13
+    ],
+    [
+     "Position",
+     0.16
+    ]
+   ],
+   "context": [
+    "Michael Mayer (TE) out"
+   ],
+   "x": [
+    10.7667,
+    6.3333,
+    0.0,
+    61.0,
+    0.0,
+    0.0,
+    4.6667,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    8.8,
+    17.83,
+    8.8,
+    0.1,
+    10.0,
+    14.6833,
+    1.0,
+    0.1041,
+    0.0215,
+    1.1209,
+    0.2318,
+    2.0735,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.1041,
+    0.0215,
+    0.1926,
+    0.0,
+    0.0
+   ],
+   "locked": 12.83
+  },
+  {
    "player_id": "00-0030565",
    "name": "Geno Smith",
    "position": "QB",
@@ -4101,7 +4200,7 @@
    "av": [
     0.0,
     0.0,
-    0.0159,
+    0.2781,
     0.0,
     0.0
    ],
@@ -4579,7 +4678,7 @@
    "position": "WR",
    "team": "JAX",
    "opponent": "DAL",
-   "projection": 13.12,
+   "projection": 13.13,
    "recent_avg": 18.27,
    "season_avg": 14.95,
    "games": 11,
@@ -4590,7 +4689,7 @@
    "opp_rank": 13,
    "opp_n": 32,
    "low": 3.7,
-   "high": 27.1,
+   "high": 27.0,
    "why": [
     [
      "Recent points",
@@ -4648,7 +4747,7 @@
     0.0184,
     0.0,
     0.3366,
-    0.0,
+    0.1353,
     0.0,
     0.0,
     0.0,
@@ -4660,7 +4759,7 @@
    "av": [
     0.0,
     0.0184,
-    0.0,
+    0.0074,
     0.0,
     0.0
    ],
@@ -4852,43 +4951,43 @@
    ]
   },
   {
-   "player_id": "00-0039338",
-   "name": "Brock Bowers",
-   "position": "TE",
-   "team": "LV",
-   "opponent": "TEN",
-   "projection": 12.83,
-   "recent_avg": 10.77,
-   "season_avg": 17.83,
-   "games": 10,
-   "last_season_avg": 14.68,
-   "opp_allowed": 8.8,
-   "matchup": "Very tough",
-   "proj_v1": 10.17,
-   "opp_rank": 26,
+   "player_id": "00-0037247",
+   "name": "George Pickens",
+   "position": "WR",
+   "team": "DAL",
+   "opponent": "JAX",
+   "projection": 12.89,
+   "recent_avg": 10.33,
+   "season_avg": 15.58,
+   "games": 13,
+   "last_season_avg": 17.17,
+   "opp_allowed": 39.4,
+   "matchup": "Good",
+   "proj_v1": 12.36,
+   "opp_rank": 10,
    "opp_n": 32,
-   "low": 3.8,
-   "high": 25.2,
+   "low": 3.6,
+   "high": 27.1,
    "why": [
     [
      "Recent points",
-     0.05
+     0.04
     ],
     [
      "Recent usage",
-     0.12
+     0.71
     ],
     [
      "Season so far",
-     4.84
+     4.33
     ],
     [
      "Last season",
-     1.05
+     1.38
     ],
     [
      "Teammates and QB",
-     0.05
+     -0.17
     ],
     [
      "First game back",
@@ -4896,37 +4995,37 @@
     ],
     [
      "Opponent",
-     -0.13
+     0.13
     ],
     [
      "Position",
-     0.16
+     -0.23
     ]
    ],
    "x": [
-    10.7667,
-    6.3333,
+    10.3333,
+    8.3333,
     0.0,
-    61.0,
+    60.0,
     0.0,
     0.0,
-    4.6667,
-    0.0,
+    4.3333,
     0.0,
     0.0,
     1.0,
-    8.8,
-    17.83,
-    8.8,
-    0.1,
-    10.0,
-    14.6833,
+    0.0,
+    39.4,
+    15.5846,
+    8.8462,
+    0.0769,
+    13.0,
+    17.1706,
     1.0,
-    0.0165,
-    0.0215,
-    0.1773,
-    0.2318,
-    0.3145,
+    0.0113,
+    0.042,
+    0.1168,
+    0.4337,
+    0.2506,
     0.0,
     0.0,
     0.0,
@@ -4936,13 +5035,13 @@
     0.0
    ],
    "av": [
-    0.0165,
-    0.0215,
-    0.0292,
+    0.0113,
+    0.042,
+    0.0243,
     0.0,
     0.0
    ],
-   "locked": 12.83
+   "locked": 12.75
   },
   {
    "player_id": "00-0035700",
@@ -5132,43 +5231,43 @@
    ]
   },
   {
-   "player_id": "00-0037247",
-   "name": "George Pickens",
+   "player_id": "00-0039337",
+   "name": "Malik Nabers",
    "position": "WR",
-   "team": "DAL",
-   "opponent": "JAX",
-   "projection": 12.75,
-   "recent_avg": 10.33,
-   "season_avg": 15.58,
-   "games": 13,
-   "last_season_avg": 17.17,
-   "opp_allowed": 39.4,
-   "matchup": "Good",
-   "proj_v1": 12.36,
-   "opp_rank": 10,
+   "team": "NYG",
+   "opponent": "DET",
+   "projection": 12.67,
+   "recent_avg": 13.23,
+   "season_avg": 14.79,
+   "games": 14,
+   "last_season_avg": 14.28,
+   "opp_allowed": 41.03,
+   "matchup": "Great",
+   "proj_v1": 12.22,
+   "opp_rank": 8,
    "opp_n": 32,
-   "low": 3.6,
-   "high": 26.8,
+   "low": 3.5,
+   "high": 26.9,
    "why": [
     [
      "Recent points",
-     0.04
+     0.1
     ],
     [
      "Recent usage",
-     0.71
+     0.53
     ],
     [
      "Season so far",
-     4.33
+     4.21
     ],
     [
      "Last season",
-     1.38
+     0.99
     ],
     [
      "Teammates and QB",
-     -0.32
+     0.23
     ],
     [
      "First game back",
@@ -5176,7 +5275,7 @@
     ],
     [
      "Opponent",
-     0.13
+     0.14
     ],
     [
      "Position",
@@ -5184,28 +5283,121 @@
     ]
    ],
    "x": [
-    10.3333,
-    8.3333,
+    13.2333,
+    7.6667,
     0.0,
-    60.0,
+    62.3333,
     0.0,
     0.0,
-    4.3333,
+    5.0,
     0.0,
     0.0,
     1.0,
     0.0,
-    39.4,
-    15.5846,
-    8.8462,
-    0.0769,
-    13.0,
-    17.1706,
+    41.0333,
+    14.7929,
+    9.0,
+    0.0,
+    14.0,
+    14.275,
+    1.0,
+    0.0365,
+    0.0351,
+    0.4827,
+    0.4648,
+    0.9255,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.0365,
+    0.0351,
+    0.0699,
+    0.0,
+    0.0
+   ],
+   "locked": 12.11
+  },
+  {
+   "player_id": "00-0039738",
+   "name": "Blake Corum",
+   "position": "RB",
+   "team": "LA",
+   "opponent": "SEA",
+   "projection": 12.61,
+   "recent_avg": 16.17,
+   "season_avg": 13.75,
+   "games": 14,
+   "last_season_avg": 7.19,
+   "opp_allowed": 10.03,
+   "matchup": "Very tough",
+   "proj_v1": 14.63,
+   "opp_rank": 32,
+   "opp_n": 32,
+   "low": 4.6,
+   "high": 24.1,
+   "why": [
+    [
+     "Recent points",
+     0.15
+    ],
+    [
+     "Recent usage",
+     4.29
+    ],
+    [
+     "Season so far",
+     1.72
+    ],
+    [
+     "Last season",
+     0.04
+    ],
+    [
+     "Teammates and QB",
+     0.0
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     -0.12
+    ],
+    [
+     "Position",
+     -0.16
+    ]
+   ],
+   "x": [
+    16.1667,
+    1.6667,
+    19.0,
+    8.6667,
+    116.3333,
+    0.0,
+    1.6667,
+    0.0,
     1.0,
     0.0,
-    0.042,
     0.0,
-    0.4337,
+    10.0333,
+    13.75,
+    2.0714,
+    13.7143,
+    14.0,
+    7.1882,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -5217,12 +5409,12 @@
    ],
    "av": [
     0.0,
-    0.042,
+    0.0,
     0.0,
     0.0,
     0.0
    ],
-   "locked": 12.75
+   "locked": 12.61
   },
   {
    "player_id": "00-0037238",
@@ -5318,43 +5510,43 @@
    "locked": 12.61
   },
   {
-   "player_id": "00-0039738",
-   "name": "Blake Corum",
-   "position": "RB",
-   "team": "LA",
-   "opponent": "SEA",
-   "projection": 12.61,
-   "recent_avg": 16.17,
-   "season_avg": 13.75,
+   "player_id": "00-0033288",
+   "name": "George Kittle",
+   "position": "TE",
+   "team": "SF",
+   "opponent": "KC",
+   "projection": 12.56,
+   "recent_avg": 13.2,
+   "season_avg": 14.23,
    "games": 14,
-   "last_season_avg": 7.19,
-   "opp_allowed": 10.03,
-   "matchup": "Very tough",
-   "proj_v1": 14.63,
-   "opp_rank": 32,
+   "last_season_avg": 14.68,
+   "opp_allowed": 20.53,
+   "matchup": "Great",
+   "proj_v1": 9.14,
+   "opp_rank": 2,
    "opp_n": 32,
-   "low": 4.6,
-   "high": 24.1,
+   "low": 3.6,
+   "high": 25.4,
    "why": [
     [
      "Recent points",
-     0.15
+     0.09
     ],
     [
      "Recent usage",
-     4.29
+     -0.6
     ],
     [
      "Season so far",
-     1.72
+     2.85
     ],
     [
      "Last season",
-     0.04
+     1.05
     ],
     [
      "Teammates and QB",
-     0.0
+     2.35
     ],
     [
      "First game back",
@@ -5362,37 +5554,41 @@
     ],
     [
      "Opponent",
-     -0.12
+     -0.03
     ],
     [
      "Position",
-     -0.16
+     0.16
     ]
    ],
+   "context": [
+    "Mike Evans (WR) out",
+    "Deebo Samuel Sr. (WR) out"
+   ],
    "x": [
-    16.1667,
-    1.6667,
-    19.0,
-    8.6667,
-    116.3333,
+    13.2,
+    5.0,
     0.0,
-    1.6667,
+    38.6667,
+    0.0,
+    0.0,
+    3.3333,
+    0.0,
+    0.0,
     0.0,
     1.0,
+    20.5333,
+    14.2286,
+    6.2857,
     0.0,
-    0.0,
-    10.0333,
-    13.75,
-    2.0714,
-    13.7143,
     14.0,
-    7.1882,
+    14.6818,
     1.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
+    0.1723,
+    0.0345,
+    2.2741,
+    0.4559,
+    4.5449,
     0.0,
     0.0,
     0.0,
@@ -5402,13 +5598,13 @@
     0.0
    ],
    "av": [
-    0.0,
-    0.0,
-    0.0,
+    0.1723,
+    0.0345,
+    0.3443,
     0.0,
     0.0
    ],
-   "locked": 12.61
+   "locked": 9.89
   },
   {
    "player_id": "00-0040014",
@@ -5684,7 +5880,7 @@
    "av": [
     0.0,
     0.0,
-    0.0098,
+    0.0699,
     0.0,
     0.0
    ],
@@ -6061,99 +6257,6 @@
     0.0
    ],
    "locked": 12.17
-  },
-  {
-   "player_id": "00-0039337",
-   "name": "Malik Nabers",
-   "position": "WR",
-   "team": "NYG",
-   "opponent": "DET",
-   "projection": 12.11,
-   "recent_avg": 13.23,
-   "season_avg": 14.79,
-   "games": 14,
-   "last_season_avg": 14.28,
-   "opp_allowed": 41.03,
-   "matchup": "Great",
-   "proj_v1": 12.22,
-   "opp_rank": 8,
-   "opp_n": 32,
-   "low": 3.4,
-   "high": 25.9,
-   "why": [
-    [
-     "Recent points",
-     0.1
-    ],
-    [
-     "Recent usage",
-     0.53
-    ],
-    [
-     "Season so far",
-     4.21
-    ],
-    [
-     "Last season",
-     0.99
-    ],
-    [
-     "Teammates and QB",
-     -0.33
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     0.14
-    ],
-    [
-     "Position",
-     -0.23
-    ]
-   ],
-   "x": [
-    13.2333,
-    7.6667,
-    0.0,
-    62.3333,
-    0.0,
-    0.0,
-    5.0,
-    0.0,
-    0.0,
-    1.0,
-    0.0,
-    41.0333,
-    14.7929,
-    9.0,
-    0.0,
-    14.0,
-    14.275,
-    1.0,
-    0.0,
-    0.0351,
-    0.0,
-    0.4648,
-    0.1297,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0,
-    0.0351,
-    0.0098,
-    0.0,
-    0.0
-   ],
-   "locked": 12.11
   },
   {
    "player_id": "00-0037228",
@@ -6625,6 +6728,102 @@
    "locked": 11.79
   },
   {
+   "player_id": "00-0035719",
+   "name": "Deebo Samuel Sr.",
+   "position": "WR",
+   "team": "SF",
+   "opponent": "KC",
+   "projection": 11.63,
+   "recent_avg": 13.53,
+   "season_avg": 13.46,
+   "games": 10,
+   "last_season_avg": 11.76,
+   "opp_allowed": 18.57,
+   "matchup": "Very tough",
+   "proj_v1": 12.4,
+   "opp_rank": 31,
+   "opp_n": 32,
+   "low": 3.4,
+   "high": 23.9,
+   "why": [
+    [
+     "Recent points",
+     0.1
+    ],
+    [
+     "Recent usage",
+     1.12
+    ],
+    [
+     "Season so far",
+     2.14
+    ],
+    [
+     "Last season",
+     0.66
+    ],
+    [
+     "Teammates and QB",
+     1.2
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     -0.05
+    ],
+    [
+     "Position",
+     -0.23
+    ]
+   ],
+   "context": [
+    "Mike Evans (WR) out"
+   ],
+   "x": [
+    13.5333,
+    7.0,
+    2.3333,
+    72.6667,
+    9.3333,
+    0.0,
+    5.3333,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    18.5667,
+    13.46,
+    4.8,
+    2.1,
+    10.0,
+    11.7625,
+    1.0,
+    0.0965,
+    0.0345,
+    1.3066,
+    0.4674,
+    2.6136,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.0965,
+    0.0345,
+    0.1931,
+    0.0,
+    0.0
+   ],
+   "locked": 10.1
+  },
+  {
    "player_id": "00-0036554",
    "name": "Nico Collins",
    "position": "WR",
@@ -6803,11 +7002,104 @@
    "av": [
     0.0,
     0.0,
-    0.0,
+    0.0263,
     0.0,
     0.0
    ],
    "locked": 11.49
+  },
+  {
+   "player_id": "00-0037838",
+   "name": "Isaiah Likely",
+   "position": "TE",
+   "team": "NYG",
+   "opponent": "DET",
+   "projection": 11.44,
+   "recent_avg": 14.1,
+   "season_avg": 14.81,
+   "games": 14,
+   "last_season_avg": 5.14,
+   "opp_allowed": 14.27,
+   "matchup": "Good",
+   "proj_v1": 13.29,
+   "opp_rank": 12,
+   "opp_n": 32,
+   "low": 3.0,
+   "high": 23.1,
+   "why": [
+    [
+     "Recent points",
+     0.11
+    ],
+    [
+     "Recent usage",
+     0.76
+    ],
+    [
+     "Season so far",
+     3.79
+    ],
+    [
+     "Last season",
+     -0.23
+    ],
+    [
+     "Teammates and QB",
+     0.25
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     -0.08
+    ],
+    [
+     "Position",
+     0.16
+    ]
+   ],
+   "x": [
+    14.1,
+    9.3333,
+    0.0,
+    47.6667,
+    0.0,
+    0.0,
+    5.3333,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    14.2667,
+    14.8071,
+    8.0714,
+    0.0,
+    14.0,
+    5.1417,
+    1.0,
+    0.0365,
+    0.0351,
+    0.5143,
+    0.4952,
+    0.9861,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.0365,
+    0.0351,
+    0.0699,
+    0.0,
+    0.0
+   ],
+   "locked": 10.85
   },
   {
    "player_id": "00-0036410",
@@ -6901,6 +7193,99 @@
     0.0
    ],
    "locked": 11.41
+  },
+  {
+   "player_id": "00-0040719",
+   "name": "Bhayshul Tuten",
+   "position": "RB",
+   "team": "JAX",
+   "opponent": "DAL",
+   "projection": 11.39,
+   "recent_avg": 12.03,
+   "season_avg": 15.3,
+   "games": 12,
+   "last_season_avg": 5.91,
+   "opp_allowed": 27.37,
+   "matchup": "Great",
+   "proj_v1": 12.35,
+   "opp_rank": 3,
+   "opp_n": 32,
+   "low": 3.7,
+   "high": 22.5,
+   "why": [
+    [
+     "Recent points",
+     0.07
+    ],
+    [
+     "Recent usage",
+     2.43
+    ],
+    [
+     "Season so far",
+     2.31
+    ],
+    [
+     "Last season",
+     -0.13
+    ],
+    [
+     "Teammates and QB",
+     0.15
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     0.03
+    ],
+    [
+     "Position",
+     -0.16
+    ]
+   ],
+   "x": [
+    12.0333,
+    2.0,
+    17.0,
+    6.3333,
+    60.6667,
+    0.0,
+    1.3333,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    27.3667,
+    15.3,
+    2.1667,
+    16.5833,
+    12.0,
+    5.9067,
+    1.0,
+    0.0108,
+    0.0,
+    0.1294,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.0108,
+    0.0,
+    0.0202,
+    0.0,
+    0.0
+   ],
+   "locked": 11.25
   },
   {
    "player_id": "00-0037740",
@@ -7091,99 +7476,6 @@
     1.0,
     0.0
    ]
-  },
-  {
-   "player_id": "00-0040719",
-   "name": "Bhayshul Tuten",
-   "position": "RB",
-   "team": "JAX",
-   "opponent": "DAL",
-   "projection": 11.25,
-   "recent_avg": 12.03,
-   "season_avg": 15.3,
-   "games": 12,
-   "last_season_avg": 5.91,
-   "opp_allowed": 27.37,
-   "matchup": "Great",
-   "proj_v1": 12.35,
-   "opp_rank": 3,
-   "opp_n": 32,
-   "low": 3.6,
-   "high": 22.2,
-   "why": [
-    [
-     "Recent points",
-     0.07
-    ],
-    [
-     "Recent usage",
-     2.43
-    ],
-    [
-     "Season so far",
-     2.31
-    ],
-    [
-     "Last season",
-     -0.13
-    ],
-    [
-     "Teammates and QB",
-     0.0
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     0.03
-    ],
-    [
-     "Position",
-     -0.16
-    ]
-   ],
-   "x": [
-    12.0333,
-    2.0,
-    17.0,
-    6.3333,
-    60.6667,
-    0.0,
-    1.3333,
-    0.0,
-    1.0,
-    0.0,
-    0.0,
-    27.3667,
-    15.3,
-    2.1667,
-    16.5833,
-    12.0,
-    5.9067,
-    1.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "locked": 11.25
   },
   {
    "player_id": "00-0041438",
@@ -7464,99 +7756,6 @@
    "locked": 10.91
   },
   {
-   "player_id": "00-0037838",
-   "name": "Isaiah Likely",
-   "position": "TE",
-   "team": "NYG",
-   "opponent": "DET",
-   "projection": 10.85,
-   "recent_avg": 14.1,
-   "season_avg": 14.81,
-   "games": 14,
-   "last_season_avg": 5.14,
-   "opp_allowed": 14.27,
-   "matchup": "Good",
-   "proj_v1": 13.29,
-   "opp_rank": 12,
-   "opp_n": 32,
-   "low": 2.8,
-   "high": 22.1,
-   "why": [
-    [
-     "Recent points",
-     0.11
-    ],
-    [
-     "Recent usage",
-     0.76
-    ],
-    [
-     "Season so far",
-     3.79
-    ],
-    [
-     "Last season",
-     -0.23
-    ],
-    [
-     "Teammates and QB",
-     -0.35
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     -0.08
-    ],
-    [
-     "Position",
-     0.16
-    ]
-   ],
-   "x": [
-    14.1,
-    9.3333,
-    0.0,
-    47.6667,
-    0.0,
-    0.0,
-    5.3333,
-    0.0,
-    0.0,
-    0.0,
-    1.0,
-    14.2667,
-    14.8071,
-    8.0714,
-    0.0,
-    14.0,
-    5.1417,
-    1.0,
-    0.0,
-    0.0351,
-    0.0,
-    0.4952,
-    0.1382,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0,
-    0.0351,
-    0.0098,
-    0.0,
-    0.0
-   ],
-   "locked": 10.85
-  },
-  {
    "player_id": "00-0040663",
    "name": "Harold Fannin Jr.",
    "position": "TE",
@@ -7748,7 +7947,7 @@
    "position": "WR",
    "team": "JAX",
    "opponent": "DAL",
-   "projection": 10.67,
+   "projection": 10.68,
    "recent_avg": 13.7,
    "season_avg": 10.54,
    "games": 14,
@@ -7758,7 +7957,7 @@
    "proj_v1": 14.84,
    "opp_rank": 13,
    "opp_n": 32,
-   "low": 3.0,
+   "low": 2.9,
    "high": 23.4,
    "why": [
     [
@@ -7779,7 +7978,7 @@
     ],
     [
      "Teammates and QB",
-     0.0
+     0.01
     ],
     [
      "First game back",
@@ -7817,7 +8016,7 @@
     0.0,
     0.0,
     0.0,
-    0.0,
+    0.1756,
     0.0,
     0.0,
     0.0,
@@ -7829,7 +8028,7 @@
    "av": [
     0.0,
     0.0,
-    0.0,
+    0.0128,
     0.0,
     0.0
    ],
@@ -8487,6 +8686,102 @@
    ]
   },
   {
+   "player_id": "00-0031408",
+   "name": "Mike Evans",
+   "position": "WR",
+   "team": "SF",
+   "opponent": "KC",
+   "projection": 10.21,
+   "recent_avg": 9.27,
+   "season_avg": 13.24,
+   "games": 11,
+   "last_season_avg": 10.6,
+   "opp_allowed": 18.57,
+   "matchup": "Very tough",
+   "proj_v1": 9.02,
+   "opp_rank": 31,
+   "opp_n": 32,
+   "low": 2.6,
+   "high": 21.8,
+   "why": [
+    [
+     "Recent points",
+     0.02
+    ],
+    [
+     "Recent usage",
+     -0.15
+    ],
+    [
+     "Season so far",
+     2.66
+    ],
+    [
+     "Last season",
+     0.5
+    ],
+    [
+     "Teammates and QB",
+     0.76
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     -0.05
+    ],
+    [
+     "Position",
+     -0.23
+    ]
+   ],
+   "context": [
+    "Deebo Samuel Sr. (WR) out"
+   ],
+   "x": [
+    9.2667,
+    5.3333,
+    0.0,
+    59.3333,
+    0.0,
+    0.0,
+    3.3333,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    18.5667,
+    13.2364,
+    6.3636,
+    0.0,
+    11.0,
+    10.6,
+    1.0,
+    0.0848,
+    0.0345,
+    0.7863,
+    0.32,
+    1.5278,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.0848,
+    0.0345,
+    0.1649,
+    0.0,
+    0.0
+   ],
+   "locked": 9.21
+  },
+  {
    "player_id": "00-0035640",
    "name": "DK Metcalf",
    "position": "WR",
@@ -8578,99 +8873,6 @@
     0.0
    ],
    "locked": 10.18
-  },
-  {
-   "player_id": "00-0035719",
-   "name": "Deebo Samuel Sr.",
-   "position": "WR",
-   "team": "SF",
-   "opponent": "KC",
-   "projection": 10.1,
-   "recent_avg": 13.53,
-   "season_avg": 13.46,
-   "games": 10,
-   "last_season_avg": 11.76,
-   "opp_allowed": 18.57,
-   "matchup": "Very tough",
-   "proj_v1": 12.4,
-   "opp_rank": 31,
-   "opp_n": 32,
-   "low": 3.0,
-   "high": 21.4,
-   "why": [
-    [
-     "Recent points",
-     0.1
-    ],
-    [
-     "Recent usage",
-     1.12
-    ],
-    [
-     "Season so far",
-     2.14
-    ],
-    [
-     "Last season",
-     0.66
-    ],
-    [
-     "Teammates and QB",
-     -0.33
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     -0.05
-    ],
-    [
-     "Position",
-     -0.23
-    ]
-   ],
-   "x": [
-    13.5333,
-    7.0,
-    2.3333,
-    72.6667,
-    9.3333,
-    0.0,
-    5.3333,
-    0.0,
-    0.0,
-    1.0,
-    0.0,
-    18.5667,
-    13.46,
-    4.8,
-    2.1,
-    10.0,
-    11.7625,
-    1.0,
-    0.0,
-    0.0345,
-    0.0,
-    0.4674,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0,
-    0.0345,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "locked": 10.1
   },
   {
    "player_id": "00-0039919",
@@ -8861,43 +9063,43 @@
    "locked": 10.01
   },
   {
-   "player_id": "00-0033288",
-   "name": "George Kittle",
-   "position": "TE",
+   "player_id": "00-0030279",
+   "name": "Keenan Allen",
+   "position": "WR",
    "team": "SF",
    "opponent": "KC",
-   "projection": 9.89,
-   "recent_avg": 13.2,
-   "season_avg": 14.23,
+   "projection": 9.97,
+   "recent_avg": 10.7,
+   "season_avg": 9.6,
    "games": 14,
-   "last_season_avg": 14.68,
-   "opp_allowed": 20.53,
-   "matchup": "Great",
-   "proj_v1": 9.14,
-   "opp_rank": 2,
+   "last_season_avg": 10.75,
+   "opp_allowed": 18.57,
+   "matchup": "Very tough",
+   "proj_v1": 7.98,
+   "opp_rank": 31,
    "opp_n": 32,
-   "low": 2.9,
-   "high": 21.0,
+   "low": 2.5,
+   "high": 22.2,
    "why": [
     [
      "Recent points",
-     0.09
+     0.05
     ],
     [
      "Recent usage",
-     -0.6
+     -0.69
     ],
     [
      "Season so far",
-     2.85
+     1.68
     ],
     [
      "Last season",
-     1.05
+     0.52
     ],
     [
      "Teammates and QB",
-     -0.33
+     1.99
     ],
     [
      "First game back",
@@ -8905,37 +9107,41 @@
     ],
     [
      "Opponent",
-     -0.03
+     -0.05
     ],
     [
      "Position",
-     0.16
+     -0.23
     ]
    ],
+   "context": [
+    "Mike Evans (WR) out",
+    "Deebo Samuel Sr. (WR) out"
+   ],
    "x": [
-    13.2,
-    5.0,
+    10.7,
+    4.3333,
     0.0,
-    38.6667,
+    47.0,
     0.0,
     0.0,
-    3.3333,
-    0.0,
+    4.0,
     0.0,
     0.0,
     1.0,
-    20.5333,
-    14.2286,
-    6.2857,
+    0.0,
+    18.5667,
+    9.6,
+    6.0714,
     0.0,
     14.0,
-    14.6818,
+    10.7471,
     1.0,
-    0.0,
+    0.1723,
     0.0345,
-    0.0,
-    0.4559,
-    0.0,
+    1.8434,
+    0.3695,
+    3.6841,
     0.0,
     0.0,
     0.0,
@@ -8945,13 +9151,13 @@
     0.0
    ],
    "av": [
-    0.0,
+    0.1723,
     0.0345,
-    0.0,
+    0.3443,
     0.0,
     0.0
    ],
-   "locked": 9.89
+   "locked": 7.71
   },
   {
    "player_id": "00-0041368",
@@ -9608,102 +9814,6 @@
    ]
   },
   {
-   "player_id": "00-0041070",
-   "name": "Reggie Virgil",
-   "position": "WR",
-   "team": "ARI",
-   "opponent": "NO",
-   "projection": 9.36,
-   "recent_avg": 15.93,
-   "season_avg": 10.54,
-   "games": 5,
-   "last_season_avg": null,
-   "opp_allowed": 37.37,
-   "matchup": "Good",
-   "proj_v1": 11.44,
-   "opp_rank": 11,
-   "opp_n": 32,
-   "low": 2.1,
-   "high": 21.2,
-   "why": [
-    [
-     "Recent points",
-     0.14
-    ],
-    [
-     "Recent usage",
-     0.31
-    ],
-    [
-     "Season so far",
-     1.43
-    ],
-    [
-     "Last season",
-     -0.45
-    ],
-    [
-     "Teammates and QB",
-     1.37
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     0.11
-    ],
-    [
-     "Position",
-     -0.23
-    ]
-   ],
-   "context": [
-    "Michael Wilson (WR) out"
-   ],
-   "x": [
-    15.9333,
-    6.0,
-    0.0,
-    72.6667,
-    0.0,
-    0.0,
-    2.6667,
-    0.0,
-    0.0,
-    1.0,
-    0.0,
-    37.3667,
-    10.54,
-    5.0,
-    0.0,
-    5.0,
-    0.0,
-    0.0,
-    0.0762,
-    0.0,
-    1.2143,
-    0.0,
-    1.9676,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0762,
-    0.0,
-    0.1235,
-    0.0,
-    0.0
-   ],
-   "locked": 9.36
-  },
-  {
    "player_id": "00-0040666",
    "name": "Omarion Hampton",
    "position": "RB",
@@ -9800,6 +9910,198 @@
    "locked": 9.36
   },
   {
+   "player_id": "00-0041070",
+   "name": "Reggie Virgil",
+   "position": "WR",
+   "team": "ARI",
+   "opponent": "NO",
+   "projection": 9.36,
+   "recent_avg": 15.93,
+   "season_avg": 10.54,
+   "games": 5,
+   "last_season_avg": null,
+   "opp_allowed": 37.37,
+   "matchup": "Good",
+   "proj_v1": 11.44,
+   "opp_rank": 11,
+   "opp_n": 32,
+   "low": 2.1,
+   "high": 21.2,
+   "why": [
+    [
+     "Recent points",
+     0.14
+    ],
+    [
+     "Recent usage",
+     0.31
+    ],
+    [
+     "Season so far",
+     1.43
+    ],
+    [
+     "Last season",
+     -0.45
+    ],
+    [
+     "Teammates and QB",
+     1.37
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     0.11
+    ],
+    [
+     "Position",
+     -0.23
+    ]
+   ],
+   "context": [
+    "Michael Wilson (WR) out"
+   ],
+   "x": [
+    15.9333,
+    6.0,
+    0.0,
+    72.6667,
+    0.0,
+    0.0,
+    2.6667,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    37.3667,
+    10.54,
+    5.0,
+    0.0,
+    5.0,
+    0.0,
+    0.0,
+    0.0762,
+    0.0,
+    1.2143,
+    0.0,
+    1.9676,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.0762,
+    0.0,
+    0.1235,
+    0.0,
+    0.0
+   ],
+   "locked": 9.36
+  },
+  {
+   "player_id": "00-0038563",
+   "name": "Tre Tucker",
+   "position": "WR",
+   "team": "LV",
+   "opponent": "TEN",
+   "projection": 9.31,
+   "recent_avg": 10.87,
+   "season_avg": 10.77,
+   "games": 14,
+   "last_season_avg": 9.51,
+   "opp_allowed": 31.37,
+   "matchup": "Tough",
+   "proj_v1": 7.74,
+   "opp_rank": 19,
+   "opp_n": 32,
+   "low": 2.3,
+   "high": 20.7,
+   "why": [
+    [
+     "Recent points",
+     0.05
+    ],
+    [
+     "Recent usage",
+     -0.84
+    ],
+    [
+     "Season so far",
+     1.77
+    ],
+    [
+     "Last season",
+     0.35
+    ],
+    [
+     "Teammates and QB",
+     1.46
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     0.06
+    ],
+    [
+     "Position",
+     -0.23
+    ]
+   ],
+   "context": [
+    "Michael Mayer (TE) out"
+   ],
+   "x": [
+    10.8667,
+    3.6667,
+    0.3333,
+    40.3333,
+    1.6667,
+    0.0,
+    2.6667,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    31.3667,
+    10.7714,
+    5.6429,
+    0.2143,
+    14.0,
+    9.5118,
+    1.0,
+    0.108,
+    0.0,
+    1.1733,
+    0.0,
+    3.0224,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.108,
+    0.0,
+    0.2781,
+    0.0,
+    0.0
+   ],
+   "locked": 7.98
+  },
+  {
    "player_id": "00-0039915",
    "name": "Ladd McConkey",
    "position": "WR",
@@ -9891,99 +10193,6 @@
     0.0
    ],
    "locked": 9.22
-  },
-  {
-   "player_id": "00-0031408",
-   "name": "Mike Evans",
-   "position": "WR",
-   "team": "SF",
-   "opponent": "KC",
-   "projection": 9.21,
-   "recent_avg": 9.27,
-   "season_avg": 13.24,
-   "games": 11,
-   "last_season_avg": 10.6,
-   "opp_allowed": 18.57,
-   "matchup": "Very tough",
-   "proj_v1": 9.02,
-   "opp_rank": 31,
-   "opp_n": 32,
-   "low": 2.3,
-   "high": 19.9,
-   "why": [
-    [
-     "Recent points",
-     0.02
-    ],
-    [
-     "Recent usage",
-     -0.15
-    ],
-    [
-     "Season so far",
-     2.66
-    ],
-    [
-     "Last season",
-     0.5
-    ],
-    [
-     "Teammates and QB",
-     -0.24
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     -0.05
-    ],
-    [
-     "Position",
-     -0.23
-    ]
-   ],
-   "x": [
-    9.2667,
-    5.3333,
-    0.0,
-    59.3333,
-    0.0,
-    0.0,
-    3.3333,
-    0.0,
-    0.0,
-    1.0,
-    0.0,
-    18.5667,
-    13.2364,
-    6.3636,
-    0.0,
-    11.0,
-    10.6,
-    1.0,
-    0.0,
-    0.0345,
-    0.0,
-    0.32,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0,
-    0.0345,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "locked": 9.21
   },
   {
    "player_id": "00-0037263",
@@ -11763,43 +11972,43 @@
    "locked": 7.99
   },
   {
-   "player_id": "00-0038563",
-   "name": "Tre Tucker",
+   "player_id": "00-0040170",
+   "name": "Elic Ayomanor",
    "position": "WR",
-   "team": "LV",
-   "opponent": "TEN",
+   "team": "TEN",
+   "opponent": "LV",
    "projection": 7.98,
-   "recent_avg": 10.87,
-   "season_avg": 10.77,
+   "recent_avg": 12.43,
+   "season_avg": 7.63,
    "games": 14,
-   "last_season_avg": 9.51,
-   "opp_allowed": 31.37,
-   "matchup": "Tough",
-   "proj_v1": 7.74,
-   "opp_rank": 19,
+   "last_season_avg": 7.28,
+   "opp_allowed": 43.83,
+   "matchup": "Great",
+   "proj_v1": 8.48,
+   "opp_rank": 4,
    "opp_n": 32,
    "low": 2.0,
-   "high": 18.4,
+   "high": 18.8,
    "why": [
     [
      "Recent points",
-     0.05
+     0.08
     ],
     [
      "Recent usage",
-     -0.84
+     -0.77
     ],
     [
      "Season so far",
-     1.77
+     0.25
     ],
     [
      "Last season",
-     0.35
+     0.05
     ],
     [
      "Teammates and QB",
-     0.13
+     1.74
     ],
     [
      "First game back",
@@ -11807,37 +12016,40 @@
     ],
     [
      "Opponent",
-     0.06
+     0.17
     ],
     [
      "Position",
      -0.23
     ]
    ],
+   "context": [
+    "Carnell Tate (WR) out"
+   ],
    "x": [
-    10.8667,
-    3.6667,
+    12.4333,
+    4.0,
     0.3333,
-    40.3333,
-    1.6667,
+    44.0,
+    0.3333,
     0.0,
-    2.6667,
+    4.0,
     0.0,
     0.0,
     1.0,
     0.0,
-    31.3667,
-    10.7714,
-    5.6429,
-    0.2143,
+    43.8333,
+    7.6286,
+    3.9286,
+    0.0714,
     14.0,
-    9.5118,
+    7.2812,
     1.0,
-    0.0097,
+    0.1176,
     0.0,
-    0.105,
+    1.4616,
     0.0,
-    0.1725,
+    3.0266,
     0.0,
     0.0,
     0.0,
@@ -11847,13 +12059,205 @@
     0.0
    ],
    "av": [
-    0.0097,
+    0.1176,
     0.0,
-    0.0159,
+    0.2434,
     0.0,
     0.0
    ],
-   "locked": 7.98
+   "locked": 6.24
+  },
+  {
+   "player_id": "00-0040584",
+   "name": "Gunnar Helm",
+   "position": "TE",
+   "team": "TEN",
+   "opponent": "LV",
+   "projection": 7.87,
+   "recent_avg": 9.97,
+   "season_avg": 6.32,
+   "games": 13,
+   "last_season_avg": 5.73,
+   "opp_allowed": 13.57,
+   "matchup": "Good",
+   "proj_v1": 9.4,
+   "opp_rank": 15,
+   "opp_n": 32,
+   "low": 1.8,
+   "high": 17.8,
+   "why": [
+    [
+     "Recent points",
+     0.04
+    ],
+    [
+     "Recent usage",
+     -0.32
+    ],
+    [
+     "Season so far",
+     0.08
+    ],
+    [
+     "Last season",
+     -0.15
+    ],
+    [
+     "Teammates and QB",
+     1.46
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     -0.09
+    ],
+    [
+     "Position",
+     0.16
+    ]
+   ],
+   "context": [
+    "Carnell Tate (WR) out"
+   ],
+   "x": [
+    9.9667,
+    6.0,
+    0.0,
+    39.6667,
+    0.0,
+    0.0,
+    4.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    13.5667,
+    6.3154,
+    4.2308,
+    0.0,
+    13.0,
+    5.7313,
+    1.0,
+    0.1176,
+    0.0,
+    1.1716,
+    0.0,
+    2.4262,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.1176,
+    0.0,
+    0.2434,
+    0.0,
+    0.0
+   ],
+   "locked": 6.41
+  },
+  {
+   "player_id": "00-0040522",
+   "name": "Xavier Restrepo",
+   "position": "WR",
+   "team": "TEN",
+   "opponent": "LV",
+   "projection": 7.77,
+   "recent_avg": 10.8,
+   "season_avg": 5.96,
+   "games": 7,
+   "last_season_avg": 3.55,
+   "opp_allowed": 43.83,
+   "matchup": "Great",
+   "proj_v1": 11.07,
+   "opp_rank": 4,
+   "opp_n": 32,
+   "low": 1.9,
+   "high": 18.3,
+   "why": [
+    [
+     "Recent points",
+     0.05
+    ],
+    [
+     "Recent usage",
+     0.07
+    ],
+    [
+     "Season so far",
+     -0.09
+    ],
+    [
+     "Last season",
+     -0.45
+    ],
+    [
+     "Teammates and QB",
+     1.56
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     0.17
+    ],
+    [
+     "Position",
+     -0.23
+    ]
+   ],
+   "context": [
+    "Carnell Tate (WR) out"
+   ],
+   "x": [
+    10.8,
+    7.3333,
+    0.0,
+    44.6667,
+    0.0,
+    0.0,
+    6.3333,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    43.8333,
+    5.9571,
+    4.0,
+    0.0,
+    7.0,
+    3.55,
+    1.0,
+    0.1176,
+    0.0,
+    1.2696,
+    0.0,
+    2.629,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.1176,
+    0.0,
+    0.2434,
+    0.0,
+    0.0
+   ],
+   "locked": 6.21
   },
   {
    "player_id": "00-0040870",
@@ -11947,99 +12351,6 @@
     0.0
    ],
    "locked": 7.72
-  },
-  {
-   "player_id": "00-0030279",
-   "name": "Keenan Allen",
-   "position": "WR",
-   "team": "SF",
-   "opponent": "KC",
-   "projection": 7.71,
-   "recent_avg": 10.7,
-   "season_avg": 9.6,
-   "games": 14,
-   "last_season_avg": 10.75,
-   "opp_allowed": 18.57,
-   "matchup": "Very tough",
-   "proj_v1": 7.98,
-   "opp_rank": 31,
-   "opp_n": 32,
-   "low": 2.0,
-   "high": 18.2,
-   "why": [
-    [
-     "Recent points",
-     0.05
-    ],
-    [
-     "Recent usage",
-     -0.69
-    ],
-    [
-     "Season so far",
-     1.68
-    ],
-    [
-     "Last season",
-     0.52
-    ],
-    [
-     "Teammates and QB",
-     -0.27
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     -0.05
-    ],
-    [
-     "Position",
-     -0.23
-    ]
-   ],
-   "x": [
-    10.7,
-    4.3333,
-    0.0,
-    47.0,
-    0.0,
-    0.0,
-    4.0,
-    0.0,
-    0.0,
-    1.0,
-    0.0,
-    18.5667,
-    9.6,
-    6.0714,
-    0.0,
-    14.0,
-    10.7471,
-    1.0,
-    0.0,
-    0.0345,
-    0.0,
-    0.3695,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0,
-    0.0345,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "locked": 7.71
   },
   {
    "player_id": "00-0039849",
@@ -13917,98 +14228,100 @@
    "locked": 6.81
   },
   {
-   "player_id": "00-0032950",
-   "name": "Carson Wentz",
-   "position": "QB",
-   "team": "MIN",
-   "opponent": "WAS",
-   "projection": 6.73,
-   "recent_avg": 1.57,
-   "season_avg": 5.98,
-   "games": 4,
-   "last_season_avg": 14.07,
-   "opp_allowed": 21.21,
-   "matchup": "Great",
-   "proj_v1": 8.71,
-   "opp_rank": 8,
+   "player_id": "00-0040729",
+   "name": "Jack Bech",
+   "position": "WR",
+   "team": "LV",
+   "opponent": "TEN",
+   "projection": 6.78,
+   "recent_avg": 10.5,
+   "season_avg": 7.46,
+   "games": 7,
+   "last_season_avg": 3.03,
+   "opp_allowed": 31.37,
+   "matchup": "Tough",
+   "proj_v1": 7.94,
+   "opp_rank": 19,
    "opp_n": 32,
    "low": 1.4,
-   "high": 18.2,
+   "high": 16.1,
    "why": [
     [
      "Recent points",
-     -0.11
+     0.05
     ],
     [
      "Recent usage",
-     0.5
+     -0.75
     ],
     [
      "Season so far",
-     -1.75
+     0.19
     ],
     [
      "Last season",
-     0.97
+     -0.52
     ],
     [
      "Teammates and QB",
-     0.0
+     1.29
     ],
     [
      "First game back",
-     -0.51
+     0.0
     ],
     [
      "Opponent",
-     -0.02
+     0.06
     ],
     [
      "Position",
-     0.97
+     -0.23
     ]
    ],
-   "returning_weeks": 5,
-   "x": [
-    1.5733,
-    0.0,
-    1.3333,
-    0.0,
-    2.0,
-    84.3333,
-    0.0,
-    1.0,
-    0.0,
-    0.0,
-    0.0,
-    21.2067,
-    5.985,
-    0.0,
-    2.25,
-    4.0,
-    14.068,
-    1.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    1.0,
-    1.5733
+   "context": [
+    "Michael Mayer (TE) out"
    ],
-   "av": [
+   "x": [
+    10.5,
+    4.0,
+    0.0,
+    48.3333,
     0.0,
     0.0,
-    0.1049,
+    3.6667,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    31.3667,
+    7.4571,
+    3.8571,
+    0.0,
+    7.0,
+    3.0286,
+    1.0,
+    0.0984,
+    0.0,
+    1.033,
+    0.0,
+    2.5034,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
     0.0,
     0.0
    ],
-   "locked": 6.73
+   "av": [
+    0.0984,
+    0.0,
+    0.2384,
+    0.0,
+    0.0
+   ],
+   "locked": 5.62
   },
   {
    "player_id": "00-0039890",
@@ -14098,6 +14411,100 @@
     0.0,
     0.0179,
     0.0,
+    0.0,
+    0.0
+   ],
+   "locked": 6.73
+  },
+  {
+   "player_id": "00-0032950",
+   "name": "Carson Wentz",
+   "position": "QB",
+   "team": "MIN",
+   "opponent": "WAS",
+   "projection": 6.73,
+   "recent_avg": 1.57,
+   "season_avg": 5.98,
+   "games": 4,
+   "last_season_avg": 14.07,
+   "opp_allowed": 21.21,
+   "matchup": "Great",
+   "proj_v1": 8.71,
+   "opp_rank": 8,
+   "opp_n": 32,
+   "low": 1.4,
+   "high": 18.2,
+   "why": [
+    [
+     "Recent points",
+     -0.11
+    ],
+    [
+     "Recent usage",
+     0.5
+    ],
+    [
+     "Season so far",
+     -1.75
+    ],
+    [
+     "Last season",
+     0.97
+    ],
+    [
+     "Teammates and QB",
+     0.0
+    ],
+    [
+     "First game back",
+     -0.51
+    ],
+    [
+     "Opponent",
+     -0.02
+    ],
+    [
+     "Position",
+     0.97
+    ]
+   ],
+   "returning_weeks": 5,
+   "x": [
+    1.5733,
+    0.0,
+    1.3333,
+    0.0,
+    2.0,
+    84.3333,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    21.2067,
+    5.985,
+    0.0,
+    2.25,
+    4.0,
+    14.068,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.5733
+   ],
+   "av": [
+    0.0,
+    0.0,
+    0.1049,
     0.0,
     0.0
    ],
@@ -14577,6 +14984,99 @@
    "locked": 6.64
   },
   {
+   "player_id": "00-0039410",
+   "name": "Ryan Flournoy",
+   "position": "WR",
+   "team": "DAL",
+   "opponent": "JAX",
+   "projection": 6.61,
+   "recent_avg": 5.87,
+   "season_avg": 9.27,
+   "games": 13,
+   "last_season_avg": 7.6,
+   "opp_allowed": 39.4,
+   "matchup": "Good",
+   "proj_v1": 6.87,
+   "opp_rank": 10,
+   "opp_n": 32,
+   "low": 1.6,
+   "high": 16.3,
+   "why": [
+    [
+     "Recent points",
+     -0.04
+    ],
+    [
+     "Recent usage",
+     -1.13
+    ],
+    [
+     "Season so far",
+     1.15
+    ],
+    [
+     "Last season",
+     0.1
+    ],
+    [
+     "Teammates and QB",
+     -0.07
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     0.13
+    ],
+    [
+     "Position",
+     -0.23
+    ]
+   ],
+   "x": [
+    5.8667,
+    4.0,
+    0.0,
+    25.3333,
+    0.0,
+    0.0,
+    3.3333,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    39.4,
+    9.2692,
+    5.0769,
+    0.0769,
+    13.0,
+    7.6,
+    1.0,
+    0.0062,
+    0.0261,
+    0.0362,
+    0.1531,
+    0.1317,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.0062,
+    0.0261,
+    0.0224,
+    0.0,
+    0.0
+   ],
+   "locked": 6.56
+  },
+  {
    "player_id": "00-0038400",
    "name": "Tanner McKee",
    "position": "QB",
@@ -14761,99 +15261,6 @@
    ]
   },
   {
-   "player_id": "00-0039410",
-   "name": "Ryan Flournoy",
-   "position": "WR",
-   "team": "DAL",
-   "opponent": "JAX",
-   "projection": 6.56,
-   "recent_avg": 5.87,
-   "season_avg": 9.27,
-   "games": 13,
-   "last_season_avg": 7.6,
-   "opp_allowed": 39.4,
-   "matchup": "Good",
-   "proj_v1": 6.87,
-   "opp_rank": 10,
-   "opp_n": 32,
-   "low": 1.6,
-   "high": 16.1,
-   "why": [
-    [
-     "Recent points",
-     -0.04
-    ],
-    [
-     "Recent usage",
-     -1.13
-    ],
-    [
-     "Season so far",
-     1.15
-    ],
-    [
-     "Last season",
-     0.1
-    ],
-    [
-     "Teammates and QB",
-     -0.12
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     0.13
-    ],
-    [
-     "Position",
-     -0.23
-    ]
-   ],
-   "x": [
-    5.8667,
-    4.0,
-    0.0,
-    25.3333,
-    0.0,
-    0.0,
-    3.3333,
-    0.0,
-    0.0,
-    1.0,
-    0.0,
-    39.4,
-    9.2692,
-    5.0769,
-    0.0769,
-    13.0,
-    7.6,
-    1.0,
-    0.0,
-    0.0261,
-    0.0,
-    0.1531,
-    0.0593,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0,
-    0.0261,
-    0.0101,
-    0.0,
-    0.0
-   ],
-   "locked": 6.56
-  },
-  {
    "player_id": "00-0036972",
    "name": "Mac Jones",
    "position": "QB",
@@ -14940,7 +15347,7 @@
    "av": [
     0.0,
     0.0,
-    0.0,
+    0.4342,
     0.0,
     0.0
    ],
@@ -15038,99 +15445,6 @@
     0.0
    ],
    "locked": 6.46
-  },
-  {
-   "player_id": "00-0040584",
-   "name": "Gunnar Helm",
-   "position": "TE",
-   "team": "TEN",
-   "opponent": "LV",
-   "projection": 6.41,
-   "recent_avg": 9.97,
-   "season_avg": 6.32,
-   "games": 13,
-   "last_season_avg": 5.73,
-   "opp_allowed": 13.57,
-   "matchup": "Good",
-   "proj_v1": 9.4,
-   "opp_rank": 15,
-   "opp_n": 32,
-   "low": 1.5,
-   "high": 15.1,
-   "why": [
-    [
-     "Recent points",
-     0.04
-    ],
-    [
-     "Recent usage",
-     -0.32
-    ],
-    [
-     "Season so far",
-     0.08
-    ],
-    [
-     "Last season",
-     -0.15
-    ],
-    [
-     "Teammates and QB",
-     0.0
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     -0.09
-    ],
-    [
-     "Position",
-     0.16
-    ]
-   ],
-   "x": [
-    9.9667,
-    6.0,
-    0.0,
-    39.6667,
-    0.0,
-    0.0,
-    4.0,
-    0.0,
-    0.0,
-    0.0,
-    1.0,
-    13.5667,
-    6.3154,
-    4.2308,
-    0.0,
-    13.0,
-    5.7313,
-    1.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "locked": 6.41
   },
   {
    "player_id": "00-0041048",
@@ -15322,99 +15636,6 @@
    "locked": 6.36
   },
   {
-   "player_id": "00-0038579",
-   "name": "Aidan O'Connell",
-   "position": "QB",
-   "team": "LV",
-   "opponent": "TEN",
-   "projection": 6.34,
-   "recent_avg": 7.68,
-   "season_avg": 7.68,
-   "games": 1,
-   "last_season_avg": 4.78,
-   "opp_allowed": 20.71,
-   "matchup": "Good",
-   "proj_v1": 9.4,
-   "opp_rank": 10,
-   "opp_n": 32,
-   "low": 0.8,
-   "high": 17.3,
-   "why": [
-    [
-     "Recent points",
-     -0.0
-    ],
-    [
-     "Recent usage",
-     0.5
-    ],
-    [
-     "Season so far",
-     -1.5
-    ],
-    [
-     "Last season",
-     -0.28
-    ],
-    [
-     "Teammates and QB",
-     0.0
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     -0.03
-    ],
-    [
-     "Position",
-     0.97
-    ]
-   ],
-   "x": [
-    7.68,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    92.0,
-    0.0,
-    1.0,
-    0.0,
-    0.0,
-    0.0,
-    20.7133,
-    7.68,
-    0.0,
-    0.0,
-    1.0,
-    4.78,
-    1.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0,
-    0.0,
-    0.0476,
-    0.0,
-    0.0
-   ],
-   "locked": 6.34
-  },
-  {
    "player_id": "00-0037741",
    "name": "Jahan Dotson",
    "position": "WR",
@@ -15506,6 +15727,192 @@
     0.0
    ],
    "locked": 6.34
+  },
+  {
+   "player_id": "00-0038579",
+   "name": "Aidan O'Connell",
+   "position": "QB",
+   "team": "LV",
+   "opponent": "TEN",
+   "projection": 6.34,
+   "recent_avg": 7.68,
+   "season_avg": 7.68,
+   "games": 1,
+   "last_season_avg": 4.78,
+   "opp_allowed": 20.71,
+   "matchup": "Good",
+   "proj_v1": 9.4,
+   "opp_rank": 10,
+   "opp_n": 32,
+   "low": 0.8,
+   "high": 17.3,
+   "why": [
+    [
+     "Recent points",
+     -0.0
+    ],
+    [
+     "Recent usage",
+     0.5
+    ],
+    [
+     "Season so far",
+     -1.5
+    ],
+    [
+     "Last season",
+     -0.28
+    ],
+    [
+     "Teammates and QB",
+     0.0
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     -0.03
+    ],
+    [
+     "Position",
+     0.97
+    ]
+   ],
+   "x": [
+    7.68,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    92.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    20.7133,
+    7.68,
+    0.0,
+    0.0,
+    1.0,
+    4.78,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.0,
+    0.0,
+    0.1905,
+    0.0,
+    0.0
+   ],
+   "locked": 6.34
+  },
+  {
+   "player_id": "00-0036158",
+   "name": "J.K. Dobbins",
+   "position": "RB",
+   "team": "JAX",
+   "opponent": "DAL",
+   "projection": 6.26,
+   "recent_avg": 5.77,
+   "season_avg": 6.65,
+   "games": 12,
+   "last_season_avg": 11.59,
+   "opp_allowed": 27.37,
+   "matchup": "Great",
+   "proj_v1": 6.15,
+   "opp_rank": 3,
+   "opp_n": 32,
+   "low": 1.9,
+   "high": 15.2,
+   "why": [
+    [
+     "Recent points",
+     -0.04
+    ],
+    [
+     "Recent usage",
+     -0.3
+    ],
+    [
+     "Season so far",
+     -0.68
+    ],
+    [
+     "Last season",
+     0.63
+    ],
+    [
+     "Teammates and QB",
+     0.09
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     0.03
+    ],
+    [
+     "Position",
+     -0.16
+    ]
+   ],
+   "x": [
+    5.7667,
+    0.3333,
+    8.0,
+    1.0,
+    33.3333,
+    0.0,
+    0.3333,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    27.3667,
+    6.65,
+    0.9167,
+    10.1667,
+    12.0,
+    11.59,
+    1.0,
+    0.0108,
+    0.0,
+    0.062,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.0108,
+    0.0,
+    0.0202,
+    0.0,
+    0.0
+   ],
+   "locked": 6.18
   },
   {
    "player_id": "00-0041056",
@@ -15698,99 +16105,6 @@
    ]
   },
   {
-   "player_id": "00-0040170",
-   "name": "Elic Ayomanor",
-   "position": "WR",
-   "team": "TEN",
-   "opponent": "LV",
-   "projection": 6.24,
-   "recent_avg": 12.43,
-   "season_avg": 7.63,
-   "games": 14,
-   "last_season_avg": 7.28,
-   "opp_allowed": 43.83,
-   "matchup": "Great",
-   "proj_v1": 8.48,
-   "opp_rank": 4,
-   "opp_n": 32,
-   "low": 1.6,
-   "high": 15.9,
-   "why": [
-    [
-     "Recent points",
-     0.08
-    ],
-    [
-     "Recent usage",
-     -0.77
-    ],
-    [
-     "Season so far",
-     0.25
-    ],
-    [
-     "Last season",
-     0.05
-    ],
-    [
-     "Teammates and QB",
-     0.0
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     0.17
-    ],
-    [
-     "Position",
-     -0.23
-    ]
-   ],
-   "x": [
-    12.4333,
-    4.0,
-    0.3333,
-    44.0,
-    0.3333,
-    0.0,
-    4.0,
-    0.0,
-    0.0,
-    1.0,
-    0.0,
-    43.8333,
-    7.6286,
-    3.9286,
-    0.0714,
-    14.0,
-    7.2812,
-    1.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "locked": 6.24
-  },
-  {
    "player_id": "00-0032464",
    "name": "Kalif Raymond",
    "position": "WR",
@@ -15886,99 +16200,6 @@
    ]
   },
   {
-   "player_id": "00-0040522",
-   "name": "Xavier Restrepo",
-   "position": "WR",
-   "team": "TEN",
-   "opponent": "LV",
-   "projection": 6.21,
-   "recent_avg": 10.8,
-   "season_avg": 5.96,
-   "games": 7,
-   "last_season_avg": 3.55,
-   "opp_allowed": 43.83,
-   "matchup": "Great",
-   "proj_v1": 11.07,
-   "opp_rank": 4,
-   "opp_n": 32,
-   "low": 1.5,
-   "high": 15.6,
-   "why": [
-    [
-     "Recent points",
-     0.05
-    ],
-    [
-     "Recent usage",
-     0.07
-    ],
-    [
-     "Season so far",
-     -0.09
-    ],
-    [
-     "Last season",
-     -0.45
-    ],
-    [
-     "Teammates and QB",
-     0.0
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     0.17
-    ],
-    [
-     "Position",
-     -0.23
-    ]
-   ],
-   "x": [
-    10.8,
-    7.3333,
-    0.0,
-    44.6667,
-    0.0,
-    0.0,
-    6.3333,
-    0.0,
-    0.0,
-    1.0,
-    0.0,
-    43.8333,
-    5.9571,
-    4.0,
-    0.0,
-    7.0,
-    3.55,
-    1.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "locked": 6.21
-  },
-  {
    "player_id": "00-0040736",
    "name": "Mason Taylor",
    "position": "TE",
@@ -16065,99 +16286,6 @@
    "av": [
     0.0,
     0.0179,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "locked": 6.18
-  },
-  {
-   "player_id": "00-0036158",
-   "name": "J.K. Dobbins",
-   "position": "RB",
-   "team": "JAX",
-   "opponent": "DAL",
-   "projection": 6.18,
-   "recent_avg": 5.77,
-   "season_avg": 6.65,
-   "games": 12,
-   "last_season_avg": 11.59,
-   "opp_allowed": 27.37,
-   "matchup": "Great",
-   "proj_v1": 6.15,
-   "opp_rank": 3,
-   "opp_n": 32,
-   "low": 1.9,
-   "high": 15.0,
-   "why": [
-    [
-     "Recent points",
-     -0.04
-    ],
-    [
-     "Recent usage",
-     -0.3
-    ],
-    [
-     "Season so far",
-     -0.68
-    ],
-    [
-     "Last season",
-     0.63
-    ],
-    [
-     "Teammates and QB",
-     0.0
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     0.03
-    ],
-    [
-     "Position",
-     -0.16
-    ]
-   ],
-   "x": [
-    5.7667,
-    0.3333,
-    8.0,
-    1.0,
-    33.3333,
-    0.0,
-    0.3333,
-    0.0,
-    1.0,
-    0.0,
-    0.0,
-    27.3667,
-    6.65,
-    0.9167,
-    10.1667,
-    12.0,
-    11.59,
-    1.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0,
-    0.0,
     0.0,
     0.0,
     0.0
@@ -16734,7 +16862,7 @@
    "position": "TE",
    "team": "JAX",
    "opponent": "DAL",
-   "projection": 5.89,
+   "projection": 5.9,
    "recent_avg": 4.93,
    "season_avg": 7.68,
    "games": 13,
@@ -16765,7 +16893,7 @@
     ],
     [
      "Teammates and QB",
-     0.0
+     0.01
     ],
     [
      "First game back",
@@ -16803,7 +16931,7 @@
     0.0,
     0.0,
     0.0,
-    0.0,
+    0.1807,
     0.0,
     0.0,
     0.0,
@@ -16815,11 +16943,104 @@
    "av": [
     0.0,
     0.0,
-    0.0,
+    0.0366,
     0.0,
     0.0
    ],
    "locked": 5.89
+  },
+  {
+   "player_id": "00-0033921",
+   "name": "Chris Godwin Jr.",
+   "position": "WR",
+   "team": "TB",
+   "opponent": "ATL",
+   "projection": 5.86,
+   "recent_avg": 4.77,
+   "season_avg": 5.88,
+   "games": 13,
+   "last_season_avg": 9.22,
+   "opp_allowed": 31.7,
+   "matchup": "Tough",
+   "proj_v1": 7.18,
+   "opp_rank": 18,
+   "opp_n": 32,
+   "low": 1.3,
+   "high": 15.3,
+   "why": [
+    [
+     "Recent points",
+     -0.06
+    ],
+    [
+     "Recent usage",
+     -0.93
+    ],
+    [
+     "Season so far",
+     0.0
+    ],
+    [
+     "Last season",
+     0.32
+    ],
+    [
+     "Teammates and QB",
+     0.0
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     0.07
+    ],
+    [
+     "Position",
+     -0.23
+    ]
+   ],
+   "x": [
+    4.7667,
+    4.6667,
+    0.0,
+    24.3333,
+    0.0,
+    0.0,
+    3.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    31.7,
+    5.8846,
+    4.2308,
+    0.3077,
+    13.0,
+    9.2222,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.1412,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.0,
+    0.0,
+    0.0296,
+    0.0,
+    0.0
+   ],
+   "locked": 5.86
   },
   {
    "player_id": "00-0041395",
@@ -16914,99 +17135,6 @@
     0.0,
     0.0,
     1.0
-   ],
-   "locked": 5.86
-  },
-  {
-   "player_id": "00-0033921",
-   "name": "Chris Godwin Jr.",
-   "position": "WR",
-   "team": "TB",
-   "opponent": "ATL",
-   "projection": 5.86,
-   "recent_avg": 4.77,
-   "season_avg": 5.88,
-   "games": 13,
-   "last_season_avg": 9.22,
-   "opp_allowed": 31.7,
-   "matchup": "Tough",
-   "proj_v1": 7.18,
-   "opp_rank": 18,
-   "opp_n": 32,
-   "low": 1.3,
-   "high": 15.3,
-   "why": [
-    [
-     "Recent points",
-     -0.06
-    ],
-    [
-     "Recent usage",
-     -0.93
-    ],
-    [
-     "Season so far",
-     0.0
-    ],
-    [
-     "Last season",
-     0.32
-    ],
-    [
-     "Teammates and QB",
-     0.0
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     0.07
-    ],
-    [
-     "Position",
-     -0.23
-    ]
-   ],
-   "x": [
-    4.7667,
-    4.6667,
-    0.0,
-    24.3333,
-    0.0,
-    0.0,
-    3.0,
-    0.0,
-    0.0,
-    1.0,
-    0.0,
-    31.7,
-    5.8846,
-    4.2308,
-    0.3077,
-    13.0,
-    9.2222,
-    1.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.1412,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0,
-    0.0,
-    0.0296,
-    0.0,
-    0.0
    ],
    "locked": 5.86
   },
@@ -17576,99 +17704,6 @@
    "locked": 5.63
   },
   {
-   "player_id": "00-0040729",
-   "name": "Jack Bech",
-   "position": "WR",
-   "team": "LV",
-   "opponent": "TEN",
-   "projection": 5.62,
-   "recent_avg": 10.5,
-   "season_avg": 7.46,
-   "games": 7,
-   "last_season_avg": 3.03,
-   "opp_allowed": 31.37,
-   "matchup": "Tough",
-   "proj_v1": 7.94,
-   "opp_rank": 19,
-   "opp_n": 32,
-   "low": 1.1,
-   "high": 14.0,
-   "why": [
-    [
-     "Recent points",
-     0.05
-    ],
-    [
-     "Recent usage",
-     -0.75
-    ],
-    [
-     "Season so far",
-     0.19
-    ],
-    [
-     "Last season",
-     -0.52
-    ],
-    [
-     "Teammates and QB",
-     0.12
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     0.06
-    ],
-    [
-     "Position",
-     -0.23
-    ]
-   ],
-   "x": [
-    10.5,
-    4.0,
-    0.0,
-    48.3333,
-    0.0,
-    0.0,
-    3.6667,
-    0.0,
-    0.0,
-    1.0,
-    0.0,
-    31.3667,
-    7.4571,
-    3.8571,
-    0.0,
-    7.0,
-    3.0286,
-    1.0,
-    0.0097,
-    0.0,
-    0.1014,
-    0.0,
-    0.1667,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0097,
-    0.0,
-    0.0159,
-    0.0,
-    0.0
-   ],
-   "locked": 5.62
-  },
-  {
    "player_id": "00-0040464",
    "name": "DJ Uiagalelei",
    "position": "QB",
@@ -17856,6 +17891,284 @@
    "locked": 5.4
   },
   {
+   "player_id": "00-0041042",
+   "name": "Malachi Fields",
+   "position": "WR",
+   "team": "NYG",
+   "opponent": "DET",
+   "projection": 5.35,
+   "recent_avg": 1.97,
+   "season_avg": 6.96,
+   "games": 14,
+   "last_season_avg": null,
+   "opp_allowed": 41.03,
+   "matchup": "Great",
+   "proj_v1": 6.44,
+   "opp_rank": 8,
+   "opp_n": 32,
+   "low": 0.8,
+   "high": 15.7,
+   "why": [
+    [
+     "Recent points",
+     -0.11
+    ],
+    [
+     "Recent usage",
+     -1.2
+    ],
+    [
+     "Season so far",
+     0.41
+    ],
+    [
+     "Last season",
+     -0.45
+    ],
+    [
+     "Teammates and QB",
+     0.09
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     0.14
+    ],
+    [
+     "Position",
+     -0.23
+    ]
+   ],
+   "x": [
+    1.9667,
+    4.3333,
+    0.0,
+    9.6667,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    41.0333,
+    6.9571,
+    4.6429,
+    0.0,
+    14.0,
+    0.0,
+    0.0,
+    0.0365,
+    0.0351,
+    0.0717,
+    0.0691,
+    0.1375,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.0365,
+    0.0351,
+    0.0699,
+    0.0,
+    0.0
+   ],
+   "locked": 5.18
+  },
+  {
+   "player_id": "00-0038611",
+   "name": "Chris Rodriguez Jr.",
+   "position": "RB",
+   "team": "JAX",
+   "opponent": "DAL",
+   "projection": 5.31,
+   "recent_avg": 8.83,
+   "season_avg": 6.65,
+   "games": 13,
+   "last_season_avg": 7.67,
+   "opp_allowed": 27.37,
+   "matchup": "Great",
+   "proj_v1": 6.58,
+   "opp_rank": 3,
+   "opp_n": 32,
+   "low": 1.4,
+   "high": 13.3,
+   "why": [
+    [
+     "Recent points",
+     0.02
+    ],
+    [
+     "Recent usage",
+     -0.54
+    ],
+    [
+     "Season so far",
+     -1.05
+    ],
+    [
+     "Last season",
+     0.11
+    ],
+    [
+     "Teammates and QB",
+     0.21
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     0.03
+    ],
+    [
+     "Position",
+     -0.16
+    ]
+   ],
+   "x": [
+    8.8333,
+    0.6667,
+    7.6667,
+    1.6667,
+    23.3333,
+    0.0,
+    0.3333,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    27.3667,
+    6.6538,
+    0.6154,
+    6.6154,
+    13.0,
+    7.6667,
+    1.0,
+    0.0196,
+    0.0,
+    0.1732,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.0196,
+    0.0,
+    0.0238,
+    0.0,
+    0.0
+   ],
+   "locked": 5.1
+  },
+  {
+   "player_id": "00-0039901",
+   "name": "Keon Coleman",
+   "position": "WR",
+   "team": "BUF",
+   "opponent": "DEN",
+   "projection": 5.23,
+   "recent_avg": 4.6,
+   "season_avg": 7.0,
+   "games": 13,
+   "last_season_avg": 8.53,
+   "opp_allowed": 19.37,
+   "matchup": "Very tough",
+   "proj_v1": 5.85,
+   "opp_rank": 30,
+   "opp_n": 32,
+   "low": 1.0,
+   "high": 13.8,
+   "why": [
+    [
+     "Recent points",
+     -0.06
+    ],
+    [
+     "Recent usage",
+     -1.36
+    ],
+    [
+     "Season so far",
+     0.1
+    ],
+    [
+     "Last season",
+     0.22
+    ],
+    [
+     "Teammates and QB",
+     -0.09
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     -0.04
+    ],
+    [
+     "Position",
+     -0.23
+    ]
+   ],
+   "x": [
+    4.6,
+    3.6667,
+    0.0,
+    12.6667,
+    0.0,
+    0.0,
+    1.3333,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    19.3667,
+    7.0,
+    3.9231,
+    0.0,
+    13.0,
+    8.5333,
+    1.0,
+    0.0,
+    0.0236,
+    0.0,
+    0.1086,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.0,
+    0.0236,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
    "player_id": "00-0033906",
    "name": "Alvin Kamara",
    "position": "RB",
@@ -17952,98 +18265,6 @@
    "locked": 5.23
   },
   {
-   "player_id": "00-0039901",
-   "name": "Keon Coleman",
-   "position": "WR",
-   "team": "BUF",
-   "opponent": "DEN",
-   "projection": 5.23,
-   "recent_avg": 4.6,
-   "season_avg": 7.0,
-   "games": 13,
-   "last_season_avg": 8.53,
-   "opp_allowed": 19.37,
-   "matchup": "Very tough",
-   "proj_v1": 5.85,
-   "opp_rank": 30,
-   "opp_n": 32,
-   "low": 1.0,
-   "high": 13.8,
-   "why": [
-    [
-     "Recent points",
-     -0.06
-    ],
-    [
-     "Recent usage",
-     -1.36
-    ],
-    [
-     "Season so far",
-     0.1
-    ],
-    [
-     "Last season",
-     0.22
-    ],
-    [
-     "Teammates and QB",
-     -0.09
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     -0.04
-    ],
-    [
-     "Position",
-     -0.23
-    ]
-   ],
-   "x": [
-    4.6,
-    3.6667,
-    0.0,
-    12.6667,
-    0.0,
-    0.0,
-    1.3333,
-    0.0,
-    0.0,
-    1.0,
-    0.0,
-    19.3667,
-    7.0,
-    3.9231,
-    0.0,
-    13.0,
-    8.5333,
-    1.0,
-    0.0,
-    0.0236,
-    0.0,
-    0.1086,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0,
-    0.0236,
-    0.0,
-    0.0,
-    0.0
-   ]
-  },
-  {
    "player_id": "00-0039384",
    "name": "Tyrone Tracy Jr.",
    "position": "RB",
@@ -18130,7 +18351,7 @@
    "av": [
     0.0,
     0.0,
-    0.0,
+    0.0481,
     0.0,
     0.0
    ],
@@ -18231,192 +18452,6 @@
     0.0
    ],
    "locked": 5.16
-  },
-  {
-   "player_id": "00-0041042",
-   "name": "Malachi Fields",
-   "position": "WR",
-   "team": "NYG",
-   "opponent": "DET",
-   "projection": 5.18,
-   "recent_avg": 1.97,
-   "season_avg": 6.96,
-   "games": 14,
-   "last_season_avg": null,
-   "opp_allowed": 41.03,
-   "matchup": "Great",
-   "proj_v1": 6.44,
-   "opp_rank": 8,
-   "opp_n": 32,
-   "low": 0.8,
-   "high": 15.1,
-   "why": [
-    [
-     "Recent points",
-     -0.11
-    ],
-    [
-     "Recent usage",
-     -1.2
-    ],
-    [
-     "Season so far",
-     0.41
-    ],
-    [
-     "Last season",
-     -0.45
-    ],
-    [
-     "Teammates and QB",
-     -0.08
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     0.14
-    ],
-    [
-     "Position",
-     -0.23
-    ]
-   ],
-   "x": [
-    1.9667,
-    4.3333,
-    0.0,
-    9.6667,
-    0.0,
-    0.0,
-    1.0,
-    0.0,
-    0.0,
-    1.0,
-    0.0,
-    41.0333,
-    6.9571,
-    4.6429,
-    0.0,
-    14.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0351,
-    0.0,
-    0.0691,
-    0.0193,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0,
-    0.0351,
-    0.0098,
-    0.0,
-    0.0
-   ],
-   "locked": 5.18
-  },
-  {
-   "player_id": "00-0038611",
-   "name": "Chris Rodriguez Jr.",
-   "position": "RB",
-   "team": "JAX",
-   "opponent": "DAL",
-   "projection": 5.1,
-   "recent_avg": 8.83,
-   "season_avg": 6.65,
-   "games": 13,
-   "last_season_avg": 7.67,
-   "opp_allowed": 27.37,
-   "matchup": "Great",
-   "proj_v1": 6.58,
-   "opp_rank": 3,
-   "opp_n": 32,
-   "low": 1.3,
-   "high": 12.9,
-   "why": [
-    [
-     "Recent points",
-     0.02
-    ],
-    [
-     "Recent usage",
-     -0.54
-    ],
-    [
-     "Season so far",
-     -1.05
-    ],
-    [
-     "Last season",
-     0.11
-    ],
-    [
-     "Teammates and QB",
-     0.0
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     0.03
-    ],
-    [
-     "Position",
-     -0.16
-    ]
-   ],
-   "x": [
-    8.8333,
-    0.6667,
-    7.6667,
-    1.6667,
-    23.3333,
-    0.0,
-    0.3333,
-    0.0,
-    1.0,
-    0.0,
-    0.0,
-    27.3667,
-    6.6538,
-    0.6154,
-    6.6154,
-    13.0,
-    7.6667,
-    1.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "locked": 5.1
   },
   {
    "player_id": "00-0041013",
@@ -18880,11 +18915,107 @@
    "av": [
     0.0,
     0.0,
-    0.0,
+    0.3443,
     0.0,
     0.0
    ],
    "locked": 4.87
+  },
+  {
+   "player_id": "00-0037291",
+   "name": "Jalen Nailor",
+   "position": "WR",
+   "team": "LV",
+   "opponent": "TEN",
+   "projection": 4.86,
+   "recent_avg": 1.73,
+   "season_avg": 3.74,
+   "games": 10,
+   "last_season_avg": 5.92,
+   "opp_allowed": 31.37,
+   "matchup": "Tough",
+   "proj_v1": 6.16,
+   "opp_rank": 19,
+   "opp_n": 32,
+   "low": 0.6,
+   "high": 14.3,
+   "why": [
+    [
+     "Recent points",
+     -0.11
+    ],
+    [
+     "Recent usage",
+     -1.24
+    ],
+    [
+     "Season so far",
+     -0.57
+    ],
+    [
+     "Last season",
+     -0.13
+    ],
+    [
+     "Teammates and QB",
+     0.38
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     0.06
+    ],
+    [
+     "Position",
+     -0.23
+    ]
+   ],
+   "context": [
+    "Michael Mayer (TE) out"
+   ],
+   "x": [
+    1.7333,
+    4.3333,
+    0.0,
+    7.3333,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    31.3667,
+    3.74,
+    4.1,
+    0.0,
+    10.0,
+    5.9235,
+    1.0,
+    0.0945,
+    0.0215,
+    0.1638,
+    0.0373,
+    0.265,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.0945,
+    0.0215,
+    0.1529,
+    0.0,
+    0.0
+   ],
+   "locked": 4.5
   },
   {
    "player_id": "00-0041525",
@@ -19160,7 +19291,7 @@
    "av": [
     0.0,
     0.0,
-    0.0159,
+    0.2781,
     0.0,
     0.0
    ],
@@ -19266,7 +19397,7 @@
    "position": "WR",
    "team": "JAX",
    "opponent": "DAL",
-   "projection": 4.76,
+   "projection": 4.77,
    "recent_avg": 5.97,
    "season_avg": 6.08,
    "games": 14,
@@ -19335,7 +19466,7 @@
     0.0,
     0.0,
     0.0,
-    0.0,
+    0.0765,
     0.0,
     0.0,
     0.0,
@@ -19347,7 +19478,7 @@
    "av": [
     0.0,
     0.0,
-    0.0,
+    0.0128,
     0.0,
     0.0
    ],
@@ -19910,7 +20041,7 @@
    "av": [
     0.0,
     0.0,
-    0.0098,
+    0.0699,
     0.0,
     0.0
    ],
@@ -20197,99 +20328,6 @@
    "locked": 4.56
   },
   {
-   "player_id": "00-0037291",
-   "name": "Jalen Nailor",
-   "position": "WR",
-   "team": "LV",
-   "opponent": "TEN",
-   "projection": 4.5,
-   "recent_avg": 1.73,
-   "season_avg": 3.74,
-   "games": 10,
-   "last_season_avg": 5.92,
-   "opp_allowed": 31.37,
-   "matchup": "Tough",
-   "proj_v1": 6.16,
-   "opp_rank": 19,
-   "opp_n": 32,
-   "low": 0.5,
-   "high": 13.1,
-   "why": [
-    [
-     "Recent points",
-     -0.11
-    ],
-    [
-     "Recent usage",
-     -1.24
-    ],
-    [
-     "Season so far",
-     -0.57
-    ],
-    [
-     "Last season",
-     -0.13
-    ],
-    [
-     "Teammates and QB",
-     0.03
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     0.06
-    ],
-    [
-     "Position",
-     -0.23
-    ]
-   ],
-   "x": [
-    1.7333,
-    4.3333,
-    0.0,
-    7.3333,
-    0.0,
-    0.0,
-    1.0,
-    0.0,
-    0.0,
-    1.0,
-    0.0,
-    31.3667,
-    3.74,
-    4.1,
-    0.0,
-    10.0,
-    5.9235,
-    1.0,
-    0.0165,
-    0.0215,
-    0.0285,
-    0.0373,
-    0.0506,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0165,
-    0.0215,
-    0.0292,
-    0.0,
-    0.0
-   ],
-   "locked": 4.5
-  },
-  {
    "player_id": "00-0038619",
    "name": "Andrei Iosivas",
    "position": "WR",
@@ -20476,99 +20514,6 @@
    "locked": 4.48
   },
   {
-   "player_id": "00-0033526",
-   "name": "Samaje Perine",
-   "position": "RB",
-   "team": "CIN",
-   "opponent": "IND",
-   "projection": 4.39,
-   "recent_avg": 4.13,
-   "season_avg": 6.52,
-   "games": 14,
-   "last_season_avg": 5.19,
-   "opp_allowed": 12.03,
-   "matchup": "Very tough",
-   "proj_v1": 4.83,
-   "opp_rank": 30,
-   "opp_n": 32,
-   "low": 0.9,
-   "high": 11.4,
-   "why": [
-    [
-     "Recent points",
-     -0.07
-    ],
-    [
-     "Recent usage",
-     -1.08
-    ],
-    [
-     "Season so far",
-     -0.67
-    ],
-    [
-     "Last season",
-     -0.23
-    ],
-    [
-     "Teammates and QB",
-     0.0
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     -0.1
-    ],
-    [
-     "Position",
-     -0.16
-    ]
-   ],
-   "x": [
-    4.1333,
-    1.0,
-    5.3333,
-    6.0,
-    12.0,
-    0.0,
-    1.0,
-    0.0,
-    1.0,
-    0.0,
-    0.0,
-    12.0333,
-    6.5214,
-    1.5714,
-    6.2857,
-    14.0,
-    5.1933,
-    1.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "locked": 4.39
-  },
-  {
    "player_id": "00-0041044",
    "name": "Zachariah Branch",
    "position": "WR",
@@ -20656,6 +20601,99 @@
     0.0056,
     0.0,
     0.0083,
+    0.0,
+    0.0
+   ],
+   "locked": 4.39
+  },
+  {
+   "player_id": "00-0033526",
+   "name": "Samaje Perine",
+   "position": "RB",
+   "team": "CIN",
+   "opponent": "IND",
+   "projection": 4.39,
+   "recent_avg": 4.13,
+   "season_avg": 6.52,
+   "games": 14,
+   "last_season_avg": 5.19,
+   "opp_allowed": 12.03,
+   "matchup": "Very tough",
+   "proj_v1": 4.83,
+   "opp_rank": 30,
+   "opp_n": 32,
+   "low": 0.9,
+   "high": 11.4,
+   "why": [
+    [
+     "Recent points",
+     -0.07
+    ],
+    [
+     "Recent usage",
+     -1.08
+    ],
+    [
+     "Season so far",
+     -0.67
+    ],
+    [
+     "Last season",
+     -0.23
+    ],
+    [
+     "Teammates and QB",
+     0.0
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     -0.1
+    ],
+    [
+     "Position",
+     -0.16
+    ]
+   ],
+   "x": [
+    4.1333,
+    1.0,
+    5.3333,
+    6.0,
+    12.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    12.0333,
+    6.5214,
+    1.5714,
+    6.2857,
+    14.0,
+    5.1933,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.0,
+    0.0,
+    0.0,
     0.0,
     0.0
    ],
@@ -21224,98 +21262,6 @@
    "locked": 4.26
   },
   {
-   "player_id": "00-0039868",
-   "name": "Troy Franklin",
-   "position": "WR",
-   "team": "DEN",
-   "opponent": "BUF",
-   "projection": 4.25,
-   "recent_avg": 7.23,
-   "season_avg": 3.25,
-   "games": 13,
-   "last_season_avg": 10.42,
-   "opp_allowed": 44.47,
-   "matchup": "Great",
-   "proj_v1": 6.51,
-   "opp_rank": 3,
-   "opp_n": 32,
-   "low": 0.8,
-   "high": 13.0,
-   "why": [
-    [
-     "Recent points",
-     -0.01
-    ],
-    [
-     "Recent usage",
-     -1.25
-    ],
-    [
-     "Season so far",
-     -1.6
-    ],
-    [
-     "Last season",
-     0.48
-    ],
-    [
-     "Teammates and QB",
-     0.0
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     0.17
-    ],
-    [
-     "Position",
-     -0.23
-    ]
-   ],
-   "x": [
-    7.2333,
-    3.0,
-    0.0,
-    32.3333,
-    0.0,
-    0.0,
-    2.0,
-    0.0,
-    0.0,
-    1.0,
-    0.0,
-    44.4667,
-    3.2538,
-    2.0769,
-    0.0769,
-    13.0,
-    10.4176,
-    1.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ]
-  },
-  {
    "player_id": "00-0036252",
    "name": "Michael Pittman",
    "position": "WR",
@@ -21409,6 +21355,98 @@
    "locked": 4.25
   },
   {
+   "player_id": "00-0039868",
+   "name": "Troy Franklin",
+   "position": "WR",
+   "team": "DEN",
+   "opponent": "BUF",
+   "projection": 4.25,
+   "recent_avg": 7.23,
+   "season_avg": 3.25,
+   "games": 13,
+   "last_season_avg": 10.42,
+   "opp_allowed": 44.47,
+   "matchup": "Great",
+   "proj_v1": 6.51,
+   "opp_rank": 3,
+   "opp_n": 32,
+   "low": 0.8,
+   "high": 13.0,
+   "why": [
+    [
+     "Recent points",
+     -0.01
+    ],
+    [
+     "Recent usage",
+     -1.25
+    ],
+    [
+     "Season so far",
+     -1.6
+    ],
+    [
+     "Last season",
+     0.48
+    ],
+    [
+     "Teammates and QB",
+     0.0
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     0.17
+    ],
+    [
+     "Position",
+     -0.23
+    ]
+   ],
+   "x": [
+    7.2333,
+    3.0,
+    0.0,
+    32.3333,
+    0.0,
+    0.0,
+    2.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    44.4667,
+    3.2538,
+    2.0769,
+    0.0769,
+    13.0,
+    10.4176,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
    "player_id": "00-0035250",
    "name": "Devin Singletary",
    "position": "RB",
@@ -21495,7 +21533,7 @@
    "av": [
     0.0545,
     0.0,
-    0.0098,
+    0.0699,
     0.0,
     0.0
    ],
@@ -21857,7 +21895,7 @@
     0.0,
     0.0,
     0.0,
-    0.0,
+    0.0085,
     0.0,
     0.0,
     0.0,
@@ -21869,7 +21907,7 @@
    "av": [
     0.0,
     0.0,
-    0.0,
+    0.0128,
     0.0,
     0.0
    ],
@@ -22148,11 +22186,108 @@
    "av": [
     0.0,
     0.0,
-    0.0,
+    0.0312,
     0.0,
     0.0
    ],
    "locked": 4.06
+  },
+  {
+   "player_id": "00-0040172",
+   "name": "Jordan Watkins",
+   "position": "WR",
+   "team": "SF",
+   "opponent": "KC",
+   "projection": 4.03,
+   "recent_avg": 2.77,
+   "season_avg": 6.28,
+   "games": 9,
+   "last_season_avg": 2.3,
+   "opp_allowed": 18.57,
+   "matchup": "Very tough",
+   "proj_v1": 3.73,
+   "opp_rank": 31,
+   "opp_n": 32,
+   "low": 0.4,
+   "high": 12.0,
+   "why": [
+    [
+     "Recent points",
+     -0.09
+    ],
+    [
+     "Recent usage",
+     -1.76
+    ],
+    [
+     "Season so far",
+     -0.77
+    ],
+    [
+     "Last season",
+     -0.62
+    ],
+    [
+     "Teammates and QB",
+     0.85
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     -0.05
+    ],
+    [
+     "Position",
+     -0.23
+    ]
+   ],
+   "context": [
+    "Mike Evans (WR) out",
+    "Deebo Samuel Sr. (WR) out"
+   ],
+   "x": [
+    2.7667,
+    1.3333,
+    0.6667,
+    10.0,
+    7.6667,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    18.5667,
+    6.2778,
+    2.3333,
+    0.2222,
+    9.0,
+    2.3,
+    1.0,
+    0.1723,
+    0.0345,
+    0.4766,
+    0.0955,
+    0.9526,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.1723,
+    0.0345,
+    0.3443,
+    0.0,
+    0.0
+   ],
+   "locked": 3.08
   },
   {
    "player_id": "00-0036309",
@@ -22434,6 +22569,103 @@
    "locked": 3.98
   },
   {
+   "player_id": "00-0032775",
+   "name": "Demarcus Robinson",
+   "position": "WR",
+   "team": "SF",
+   "opponent": "KC",
+   "projection": 3.93,
+   "recent_avg": 2.6,
+   "season_avg": 5.44,
+   "games": 5,
+   "last_season_avg": 4.16,
+   "opp_allowed": 18.57,
+   "matchup": "Very tough",
+   "proj_v1": 3.94,
+   "opp_rank": 31,
+   "opp_n": 32,
+   "low": 0.4,
+   "high": 11.9,
+   "why": [
+    [
+     "Recent points",
+     -0.09
+    ],
+    [
+     "Recent usage",
+     -1.86
+    ],
+    [
+     "Season so far",
+     -0.94
+    ],
+    [
+     "Last season",
+     -0.37
+    ],
+    [
+     "Teammates and QB",
+     0.77
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     -0.05
+    ],
+    [
+     "Position",
+     -0.23
+    ]
+   ],
+   "context": [
+    "Mike Evans (WR) out",
+    "Deebo Samuel Sr. (WR) out"
+   ],
+   "x": [
+    2.6,
+    2.0,
+    0.0,
+    12.6667,
+    0.0,
+    0.0,
+    1.3333,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    18.5667,
+    5.44,
+    2.4,
+    0.0,
+    5.0,
+    4.1571,
+    1.0,
+    0.1435,
+    0.0,
+    0.3731,
+    0.0,
+    0.7704,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.1435,
+    0.0,
+    0.2963,
+    0.0,
+    0.0
+   ],
+   "locked": 3.19
+  },
+  {
    "player_id": "00-0037614",
    "name": "John Metchie III",
    "position": "WR",
@@ -22620,6 +22852,99 @@
     1.0,
     0.0
    ]
+  },
+  {
+   "player_id": "00-0032104",
+   "name": "Ameer Abdullah",
+   "position": "RB",
+   "team": "JAX",
+   "opponent": "DAL",
+   "projection": 3.84,
+   "recent_avg": 5.8,
+   "season_avg": 2.37,
+   "games": 12,
+   "last_season_avg": 2.92,
+   "opp_allowed": 27.37,
+   "matchup": "Great",
+   "proj_v1": 6.82,
+   "opp_rank": 3,
+   "opp_n": 32,
+   "low": 0.8,
+   "high": 10.9,
+   "why": [
+    [
+     "Recent points",
+     -0.04
+    ],
+    [
+     "Recent usage",
+     -0.1
+    ],
+    [
+     "Season so far",
+     -2.26
+    ],
+    [
+     "Last season",
+     -0.53
+    ],
+    [
+     "Teammates and QB",
+     0.2
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     0.03
+    ],
+    [
+     "Position",
+     -0.16
+    ]
+   ],
+   "x": [
+    5.8,
+    1.3333,
+    6.6667,
+    13.3333,
+    31.3333,
+    0.0,
+    1.3333,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    27.3667,
+    2.3667,
+    0.5833,
+    3.5833,
+    12.0,
+    2.9154,
+    1.0,
+    0.025,
+    0.0,
+    0.1449,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.025,
+    0.0,
+    0.0366,
+    0.0,
+    0.0
+   ],
+   "locked": 3.64
   },
   {
    "player_id": "00-0035537",
@@ -22998,43 +23323,43 @@
    ]
   },
   {
-   "player_id": "00-0032104",
-   "name": "Ameer Abdullah",
-   "position": "RB",
-   "team": "JAX",
-   "opponent": "DAL",
-   "projection": 3.64,
-   "recent_avg": 5.8,
-   "season_avg": 2.37,
-   "games": 12,
-   "last_season_avg": 2.92,
-   "opp_allowed": 27.37,
+   "player_id": "00-0034837",
+   "name": "Calvin Ridley",
+   "position": "WR",
+   "team": "TEN",
+   "opponent": "LV",
+   "projection": 3.68,
+   "recent_avg": 1.37,
+   "season_avg": 3.7,
+   "games": 10,
+   "last_season_avg": 6.76,
+   "opp_allowed": 43.83,
    "matchup": "Great",
-   "proj_v1": 6.82,
-   "opp_rank": 3,
+   "proj_v1": 3.53,
+   "opp_rank": 4,
    "opp_n": 32,
-   "low": 0.7,
-   "high": 10.4,
+   "low": 0.3,
+   "high": 12.9,
    "why": [
     [
      "Recent points",
-     -0.04
+     -0.12
     ],
     [
      "Recent usage",
-     -0.1
+     -2.12
     ],
     [
      "Season so far",
-     -2.26
+     -1.4
     ],
     [
      "Last season",
-     -0.53
+     -0.02
     ],
     [
      "Teammates and QB",
-     0.0
+     0.7
     ],
     [
      "First game back",
@@ -23042,37 +23367,40 @@
     ],
     [
      "Opponent",
-     0.03
+     0.17
     ],
     [
      "Position",
-     -0.16
+     -0.23
     ]
    ],
+   "context": [
+    "Carnell Tate (WR) out"
+   ],
    "x": [
-    5.8,
+    1.3667,
     1.3333,
-    6.6667,
-    13.3333,
-    31.3333,
     0.0,
-    1.3333,
+    7.0,
+    0.0,
+    0.0,
+    0.6667,
+    0.0,
     0.0,
     1.0,
     0.0,
+    43.8333,
+    3.7,
+    2.3,
     0.0,
-    27.3667,
-    2.3667,
-    0.5833,
-    3.5833,
-    12.0,
-    2.9154,
+    10.0,
+    6.7571,
     1.0,
+    0.1678,
     0.0,
+    0.2294,
     0.0,
-    0.0,
-    0.0,
-    0.0,
+    0.39,
     0.0,
     0.0,
     0.0,
@@ -23082,13 +23410,13 @@
     0.0
    ],
    "av": [
+    0.1678,
     0.0,
-    0.0,
-    0.0,
+    0.2853,
     0.0,
     0.0
    ],
-   "locked": 3.64
+   "locked": 3.17
   },
   {
    "player_id": "00-0035644",
@@ -23655,6 +23983,195 @@
    "locked": 3.57
   },
   {
+   "player_id": "00-0038115",
+   "name": "Daniel Bellinger",
+   "position": "TE",
+   "team": "TEN",
+   "opponent": "LV",
+   "projection": 3.56,
+   "recent_avg": 2.83,
+   "season_avg": 2.54,
+   "games": 14,
+   "last_season_avg": 4.58,
+   "opp_allowed": 13.57,
+   "matchup": "Good",
+   "proj_v1": 4.68,
+   "opp_rank": 15,
+   "opp_n": 32,
+   "low": 0.4,
+   "high": 11.2,
+   "why": [
+    [
+     "Recent points",
+     -0.09
+    ],
+    [
+     "Recent usage",
+     -1.69
+    ],
+    [
+     "Season so far",
+     -1.78
+    ],
+    [
+     "Last season",
+     -0.31
+    ],
+    [
+     "Teammates and QB",
+     0.66
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     -0.09
+    ],
+    [
+     "Position",
+     0.16
+    ]
+   ],
+   "context": [
+    "Carnell Tate (WR) out"
+   ],
+   "x": [
+    2.8333,
+    2.6667,
+    0.0,
+    11.6667,
+    0.0,
+    0.0,
+    1.6667,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    13.5667,
+    2.5357,
+    2.0714,
+    0.0,
+    14.0,
+    4.5846,
+    1.0,
+    0.1176,
+    0.0,
+    0.3331,
+    0.0,
+    0.6897,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.1176,
+    0.0,
+    0.2434,
+    0.0,
+    0.0
+   ],
+   "locked": 2.9
+  },
+  {
+   "player_id": "00-0040618",
+   "name": "Max Hurleman",
+   "position": "WR",
+   "team": "PIT",
+   "opponent": "CAR",
+   "projection": 3.48,
+   "recent_avg": 3.23,
+   "season_avg": 5.56,
+   "games": 5,
+   "last_season_avg": null,
+   "opp_allowed": 52.33,
+   "matchup": "Great",
+   "proj_v1": 4.62,
+   "opp_rank": 1,
+   "opp_n": 32,
+   "low": 0.4,
+   "high": 12.1,
+   "why": [
+    [
+     "Recent points",
+     -0.08
+    ],
+    [
+     "Recent usage",
+     -1.78
+    ],
+    [
+     "Season so far",
+     -0.91
+    ],
+    [
+     "Last season",
+     -0.45
+    ],
+    [
+     "Teammates and QB",
+     0.0
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     0.24
+    ],
+    [
+     "Position",
+     -0.23
+    ]
+   ],
+   "x": [
+    3.2333,
+    1.6667,
+    0.0,
+    22.3333,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    52.3333,
+    5.56,
+    2.4,
+    0.0,
+    5.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "locked": 3.48
+  },
+  {
    "player_id": "00-0038705",
    "name": "Emari Demercado",
    "position": "RB",
@@ -23751,39 +24268,39 @@
    ]
   },
   {
-   "player_id": "00-0040618",
-   "name": "Max Hurleman",
-   "position": "WR",
-   "team": "PIT",
-   "opponent": "CAR",
-   "projection": 3.48,
-   "recent_avg": 3.23,
-   "season_avg": 5.56,
-   "games": 5,
-   "last_season_avg": null,
-   "opp_allowed": 52.33,
-   "matchup": "Great",
-   "proj_v1": 4.62,
-   "opp_rank": 1,
+   "player_id": "00-0037120",
+   "name": "Tyler Goodson",
+   "position": "RB",
+   "team": "DAL",
+   "opponent": "JAX",
+   "projection": 3.47,
+   "recent_avg": 5.6,
+   "season_avg": 3.77,
+   "games": 6,
+   "last_season_avg": 0.52,
+   "opp_allowed": 10.6,
+   "matchup": "Very tough",
+   "proj_v1": 7.32,
+   "opp_rank": 31,
    "opp_n": 32,
-   "low": 0.4,
-   "high": 12.1,
+   "low": 0.1,
+   "high": 9.1,
    "why": [
     [
      "Recent points",
-     -0.08
+     -0.04
     ],
     [
      "Recent usage",
-     -1.78
+     0.51
     ],
     [
      "Season so far",
-     -0.91
+     -1.38
     ],
     [
      "Last season",
-     -0.45
+     -0.85
     ],
     [
      "Teammates and QB",
@@ -23791,34 +24308,38 @@
     ],
     [
      "First game back",
-     0.0
+     -1.2
     ],
     [
      "Opponent",
-     0.24
+     -0.11
     ],
     [
      "Position",
-     -0.23
+     -0.16
     ]
    ],
+   "returning_weeks": 7,
    "x": [
-    3.2333,
-    1.6667,
+    5.6,
+    1.0,
+    9.6667,
+    6.3333,
+    43.0,
     0.0,
-    22.3333,
-    0.0,
+    0.6667,
     0.0,
     1.0,
     0.0,
     0.0,
+    10.6,
+    3.7667,
+    1.3333,
+    6.6667,
+    6.0,
+    0.52,
     1.0,
     0.0,
-    52.3333,
-    5.56,
-    2.4,
-    0.0,
-    5.0,
     0.0,
     0.0,
     0.0,
@@ -23828,20 +24349,17 @@
     0.0,
     0.0,
     0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
+    1.0,
+    5.6
    ],
    "av": [
     0.0,
     0.0,
-    0.0,
+    0.0422,
     0.0,
     0.0
    ],
-   "locked": 3.48
+   "locked": null
   },
   {
    "player_id": "00-0036020",
@@ -24120,6 +24638,103 @@
     0.0
    ],
    "locked": 3.4
+  },
+  {
+   "player_id": "00-0039847",
+   "name": "Theo Johnson",
+   "position": "TE",
+   "team": "NYG",
+   "opponent": "DET",
+   "projection": 3.4,
+   "recent_avg": 3.27,
+   "season_avg": 3.3,
+   "games": 6,
+   "last_season_avg": 8.52,
+   "opp_allowed": 14.27,
+   "matchup": "Good",
+   "proj_v1": 4.65,
+   "opp_rank": 12,
+   "opp_n": 32,
+   "low": 0.4,
+   "high": 9.8,
+   "why": [
+    [
+     "Recent points",
+     -0.08
+    ],
+    [
+     "Recent usage",
+     -1.64
+    ],
+    [
+     "Season so far",
+     -1.54
+    ],
+    [
+     "Last season",
+     0.22
+    ],
+    [
+     "Teammates and QB",
+     0.47
+    ],
+    [
+     "First game back",
+     -0.8
+    ],
+    [
+     "Opponent",
+     -0.08
+    ],
+    [
+     "Position",
+     0.16
+    ]
+   ],
+   "context": [
+    "Darnell Mooney (WR) out"
+   ],
+   "returning_weeks": 5,
+   "x": [
+    3.2667,
+    2.3333,
+    0.0,
+    19.3333,
+    0.0,
+    0.0,
+    1.3333,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    14.2667,
+    3.3,
+    2.1667,
+    0.0,
+    6.0,
+    8.52,
+    1.0,
+    0.0829,
+    0.0082,
+    0.271,
+    0.0268,
+    0.4709,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    3.2667
+   ],
+   "av": [
+    0.0829,
+    0.0082,
+    0.1442,
+    0.0,
+    0.0
+   ],
+   "locked": 2.9
   },
   {
    "player_id": "00-0041096",
@@ -24686,6 +25301,99 @@
    "locked": 3.28
   },
   {
+   "player_id": "00-0037801",
+   "name": "KaVontae Turpin",
+   "position": "WR",
+   "team": "DAL",
+   "opponent": "JAX",
+   "projection": 3.28,
+   "recent_avg": 7.13,
+   "season_avg": 3.92,
+   "games": 10,
+   "last_season_avg": 5.63,
+   "opp_allowed": 39.4,
+   "matchup": "Good",
+   "proj_v1": 5.4,
+   "opp_rank": 10,
+   "opp_n": 32,
+   "low": 0.5,
+   "high": 10.7,
+   "why": [
+    [
+     "Recent points",
+     -0.01
+    ],
+    [
+     "Recent usage",
+     -1.33
+    ],
+    [
+     "Season so far",
+     -1.71
+    ],
+    [
+     "Last season",
+     -0.17
+    ],
+    [
+     "Teammates and QB",
+     -0.09
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     0.13
+    ],
+    [
+     "Position",
+     -0.23
+    ]
+   ],
+   "x": [
+    7.1333,
+    1.3333,
+    1.3333,
+    10.3333,
+    17.6667,
+    0.0,
+    0.3333,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    39.4,
+    3.92,
+    1.4,
+    0.7,
+    10.0,
+    5.6333,
+    1.0,
+    0.0051,
+    0.0261,
+    0.0366,
+    0.1862,
+    0.157,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.0051,
+    0.0261,
+    0.022,
+    0.0,
+    0.0
+   ],
+   "locked": 3.23
+  },
+  {
    "player_id": "00-0036415",
    "name": "Van Jefferson",
    "position": "WR",
@@ -24971,99 +25679,6 @@
    "locked": 3.25
   },
   {
-   "player_id": "00-0037801",
-   "name": "KaVontae Turpin",
-   "position": "WR",
-   "team": "DAL",
-   "opponent": "JAX",
-   "projection": 3.23,
-   "recent_avg": 7.13,
-   "season_avg": 3.92,
-   "games": 10,
-   "last_season_avg": 5.63,
-   "opp_allowed": 39.4,
-   "matchup": "Good",
-   "proj_v1": 5.4,
-   "opp_rank": 10,
-   "opp_n": 32,
-   "low": 0.4,
-   "high": 10.6,
-   "why": [
-    [
-     "Recent points",
-     -0.01
-    ],
-    [
-     "Recent usage",
-     -1.33
-    ],
-    [
-     "Season so far",
-     -1.71
-    ],
-    [
-     "Last season",
-     -0.17
-    ],
-    [
-     "Teammates and QB",
-     -0.14
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     0.13
-    ],
-    [
-     "Position",
-     -0.23
-    ]
-   ],
-   "x": [
-    7.1333,
-    1.3333,
-    1.3333,
-    10.3333,
-    17.6667,
-    0.0,
-    0.3333,
-    0.0,
-    0.0,
-    1.0,
-    0.0,
-    39.4,
-    3.92,
-    1.4,
-    0.7,
-    10.0,
-    5.6333,
-    1.0,
-    0.0,
-    0.0261,
-    0.0,
-    0.1862,
-    0.0721,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0,
-    0.0261,
-    0.0101,
-    0.0,
-    0.0
-   ],
-   "locked": 3.23
-  },
-  {
    "player_id": "00-0038454",
    "name": "Keaton Mitchell",
    "position": "RB",
@@ -25160,6 +25775,102 @@
    "locked": 3.22
   },
   {
+   "player_id": "00-0034365",
+   "name": "Ian Thomas",
+   "position": "TE",
+   "team": "LV",
+   "opponent": "TEN",
+   "projection": 3.21,
+   "recent_avg": 4.83,
+   "season_avg": 4.5,
+   "games": 7,
+   "last_season_avg": 2.71,
+   "opp_allowed": 8.8,
+   "matchup": "Very tough",
+   "proj_v1": 4.07,
+   "opp_rank": 26,
+   "opp_n": 32,
+   "low": 0.3,
+   "high": 9.5,
+   "why": [
+    [
+     "Recent points",
+     -0.05
+    ],
+    [
+     "Recent usage",
+     -1.92
+    ],
+    [
+     "Season so far",
+     -1.6
+    ],
+    [
+     "Last season",
+     -0.56
+    ],
+    [
+     "Teammates and QB",
+     0.62
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     -0.13
+    ],
+    [
+     "Position",
+     0.16
+    ]
+   ],
+   "context": [
+    "Michael Mayer (TE) out"
+   ],
+   "x": [
+    4.8333,
+    1.6667,
+    0.0,
+    15.0,
+    0.0,
+    0.0,
+    1.3333,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    8.8,
+    4.5,
+    1.4286,
+    0.0,
+    7.0,
+    2.7111,
+    1.0,
+    0.0945,
+    0.0215,
+    0.4568,
+    0.1041,
+    0.7388,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.0945,
+    0.0215,
+    0.1529,
+    0.0,
+    0.0
+   ],
+   "locked": 2.63
+  },
+  {
    "player_id": "00-0036271",
    "name": "Quez Watkins",
    "position": "WR",
@@ -25251,99 +25962,6 @@
     0.0
    ],
    "locked": 3.2
-  },
-  {
-   "player_id": "00-0032775",
-   "name": "Demarcus Robinson",
-   "position": "WR",
-   "team": "SF",
-   "opponent": "KC",
-   "projection": 3.19,
-   "recent_avg": 2.6,
-   "season_avg": 5.44,
-   "games": 5,
-   "last_season_avg": 4.16,
-   "opp_allowed": 18.57,
-   "matchup": "Very tough",
-   "proj_v1": 3.94,
-   "opp_rank": 31,
-   "opp_n": 32,
-   "low": 0.3,
-   "high": 9.8,
-   "why": [
-    [
-     "Recent points",
-     -0.09
-    ],
-    [
-     "Recent usage",
-     -1.86
-    ],
-    [
-     "Season so far",
-     -0.94
-    ],
-    [
-     "Last season",
-     -0.37
-    ],
-    [
-     "Teammates and QB",
-     0.03
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     -0.05
-    ],
-    [
-     "Position",
-     -0.23
-    ]
-   ],
-   "x": [
-    2.6,
-    2.0,
-    0.0,
-    12.6667,
-    0.0,
-    0.0,
-    1.3333,
-    0.0,
-    0.0,
-    1.0,
-    0.0,
-    18.5667,
-    5.44,
-    2.4,
-    0.0,
-    5.0,
-    4.1571,
-    1.0,
-    0.0051,
-    0.0,
-    0.0133,
-    0.0,
-    0.0377,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0051,
-    0.0,
-    0.0145,
-    0.0,
-    0.0
-   ],
-   "locked": 3.19
   },
   {
    "player_id": "00-0036422",
@@ -25533,99 +26151,6 @@
    ]
   },
   {
-   "player_id": "00-0034837",
-   "name": "Calvin Ridley",
-   "position": "WR",
-   "team": "TEN",
-   "opponent": "LV",
-   "projection": 3.17,
-   "recent_avg": 1.37,
-   "season_avg": 3.7,
-   "games": 10,
-   "last_season_avg": 6.76,
-   "opp_allowed": 43.83,
-   "matchup": "Great",
-   "proj_v1": 3.53,
-   "opp_rank": 4,
-   "opp_n": 32,
-   "low": 0.3,
-   "high": 11.1,
-   "why": [
-    [
-     "Recent points",
-     -0.12
-    ],
-    [
-     "Recent usage",
-     -2.12
-    ],
-    [
-     "Season so far",
-     -1.4
-    ],
-    [
-     "Last season",
-     -0.02
-    ],
-    [
-     "Teammates and QB",
-     0.2
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     0.17
-    ],
-    [
-     "Position",
-     -0.23
-    ]
-   ],
-   "x": [
-    1.3667,
-    1.3333,
-    0.0,
-    7.0,
-    0.0,
-    0.0,
-    0.6667,
-    0.0,
-    0.0,
-    1.0,
-    0.0,
-    43.8333,
-    3.7,
-    2.3,
-    0.0,
-    10.0,
-    6.7571,
-    1.0,
-    0.0469,
-    0.0,
-    0.0641,
-    0.0,
-    0.1041,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0469,
-    0.0,
-    0.0762,
-    0.0,
-    0.0
-   ],
-   "locked": 3.17
-  },
-  {
    "player_id": "00-0040187",
    "name": "Mitchell Evans",
    "position": "TE",
@@ -25810,99 +26335,6 @@
     0.0
    ],
    "locked": 3.11
-  },
-  {
-   "player_id": "00-0040172",
-   "name": "Jordan Watkins",
-   "position": "WR",
-   "team": "SF",
-   "opponent": "KC",
-   "projection": 3.08,
-   "recent_avg": 2.77,
-   "season_avg": 6.28,
-   "games": 9,
-   "last_season_avg": 2.3,
-   "opp_allowed": 18.57,
-   "matchup": "Very tough",
-   "proj_v1": 3.73,
-   "opp_rank": 31,
-   "opp_n": 32,
-   "low": 0.3,
-   "high": 9.3,
-   "why": [
-    [
-     "Recent points",
-     -0.09
-    ],
-    [
-     "Recent usage",
-     -1.76
-    ],
-    [
-     "Season so far",
-     -0.77
-    ],
-    [
-     "Last season",
-     -0.62
-    ],
-    [
-     "Teammates and QB",
-     -0.1
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     -0.05
-    ],
-    [
-     "Position",
-     -0.23
-    ]
-   ],
-   "x": [
-    2.7667,
-    1.3333,
-    0.6667,
-    10.0,
-    7.6667,
-    0.0,
-    1.0,
-    0.0,
-    0.0,
-    1.0,
-    0.0,
-    18.5667,
-    6.2778,
-    2.3333,
-    0.2222,
-    9.0,
-    2.3,
-    1.0,
-    0.0,
-    0.0345,
-    0.0,
-    0.0955,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0,
-    0.0345,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "locked": 3.08
   },
   {
    "player_id": "00-0037666",
@@ -26555,193 +26987,6 @@
    "locked": 2.96
   },
   {
-   "player_id": "00-0039847",
-   "name": "Theo Johnson",
-   "position": "TE",
-   "team": "NYG",
-   "opponent": "DET",
-   "projection": 2.9,
-   "recent_avg": 3.27,
-   "season_avg": 3.3,
-   "games": 6,
-   "last_season_avg": 8.52,
-   "opp_allowed": 14.27,
-   "matchup": "Good",
-   "proj_v1": 4.65,
-   "opp_rank": 12,
-   "opp_n": 32,
-   "low": 0.3,
-   "high": 8.4,
-   "why": [
-    [
-     "Recent points",
-     -0.08
-    ],
-    [
-     "Recent usage",
-     -1.64
-    ],
-    [
-     "Season so far",
-     -1.54
-    ],
-    [
-     "Last season",
-     0.22
-    ],
-    [
-     "Teammates and QB",
-     -0.02
-    ],
-    [
-     "First game back",
-     -0.8
-    ],
-    [
-     "Opponent",
-     -0.08
-    ],
-    [
-     "Position",
-     0.16
-    ]
-   ],
-   "returning_weeks": 5,
-   "x": [
-    3.2667,
-    2.3333,
-    0.0,
-    19.3333,
-    0.0,
-    0.0,
-    1.3333,
-    0.0,
-    0.0,
-    0.0,
-    1.0,
-    14.2667,
-    3.3,
-    2.1667,
-    0.0,
-    6.0,
-    8.52,
-    1.0,
-    0.0,
-    0.0082,
-    0.0,
-    0.0268,
-    0.0209,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    1.0,
-    3.2667
-   ],
-   "av": [
-    0.0,
-    0.0082,
-    0.0064,
-    0.0,
-    0.0
-   ],
-   "locked": 2.9
-  },
-  {
-   "player_id": "00-0038115",
-   "name": "Daniel Bellinger",
-   "position": "TE",
-   "team": "TEN",
-   "opponent": "LV",
-   "projection": 2.9,
-   "recent_avg": 2.83,
-   "season_avg": 2.54,
-   "games": 14,
-   "last_season_avg": 4.58,
-   "opp_allowed": 13.57,
-   "matchup": "Good",
-   "proj_v1": 4.68,
-   "opp_rank": 15,
-   "opp_n": 32,
-   "low": 0.3,
-   "high": 9.4,
-   "why": [
-    [
-     "Recent points",
-     -0.09
-    ],
-    [
-     "Recent usage",
-     -1.69
-    ],
-    [
-     "Season so far",
-     -1.78
-    ],
-    [
-     "Last season",
-     -0.31
-    ],
-    [
-     "Teammates and QB",
-     0.0
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     -0.09
-    ],
-    [
-     "Position",
-     0.16
-    ]
-   ],
-   "x": [
-    2.8333,
-    2.6667,
-    0.0,
-    11.6667,
-    0.0,
-    0.0,
-    1.6667,
-    0.0,
-    0.0,
-    0.0,
-    1.0,
-    13.5667,
-    2.5357,
-    2.0714,
-    0.0,
-    14.0,
-    4.5846,
-    1.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "locked": 2.9
-  },
-  {
    "player_id": "00-0035631",
    "name": "Drew Sample",
    "position": "TE",
@@ -26833,99 +27078,6 @@
     0.0
    ],
    "locked": 2.88
-  },
-  {
-   "player_id": "00-0036646",
-   "name": "Simi Fehoko",
-   "position": "WR",
-   "team": "ARI",
-   "opponent": "NO",
-   "projection": 2.83,
-   "recent_avg": 4.9,
-   "season_avg": 2.37,
-   "games": 12,
-   "last_season_avg": 0.0,
-   "opp_allowed": 37.37,
-   "matchup": "Good",
-   "proj_v1": 7.08,
-   "opp_rank": 11,
-   "opp_n": 32,
-   "low": 0.0,
-   "high": 10.0,
-   "why": [
-    [
-     "Recent points",
-     -0.05
-    ],
-    [
-     "Recent usage",
-     -0.98
-    ],
-    [
-     "Season so far",
-     -1.91
-    ],
-    [
-     "Last season",
-     -0.92
-    ],
-    [
-     "Teammates and QB",
-     0.12
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     0.11
-    ],
-    [
-     "Position",
-     -0.23
-    ]
-   ],
-   "x": [
-    4.9,
-    4.3333,
-    0.0,
-    25.6667,
-    0.0,
-    0.0,
-    2.3333,
-    0.0,
-    0.0,
-    1.0,
-    0.0,
-    37.3667,
-    2.3667,
-    1.8333,
-    0.25,
-    12.0,
-    0.0,
-    1.0,
-    0.0162,
-    0.0,
-    0.0795,
-    0.0,
-    0.1629,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0162,
-    0.0,
-    0.0332,
-    0.0,
-    0.0
-   ],
-   "locked": 2.83
   },
   {
    "player_id": "00-0036265",
@@ -27024,6 +27176,99 @@
     1.0,
     0.0
    ]
+  },
+  {
+   "player_id": "00-0036646",
+   "name": "Simi Fehoko",
+   "position": "WR",
+   "team": "ARI",
+   "opponent": "NO",
+   "projection": 2.83,
+   "recent_avg": 4.9,
+   "season_avg": 2.37,
+   "games": 12,
+   "last_season_avg": 0.0,
+   "opp_allowed": 37.37,
+   "matchup": "Good",
+   "proj_v1": 7.08,
+   "opp_rank": 11,
+   "opp_n": 32,
+   "low": 0.0,
+   "high": 10.0,
+   "why": [
+    [
+     "Recent points",
+     -0.05
+    ],
+    [
+     "Recent usage",
+     -0.98
+    ],
+    [
+     "Season so far",
+     -1.91
+    ],
+    [
+     "Last season",
+     -0.92
+    ],
+    [
+     "Teammates and QB",
+     0.12
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     0.11
+    ],
+    [
+     "Position",
+     -0.23
+    ]
+   ],
+   "x": [
+    4.9,
+    4.3333,
+    0.0,
+    25.6667,
+    0.0,
+    0.0,
+    2.3333,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    37.3667,
+    2.3667,
+    1.8333,
+    0.25,
+    12.0,
+    0.0,
+    1.0,
+    0.0162,
+    0.0,
+    0.0795,
+    0.0,
+    0.1629,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.0162,
+    0.0,
+    0.0332,
+    0.0,
+    0.0
+   ],
+   "locked": 2.83
   },
   {
    "player_id": "00-0036980",
@@ -27308,6 +27553,99 @@
    "locked": 2.8
   },
   {
+   "player_id": "00-0039530",
+   "name": "Brevyn Spann-Ford",
+   "position": "TE",
+   "team": "DAL",
+   "opponent": "JAX",
+   "projection": 2.78,
+   "recent_avg": 3.53,
+   "season_avg": 3.62,
+   "games": 14,
+   "last_season_avg": 1.5,
+   "opp_allowed": 7.47,
+   "matchup": "Very tough",
+   "proj_v1": 4.41,
+   "opp_rank": 28,
+   "opp_n": 32,
+   "low": 0.1,
+   "high": 8.7,
+   "why": [
+    [
+     "Recent points",
+     -0.08
+    ],
+    [
+     "Recent usage",
+     -1.64
+    ],
+    [
+     "Season so far",
+     -1.43
+    ],
+    [
+     "Last season",
+     -0.72
+    ],
+    [
+     "Teammates and QB",
+     -0.07
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     -0.14
+    ],
+    [
+     "Position",
+     0.16
+    ]
+   ],
+   "x": [
+    3.5333,
+    2.0,
+    0.3333,
+    21.6667,
+    0.3333,
+    0.0,
+    1.3333,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    7.4667,
+    3.6214,
+    2.2857,
+    0.0714,
+    14.0,
+    1.5,
+    1.0,
+    0.0113,
+    0.042,
+    0.0399,
+    0.1483,
+    0.0857,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.0113,
+    0.042,
+    0.0243,
+    0.0,
+    0.0
+   ],
+   "locked": 2.71
+  },
+  {
    "player_id": "00-0033858",
    "name": "Jonnu Smith",
    "position": "TE",
@@ -27401,99 +27739,6 @@
     0.0,
     0.0
    ]
-  },
-  {
-   "player_id": "00-0039530",
-   "name": "Brevyn Spann-Ford",
-   "position": "TE",
-   "team": "DAL",
-   "opponent": "JAX",
-   "projection": 2.71,
-   "recent_avg": 3.53,
-   "season_avg": 3.62,
-   "games": 14,
-   "last_season_avg": 1.5,
-   "opp_allowed": 7.47,
-   "matchup": "Very tough",
-   "proj_v1": 4.41,
-   "opp_rank": 28,
-   "opp_n": 32,
-   "low": 0.1,
-   "high": 8.5,
-   "why": [
-    [
-     "Recent points",
-     -0.08
-    ],
-    [
-     "Recent usage",
-     -1.64
-    ],
-    [
-     "Season so far",
-     -1.43
-    ],
-    [
-     "Last season",
-     -0.72
-    ],
-    [
-     "Teammates and QB",
-     -0.14
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     -0.14
-    ],
-    [
-     "Position",
-     0.16
-    ]
-   ],
-   "x": [
-    3.5333,
-    2.0,
-    0.3333,
-    21.6667,
-    0.3333,
-    0.0,
-    1.3333,
-    0.0,
-    0.0,
-    0.0,
-    1.0,
-    7.4667,
-    3.6214,
-    2.2857,
-    0.0714,
-    14.0,
-    1.5,
-    1.0,
-    0.0,
-    0.042,
-    0.0,
-    0.1483,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0,
-    0.042,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "locked": 2.71
   },
   {
    "player_id": "00-0040494",
@@ -27681,99 +27926,6 @@
     0.0
    ],
    "locked": 2.65
-  },
-  {
-   "player_id": "00-0034365",
-   "name": "Ian Thomas",
-   "position": "TE",
-   "team": "LV",
-   "opponent": "TEN",
-   "projection": 2.63,
-   "recent_avg": 4.83,
-   "season_avg": 4.5,
-   "games": 7,
-   "last_season_avg": 2.71,
-   "opp_allowed": 8.8,
-   "matchup": "Very tough",
-   "proj_v1": 4.07,
-   "opp_rank": 26,
-   "opp_n": 32,
-   "low": 0.2,
-   "high": 8.1,
-   "why": [
-    [
-     "Recent points",
-     -0.05
-    ],
-    [
-     "Recent usage",
-     -1.92
-    ],
-    [
-     "Season so far",
-     -1.6
-    ],
-    [
-     "Last season",
-     -0.56
-    ],
-    [
-     "Teammates and QB",
-     0.03
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     -0.13
-    ],
-    [
-     "Position",
-     0.16
-    ]
-   ],
-   "x": [
-    4.8333,
-    1.6667,
-    0.0,
-    15.0,
-    0.0,
-    0.0,
-    1.3333,
-    0.0,
-    0.0,
-    0.0,
-    1.0,
-    8.8,
-    4.5,
-    1.4286,
-    0.0,
-    7.0,
-    2.7111,
-    1.0,
-    0.0165,
-    0.0215,
-    0.0796,
-    0.1041,
-    0.1412,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0165,
-    0.0215,
-    0.0292,
-    0.0,
-    0.0
-   ],
-   "locked": 2.63
   },
   {
    "player_id": "00-0036898",
@@ -28220,7 +28372,7 @@
     0.0,
     0.0,
     0.0,
-    0.0,
+    0.0244,
     0.0,
     0.0,
     0.0,
@@ -28232,7 +28384,7 @@
    "av": [
     0.0,
     0.0,
-    0.0,
+    0.0128,
     0.0,
     0.0
    ],
@@ -29735,6 +29887,99 @@
    "locked": 2.14
   },
   {
+   "player_id": "00-0040184",
+   "name": "KeAndre Lambert-Smith",
+   "position": "WR",
+   "team": "LAC",
+   "opponent": "MIA",
+   "projection": 2.13,
+   "recent_avg": 1.0,
+   "season_avg": 2.66,
+   "games": 7,
+   "last_season_avg": 1.61,
+   "opp_allowed": 42.97,
+   "matchup": "Great",
+   "proj_v1": 3.16,
+   "opp_rank": 5,
+   "opp_n": 32,
+   "low": 0.0,
+   "high": 8.8,
+   "why": [
+    [
+     "Recent points",
+     -0.12
+    ],
+    [
+     "Recent usage",
+     -2.21
+    ],
+    [
+     "Season so far",
+     -1.44
+    ],
+    [
+     "Last season",
+     -0.71
+    ],
+    [
+     "Teammates and QB",
+     0.0
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     0.16
+    ],
+    [
+     "Position",
+     -0.23
+    ]
+   ],
+   "x": [
+    1.0,
+    1.0,
+    0.0,
+    6.6667,
+    0.0,
+    0.0,
+    0.3333,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    42.9667,
+    2.6571,
+    2.7143,
+    0.0,
+    7.0,
+    1.61,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "locked": 2.13
+  },
+  {
    "player_id": "00-0038839",
    "name": "Mitchell Tinsley",
    "position": "WR",
@@ -29829,97 +30074,196 @@
    "locked": 2.13
   },
   {
-   "player_id": "00-0040184",
-   "name": "KeAndre Lambert-Smith",
+   "player_id": "00-0031236",
+   "name": "Brandin Cooks",
    "position": "WR",
-   "team": "LAC",
-   "opponent": "MIA",
-   "projection": 2.13,
-   "recent_avg": 1.0,
-   "season_avg": 2.66,
-   "games": 7,
-   "last_season_avg": 1.61,
-   "opp_allowed": 42.97,
-   "matchup": "Great",
-   "proj_v1": 3.16,
-   "opp_rank": 5,
+   "team": "SF",
+   "opponent": "KC",
+   "projection": 2.1,
+   "recent_avg": 3.03,
+   "season_avg": 3.36,
+   "games": 5,
+   "last_season_avg": 3.99,
+   "opp_allowed": 18.57,
+   "matchup": "Very tough",
+   "proj_v1": 4.42,
+   "opp_rank": 31,
    "opp_n": 32,
    "low": 0.0,
-   "high": 8.8,
+   "high": 7.5,
    "why": [
     [
      "Recent points",
-     -0.12
+     -0.09
     ],
     [
      "Recent usage",
-     -2.21
+     -1.68
     ],
     [
      "Season so far",
-     -1.44
+     -1.6
     ],
     [
      "Last season",
-     -0.71
+     -0.39
     ],
     [
      "Teammates and QB",
-     0.0
+     0.2
     ],
     [
      "First game back",
-     0.0
+     -0.76
     ],
     [
      "Opponent",
-     0.16
+     -0.05
     ],
     [
      "Position",
      -0.23
     ]
    ],
+   "returning_weeks": 7,
    "x": [
-    1.0,
-    1.0,
+    3.0333,
+    2.3333,
     0.0,
-    6.6667,
-    0.0,
-    0.0,
-    0.3333,
+    17.0,
     0.0,
     0.0,
-    1.0,
+    1.3333,
     0.0,
-    42.9667,
-    2.6571,
-    2.7143,
     0.0,
-    7.0,
-    1.61,
     1.0,
     0.0,
+    18.5667,
+    3.36,
+    2.0,
+    0.0,
+    5.0,
+    3.9923,
+    1.0,
+    0.0349,
+    0.0,
+    0.1058,
+    0.0,
+    0.2312,
     0.0,
     0.0,
     0.0,
     0.0,
     0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
+    1.0,
+    3.0333
    ],
    "av": [
+    0.0349,
     0.0,
-    0.0,
-    0.0,
+    0.0762,
     0.0,
     0.0
    ],
-   "locked": 2.13
+   "locked": 1.62
+  },
+  {
+   "player_id": "00-0036887",
+   "name": "Luke Farrell",
+   "position": "TE",
+   "team": "SF",
+   "opponent": "KC",
+   "projection": 2.01,
+   "recent_avg": 4.33,
+   "season_avg": 1.75,
+   "games": 11,
+   "last_season_avg": 2.27,
+   "opp_allowed": 20.53,
+   "matchup": "Great",
+   "proj_v1": 4.11,
+   "opp_rank": 2,
+   "opp_n": 32,
+   "low": 0.0,
+   "high": 8.4,
+   "why": [
+    [
+     "Recent points",
+     -0.06
+    ],
+    [
+     "Recent usage",
+     -2.0
+    ],
+    [
+     "Season so far",
+     -2.44
+    ],
+    [
+     "Last season",
+     -0.62
+    ],
+    [
+     "Teammates and QB",
+     1.29
+    ],
+    [
+     "First game back",
+     -0.98
+    ],
+    [
+     "Opponent",
+     -0.03
+    ],
+    [
+     "Position",
+     0.16
+    ]
+   ],
+   "context": [
+    "Mike Evans (WR) out",
+    "Deebo Samuel Sr. (WR) out"
+   ],
+   "returning_weeks": 3,
+   "x": [
+    4.3333,
+    1.6667,
+    0.0,
+    10.0,
+    0.0,
+    0.0,
+    1.3333,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    20.5333,
+    1.7545,
+    1.0,
+    0.0,
+    11.0,
+    2.2692,
+    1.0,
+    0.2352,
+    0.0927,
+    1.0194,
+    0.4015,
+    1.5932,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    4.3333
+   ],
+   "av": [
+    0.2352,
+    0.0927,
+    0.3677,
+    0.0,
+    0.0
+   ],
+   "locked": 0.37
   },
   {
    "player_id": "00-0039451",
@@ -30770,6 +31114,99 @@
    ]
   },
   {
+   "player_id": "00-0038496",
+   "name": "Xavier Gipson",
+   "position": "WR",
+   "team": "NYG",
+   "opponent": "DET",
+   "projection": 1.73,
+   "recent_avg": 1.77,
+   "season_avg": 4.76,
+   "games": 5,
+   "last_season_avg": 0.43,
+   "opp_allowed": 41.03,
+   "matchup": "Great",
+   "proj_v1": 3.23,
+   "opp_rank": 8,
+   "opp_n": 32,
+   "low": 0.0,
+   "high": 7.4,
+   "why": [
+    [
+     "Recent points",
+     -0.11
+    ],
+    [
+     "Recent usage",
+     -2.12
+    ],
+    [
+     "Season so far",
+     -1.88
+    ],
+    [
+     "Last season",
+     -0.87
+    ],
+    [
+     "Teammates and QB",
+     0.09
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     0.14
+    ],
+    [
+     "Position",
+     -0.23
+    ]
+   ],
+   "x": [
+    1.7667,
+    0.6667,
+    0.6667,
+    8.3333,
+    2.6667,
+    0.0,
+    0.6667,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    41.0333,
+    4.76,
+    0.6,
+    0.6,
+    5.0,
+    0.4333,
+    1.0,
+    0.0365,
+    0.0351,
+    0.0644,
+    0.062,
+    0.1236,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.0365,
+    0.0351,
+    0.0699,
+    0.0,
+    0.0
+   ],
+   "locked": 1.56
+  },
+  {
    "player_id": "00-0037745",
    "name": "Velus Jones Jr.",
    "position": "RB",
@@ -30864,198 +31301,6 @@
     0.0
    ],
    "locked": 0.34
-  },
-  {
-   "player_id": "00-0031236",
-   "name": "Brandin Cooks",
-   "position": "WR",
-   "team": "SF",
-   "opponent": "KC",
-   "projection": 1.62,
-   "recent_avg": 3.03,
-   "season_avg": 3.36,
-   "games": 5,
-   "last_season_avg": 3.99,
-   "opp_allowed": 18.57,
-   "matchup": "Very tough",
-   "proj_v1": 4.42,
-   "opp_rank": 31,
-   "opp_n": 32,
-   "low": 0.0,
-   "high": 6.4,
-   "why": [
-    [
-     "Recent points",
-     -0.09
-    ],
-    [
-     "Recent usage",
-     -1.68
-    ],
-    [
-     "Season so far",
-     -1.6
-    ],
-    [
-     "Last season",
-     -0.39
-    ],
-    [
-     "Teammates and QB",
-     -0.28
-    ],
-    [
-     "First game back",
-     -0.76
-    ],
-    [
-     "Opponent",
-     -0.05
-    ],
-    [
-     "Position",
-     -0.23
-    ]
-   ],
-   "context": [
-    "Deebo Samuel Sr. (WR) back"
-   ],
-   "returning_weeks": 7,
-   "x": [
-    3.0333,
-    2.3333,
-    0.0,
-    17.0,
-    0.0,
-    0.0,
-    1.3333,
-    0.0,
-    0.0,
-    1.0,
-    0.0,
-    18.5667,
-    3.36,
-    2.0,
-    0.0,
-    5.0,
-    3.9923,
-    1.0,
-    0.0051,
-    0.1043,
-    0.0156,
-    0.3163,
-    0.044,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    1.0,
-    3.0333
-   ],
-   "av": [
-    0.0051,
-    0.1043,
-    0.0145,
-    0.0,
-    0.0
-   ],
-   "locked": 1.62
-  },
-  {
-   "player_id": "00-0041170",
-   "name": "Hayden Large",
-   "position": "TE",
-   "team": "CHI",
-   "opponent": "GB",
-   "projection": 1.59,
-   "recent_avg": 2.6,
-   "season_avg": 2.6,
-   "games": 1,
-   "last_season_avg": null,
-   "opp_allowed": 9.3,
-   "matchup": "Very tough",
-   "proj_v1": 3.14,
-   "opp_rank": 25,
-   "opp_n": 32,
-   "low": 0.0,
-   "high": 7.5,
-   "why": [
-    [
-     "Recent points",
-     -0.09
-    ],
-    [
-     "Recent usage",
-     -2.08
-    ],
-    [
-     "Season so far",
-     -2.22
-    ],
-    [
-     "Last season",
-     -0.45
-    ],
-    [
-     "Teammates and QB",
-     -0.28
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     -0.13
-    ],
-    [
-     "Position",
-     0.16
-    ]
-   ],
-   "context": [
-    "Colston Loveland (TE) back"
-   ],
-   "x": [
-    2.6,
-    1.0,
-    0.0,
-    16.0,
-    0.0,
-    0.0,
-    1.0,
-    0.0,
-    0.0,
-    0.0,
-    1.0,
-    9.3,
-    2.6,
-    1.0,
-    0.0,
-    1.0,
-    0.0,
-    0.0,
-    0.0,
-    0.1028,
-    0.0,
-    0.2672,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0,
-    0.1028,
-    0.0,
-    0.0,
-    0.0
-   ]
   },
   {
    "player_id": "00-0035208",
@@ -31153,6 +31398,101 @@
     0.0
    ],
    "locked": 1.59
+  },
+  {
+   "player_id": "00-0041170",
+   "name": "Hayden Large",
+   "position": "TE",
+   "team": "CHI",
+   "opponent": "GB",
+   "projection": 1.59,
+   "recent_avg": 2.6,
+   "season_avg": 2.6,
+   "games": 1,
+   "last_season_avg": null,
+   "opp_allowed": 9.3,
+   "matchup": "Very tough",
+   "proj_v1": 3.14,
+   "opp_rank": 25,
+   "opp_n": 32,
+   "low": 0.0,
+   "high": 7.5,
+   "why": [
+    [
+     "Recent points",
+     -0.09
+    ],
+    [
+     "Recent usage",
+     -2.08
+    ],
+    [
+     "Season so far",
+     -2.22
+    ],
+    [
+     "Last season",
+     -0.45
+    ],
+    [
+     "Teammates and QB",
+     -0.28
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     -0.13
+    ],
+    [
+     "Position",
+     0.16
+    ]
+   ],
+   "context": [
+    "Colston Loveland (TE) back"
+   ],
+   "x": [
+    2.6,
+    1.0,
+    0.0,
+    16.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    9.3,
+    2.6,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.1028,
+    0.0,
+    0.2672,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.0,
+    0.1028,
+    0.0,
+    0.0,
+    0.0
+   ]
   },
   {
    "player_id": "00-0041132",
@@ -31335,104 +31675,11 @@
    "av": [
     0.0,
     0.0,
-    0.0,
+    0.037,
     0.0,
     0.0
    ],
    "locked": 1.57
-  },
-  {
-   "player_id": "00-0038496",
-   "name": "Xavier Gipson",
-   "position": "WR",
-   "team": "NYG",
-   "opponent": "DET",
-   "projection": 1.56,
-   "recent_avg": 1.77,
-   "season_avg": 4.76,
-   "games": 5,
-   "last_season_avg": 0.43,
-   "opp_allowed": 41.03,
-   "matchup": "Great",
-   "proj_v1": 3.23,
-   "opp_rank": 8,
-   "opp_n": 32,
-   "low": 0.0,
-   "high": 6.9,
-   "why": [
-    [
-     "Recent points",
-     -0.11
-    ],
-    [
-     "Recent usage",
-     -2.12
-    ],
-    [
-     "Season so far",
-     -1.88
-    ],
-    [
-     "Last season",
-     -0.87
-    ],
-    [
-     "Teammates and QB",
-     -0.08
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     0.14
-    ],
-    [
-     "Position",
-     -0.23
-    ]
-   ],
-   "x": [
-    1.7667,
-    0.6667,
-    0.6667,
-    8.3333,
-    2.6667,
-    0.0,
-    0.6667,
-    0.0,
-    0.0,
-    1.0,
-    0.0,
-    41.0333,
-    4.76,
-    0.6,
-    0.6,
-    5.0,
-    0.4333,
-    1.0,
-    0.0,
-    0.0351,
-    0.0,
-    0.062,
-    0.0173,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0,
-    0.0351,
-    0.0098,
-    0.0,
-    0.0
-   ],
-   "locked": 1.56
   },
   {
    "player_id": "00-0038679",
@@ -32350,7 +32597,7 @@
     0.0,
     0.0,
     0.0,
-    0.0,
+    0.0444,
     0.0,
     0.0,
     0.0,
@@ -32362,7 +32609,7 @@
    "av": [
     0.0,
     0.0,
-    0.0,
+    0.0238,
     0.0,
     0.0
    ],
@@ -32936,6 +33183,99 @@
    "locked": 1.32
   },
   {
+   "player_id": "00-0040225",
+   "name": "Thomas Fidone II",
+   "position": "TE",
+   "team": "NYG",
+   "opponent": "DET",
+   "projection": 1.31,
+   "recent_avg": 1.9,
+   "season_avg": 1.43,
+   "games": 4,
+   "last_season_avg": 0.0,
+   "opp_allowed": 14.27,
+   "matchup": "Good",
+   "proj_v1": 3.39,
+   "opp_rank": 12,
+   "opp_n": 32,
+   "low": 0.0,
+   "high": 6.2,
+   "why": [
+    [
+     "Recent points",
+     -0.11
+    ],
+    [
+     "Recent usage",
+     -2.03
+    ],
+    [
+     "Season so far",
+     -2.5
+    ],
+    [
+     "Last season",
+     -0.92
+    ],
+    [
+     "Teammates and QB",
+     0.11
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     -0.08
+    ],
+    [
+     "Position",
+     0.16
+    ]
+   ],
+   "x": [
+    1.9,
+    1.3333,
+    0.0,
+    12.3333,
+    0.0,
+    0.0,
+    0.6667,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    14.2667,
+    1.425,
+    1.0,
+    0.0,
+    4.0,
+    0.0,
+    1.0,
+    0.0414,
+    0.0383,
+    0.0786,
+    0.0728,
+    0.1203,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.0414,
+    0.0383,
+    0.0633,
+    0.0,
+    0.0
+   ],
+   "locked": 1.12
+  },
+  {
    "player_id": "00-0041041",
    "name": "Oscar Delp",
    "position": "TE",
@@ -33129,7 +33469,7 @@
    "position": "TE",
    "team": "DAL",
    "opponent": "JAX",
-   "projection": 1.2,
+   "projection": 1.19,
    "recent_avg": 3.0,
    "season_avg": 3.0,
    "games": 2,
@@ -33199,7 +33539,7 @@
     0.0,
     0.0,
     0.0,
-    0.1526,
+    0.0455,
     0.0,
     0.0,
     0.0,
@@ -33211,7 +33551,7 @@
    "av": [
     0.0,
     0.0,
-    0.0509,
+    0.0152,
     0.0,
     0.0
    ],
@@ -33305,101 +33645,6 @@
     0.0,
     0.0,
     0.0,
-    0.0,
-    0.0
-   ]
-  },
-  {
-   "player_id": "00-0040948",
-   "name": "J. Michael Sturdivant",
-   "position": "WR",
-   "team": "GB",
-   "opponent": "CHI",
-   "projection": 1.18,
-   "recent_avg": 0.0,
-   "season_avg": 1.62,
-   "games": 12,
-   "last_season_avg": null,
-   "opp_allowed": 42.4,
-   "matchup": "Great",
-   "proj_v1": 2.24,
-   "opp_rank": 6,
-   "opp_n": 32,
-   "low": 0.0,
-   "high": 9.4,
-   "why": [
-    [
-     "Recent points",
-     -0.14
-    ],
-    [
-     "Recent usage",
-     -2.51
-    ],
-    [
-     "Season so far",
-     -2.55
-    ],
-    [
-     "Last season",
-     -0.45
-    ],
-    [
-     "Teammates and QB",
-     0.22
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     0.16
-    ],
-    [
-     "Position",
-     -0.23
-    ]
-   ],
-   "context": [
-    "Tucker Kraft (TE) out"
-   ],
-   "x": [
-    0.0,
-    0.3333,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    1.0,
-    0.0,
-    42.4,
-    1.625,
-    0.8333,
-    0.0,
-    12.0,
-    0.0,
-    0.0,
-    0.0782,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0782,
-    0.0,
-    0.1281,
     0.0,
     0.0
    ]
@@ -33499,6 +33744,101 @@
     1.0
    ],
    "locked": 1.18
+  },
+  {
+   "player_id": "00-0040948",
+   "name": "J. Michael Sturdivant",
+   "position": "WR",
+   "team": "GB",
+   "opponent": "CHI",
+   "projection": 1.18,
+   "recent_avg": 0.0,
+   "season_avg": 1.62,
+   "games": 12,
+   "last_season_avg": null,
+   "opp_allowed": 42.4,
+   "matchup": "Great",
+   "proj_v1": 2.24,
+   "opp_rank": 6,
+   "opp_n": 32,
+   "low": 0.0,
+   "high": 9.4,
+   "why": [
+    [
+     "Recent points",
+     -0.14
+    ],
+    [
+     "Recent usage",
+     -2.51
+    ],
+    [
+     "Season so far",
+     -2.55
+    ],
+    [
+     "Last season",
+     -0.45
+    ],
+    [
+     "Teammates and QB",
+     0.22
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     0.16
+    ],
+    [
+     "Position",
+     -0.23
+    ]
+   ],
+   "context": [
+    "Tucker Kraft (TE) out"
+   ],
+   "x": [
+    0.0,
+    0.3333,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    42.4,
+    1.625,
+    0.8333,
+    0.0,
+    12.0,
+    0.0,
+    0.0,
+    0.0782,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.0782,
+    0.0,
+    0.1281,
+    0.0,
+    0.0
+   ]
   },
   {
    "player_id": "00-0038930",
@@ -33967,99 +34307,6 @@
    ]
   },
   {
-   "player_id": "00-0040225",
-   "name": "Thomas Fidone II",
-   "position": "TE",
-   "team": "NYG",
-   "opponent": "DET",
-   "projection": 1.12,
-   "recent_avg": 1.9,
-   "season_avg": 1.43,
-   "games": 4,
-   "last_season_avg": 0.0,
-   "opp_allowed": 14.27,
-   "matchup": "Good",
-   "proj_v1": 3.39,
-   "opp_rank": 12,
-   "opp_n": 32,
-   "low": 0.0,
-   "high": 5.6,
-   "why": [
-    [
-     "Recent points",
-     -0.11
-    ],
-    [
-     "Recent usage",
-     -2.03
-    ],
-    [
-     "Season so far",
-     -2.5
-    ],
-    [
-     "Last season",
-     -0.92
-    ],
-    [
-     "Teammates and QB",
-     -0.09
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     -0.08
-    ],
-    [
-     "Position",
-     0.16
-    ]
-   ],
-   "x": [
-    1.9,
-    1.3333,
-    0.0,
-    12.3333,
-    0.0,
-    0.0,
-    0.6667,
-    0.0,
-    0.0,
-    0.0,
-    1.0,
-    14.2667,
-    1.425,
-    1.0,
-    0.0,
-    4.0,
-    0.0,
-    1.0,
-    0.0,
-    0.0383,
-    0.0,
-    0.0728,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0,
-    0.0383,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "locked": 1.12
-  },
-  {
    "player_id": "00-0040568",
    "name": "Lan Larison",
    "position": "RB",
@@ -34435,6 +34682,104 @@
    "locked": 0.99
   },
   {
+   "player_id": "00-0036876",
+   "name": "Kylen Granson",
+   "position": "TE",
+   "team": "TEN",
+   "opponent": "LV",
+   "projection": 0.99,
+   "recent_avg": 0.0,
+   "season_avg": 0.0,
+   "games": 2,
+   "last_season_avg": 0.92,
+   "opp_allowed": 13.57,
+   "matchup": "Good",
+   "proj_v1": 2.06,
+   "opp_rank": 15,
+   "opp_n": 32,
+   "low": 0.0,
+   "high": 7.6,
+   "why": [
+    [
+     "Recent points",
+     -0.14
+    ],
+    [
+     "Recent usage",
+     -2.46
+    ],
+    [
+     "Season so far",
+     -3.06
+    ],
+    [
+     "Last season",
+     -0.8
+    ],
+    [
+     "Teammates and QB",
+     0.68
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     -0.09
+    ],
+    [
+     "Position",
+     0.16
+    ]
+   ],
+   "context": [
+    "Wan'Dale Robinson (WR) out",
+    "Tyjae Spears (RB) out",
+    "Carnell Tate (WR) out"
+   ],
+   "x": [
+    0.0,
+    0.5,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    13.5667,
+    0.0,
+    0.5,
+    0.0,
+    2.0,
+    0.9167,
+    1.0,
+    0.2382,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.2382,
+    0.0,
+    0.4982,
+    0.0,
+    0.0
+   ],
+   "locked": 0.6
+  },
+  {
    "player_id": "00-0040194",
    "name": "Jackson Hawes",
    "position": "TE",
@@ -34525,6 +34870,193 @@
     0.0,
     0.0
    ]
+  },
+  {
+   "player_id": "00-0038547",
+   "name": "Luke Schoonmaker",
+   "position": "TE",
+   "team": "DAL",
+   "opponent": "JAX",
+   "projection": 0.98,
+   "recent_avg": 2.23,
+   "season_avg": 2.12,
+   "games": 6,
+   "last_season_avg": 1.94,
+   "opp_allowed": 7.47,
+   "matchup": "Very tough",
+   "proj_v1": 3.28,
+   "opp_rank": 28,
+   "opp_n": 32,
+   "low": 0.0,
+   "high": 4.5,
+   "why": [
+    [
+     "Recent points",
+     -0.1
+    ],
+    [
+     "Recent usage",
+     -2.05
+    ],
+    [
+     "Season so far",
+     -2.27
+    ],
+    [
+     "Last season",
+     -0.66
+    ],
+    [
+     "Teammates and QB",
+     -0.03
+    ],
+    [
+     "First game back",
+     -0.62
+    ],
+    [
+     "Opponent",
+     -0.14
+    ],
+    [
+     "Position",
+     0.16
+    ]
+   ],
+   "returning_weeks": 3,
+   "x": [
+    2.2333,
+    1.3333,
+    0.0,
+    12.3333,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    7.4667,
+    2.1167,
+    1.1667,
+    0.0,
+    6.0,
+    1.9429,
+    1.0,
+    0.0062,
+    0.0261,
+    0.0138,
+    0.0583,
+    0.0653,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    2.2333
+   ],
+   "av": [
+    0.0062,
+    0.0261,
+    0.0292,
+    0.0,
+    0.0
+   ],
+   "locked": 0.95
+  },
+  {
+   "player_id": "00-0033757",
+   "name": "Robert Tonyan",
+   "position": "TE",
+   "team": "PIT",
+   "opponent": "CAR",
+   "projection": 0.97,
+   "recent_avg": 0.97,
+   "season_avg": 1.02,
+   "games": 4,
+   "last_season_avg": 0.55,
+   "opp_allowed": 9.47,
+   "matchup": "Tough",
+   "proj_v1": 2.62,
+   "opp_rank": 24,
+   "opp_n": 32,
+   "low": 0.0,
+   "high": 5.7,
+   "why": [
+    [
+     "Recent points",
+     -0.12
+    ],
+    [
+     "Recent usage",
+     -2.29
+    ],
+    [
+     "Season so far",
+     -2.6
+    ],
+    [
+     "Last season",
+     -0.85
+    ],
+    [
+     "Teammates and QB",
+     0.1
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     -0.12
+    ],
+    [
+     "Position",
+     0.16
+    ]
+   ],
+   "x": [
+    0.9667,
+    1.0,
+    0.0,
+    3.0,
+    0.0,
+    0.0,
+    0.6667,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    9.4667,
+    1.025,
+    1.0,
+    0.0,
+    4.0,
+    0.55,
+    1.0,
+    0.0256,
+    0.0,
+    0.0248,
+    0.0,
+    0.0444,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.0256,
+    0.0,
+    0.046,
+    0.0,
+    0.0
+   ],
+   "locked": 0.97
   },
   {
    "player_id": "00-0036387",
@@ -34619,99 +35151,6 @@
     0.0312,
     0.0,
     1.0
-   ],
-   "locked": 0.97
-  },
-  {
-   "player_id": "00-0033757",
-   "name": "Robert Tonyan",
-   "position": "TE",
-   "team": "PIT",
-   "opponent": "CAR",
-   "projection": 0.97,
-   "recent_avg": 0.97,
-   "season_avg": 1.02,
-   "games": 4,
-   "last_season_avg": 0.55,
-   "opp_allowed": 9.47,
-   "matchup": "Tough",
-   "proj_v1": 2.62,
-   "opp_rank": 24,
-   "opp_n": 32,
-   "low": 0.0,
-   "high": 5.7,
-   "why": [
-    [
-     "Recent points",
-     -0.12
-    ],
-    [
-     "Recent usage",
-     -2.29
-    ],
-    [
-     "Season so far",
-     -2.6
-    ],
-    [
-     "Last season",
-     -0.85
-    ],
-    [
-     "Teammates and QB",
-     0.1
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     -0.12
-    ],
-    [
-     "Position",
-     0.16
-    ]
-   ],
-   "x": [
-    0.9667,
-    1.0,
-    0.0,
-    3.0,
-    0.0,
-    0.0,
-    0.6667,
-    0.0,
-    0.0,
-    0.0,
-    1.0,
-    9.4667,
-    1.025,
-    1.0,
-    0.0,
-    4.0,
-    0.55,
-    1.0,
-    0.0256,
-    0.0,
-    0.0248,
-    0.0,
-    0.0444,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0256,
-    0.0,
-    0.046,
-    0.0,
-    0.0
    ],
    "locked": 0.97
   },
@@ -34905,100 +35344,6 @@
    "locked": 0.0
   },
   {
-   "player_id": "00-0038547",
-   "name": "Luke Schoonmaker",
-   "position": "TE",
-   "team": "DAL",
-   "opponent": "JAX",
-   "projection": 0.95,
-   "recent_avg": 2.23,
-   "season_avg": 2.12,
-   "games": 6,
-   "last_season_avg": 1.94,
-   "opp_allowed": 7.47,
-   "matchup": "Very tough",
-   "proj_v1": 3.28,
-   "opp_rank": 28,
-   "opp_n": 32,
-   "low": 0.0,
-   "high": 4.4,
-   "why": [
-    [
-     "Recent points",
-     -0.1
-    ],
-    [
-     "Recent usage",
-     -2.05
-    ],
-    [
-     "Season so far",
-     -2.27
-    ],
-    [
-     "Last season",
-     -0.66
-    ],
-    [
-     "Teammates and QB",
-     -0.06
-    ],
-    [
-     "First game back",
-     -0.62
-    ],
-    [
-     "Opponent",
-     -0.14
-    ],
-    [
-     "Position",
-     0.16
-    ]
-   ],
-   "returning_weeks": 3,
-   "x": [
-    2.2333,
-    1.3333,
-    0.0,
-    12.3333,
-    0.0,
-    0.0,
-    1.0,
-    0.0,
-    0.0,
-    0.0,
-    1.0,
-    7.4667,
-    2.1167,
-    1.1667,
-    0.0,
-    6.0,
-    1.9429,
-    1.0,
-    0.0,
-    0.0261,
-    0.0,
-    0.0583,
-    0.0378,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    1.0,
-    2.2333
-   ],
-   "av": [
-    0.0,
-    0.0261,
-    0.0169,
-    0.0,
-    0.0
-   ],
-   "locked": 0.95
-  },
-  {
    "player_id": "00-0033576",
    "name": "Eric Saubert",
    "position": "TE",
@@ -35093,6 +35438,202 @@
     0.0
    ],
    "locked": 0.9
+  },
+  {
+   "player_id": "00-0039365",
+   "name": "Jacob Cowing",
+   "position": "WR",
+   "team": "SF",
+   "opponent": "KC",
+   "projection": 0.89,
+   "recent_avg": 0.0,
+   "season_avg": 0.95,
+   "games": 12,
+   "last_season_avg": null,
+   "opp_allowed": 18.57,
+   "matchup": "Very tough",
+   "proj_v1": 1.46,
+   "opp_rank": 31,
+   "opp_n": 32,
+   "low": 0.0,
+   "high": 8.1,
+   "why": [
+    [
+     "Recent points",
+     -0.14
+    ],
+    [
+     "Recent usage",
+     -2.61
+    ],
+    [
+     "Season so far",
+     -2.66
+    ],
+    [
+     "Last season",
+     -0.45
+    ],
+    [
+     "Teammates and QB",
+     0.58
+    ],
+    [
+     "First game back",
+     -0.24
+    ],
+    [
+     "Opponent",
+     -0.05
+    ],
+    [
+     "Position",
+     -0.23
+    ]
+   ],
+   "context": [
+    "Mike Evans (WR) out",
+    "Deebo Samuel Sr. (WR) out"
+   ],
+   "returning_weeks": 3,
+   "x": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    18.5667,
+    0.95,
+    0.9167,
+    0.1667,
+    12.0,
+    0.0,
+    0.0,
+    0.2352,
+    0.0927,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "av": [
+    0.2352,
+    0.0927,
+    0.3677,
+    0.0,
+    0.0
+   ],
+   "locked": 0.21
+  },
+  {
+   "player_id": "00-0040894",
+   "name": "Malik Benson",
+   "position": "WR",
+   "team": "LV",
+   "opponent": "TEN",
+   "projection": 0.88,
+   "recent_avg": 0.0,
+   "season_avg": 0.3,
+   "games": 8,
+   "last_season_avg": null,
+   "opp_allowed": 31.37,
+   "matchup": "Tough",
+   "proj_v1": 2.03,
+   "opp_rank": 19,
+   "opp_n": 32,
+   "low": 0.0,
+   "high": 6.5,
+   "why": [
+    [
+     "Recent points",
+     -0.14
+    ],
+    [
+     "Recent usage",
+     -2.51
+    ],
+    [
+     "Season so far",
+     -2.71
+    ],
+    [
+     "Last season",
+     -0.45
+    ],
+    [
+     "Teammates and QB",
+     0.41
+    ],
+    [
+     "First game back",
+     -0.24
+    ],
+    [
+     "Opponent",
+     0.06
+    ],
+    [
+     "Position",
+     -0.23
+    ]
+   ],
+   "context": [
+    "Michael Mayer (TE) out",
+    "QB Kirk Cousins out"
+   ],
+   "returning_weeks": 4,
+   "x": [
+    0.0,
+    0.3333,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    31.3667,
+    0.3,
+    1.125,
+    0.125,
+    8.0,
+    0.0,
+    0.0,
+    0.1339,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "av": [
+    0.1339,
+    0.0,
+    0.2805,
+    1.0,
+    0.0
+   ],
+   "locked": 0.58
   },
   {
    "player_id": "00-0040298",
@@ -35360,7 +35901,7 @@
     0.0437,
     0.0219,
     0.0481,
-    0.0834,
+    0.0465,
     0.0,
     0.0,
     0.0,
@@ -35372,7 +35913,7 @@
    "av": [
     0.0199,
     0.0437,
-    0.0758,
+    0.0422,
     0.0,
     0.0
    ],
@@ -35470,6 +36011,99 @@
     0.0
    ],
    "locked": 0.84
+  },
+  {
+   "player_id": "00-0038938",
+   "name": "Jalin Hyatt",
+   "position": "WR",
+   "team": "NYG",
+   "opponent": "DET",
+   "projection": 0.81,
+   "recent_avg": 0.47,
+   "season_avg": 0.35,
+   "games": 4,
+   "last_season_avg": 1.42,
+   "opp_allowed": 41.03,
+   "matchup": "Great",
+   "proj_v1": 2.92,
+   "opp_rank": 8,
+   "opp_n": 32,
+   "low": 0.0,
+   "high": 6.9,
+   "why": [
+    [
+     "Recent points",
+     -0.13
+    ],
+    [
+     "Recent usage",
+     -2.31
+    ],
+    [
+     "Season so far",
+     -2.75
+    ],
+    [
+     "Last season",
+     -0.73
+    ],
+    [
+     "Teammates and QB",
+     0.13
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     0.14
+    ],
+    [
+     "Position",
+     -0.23
+    ]
+   ],
+   "x": [
+    0.4667,
+    1.0,
+    0.0,
+    1.3333,
+    0.0,
+    0.0,
+    0.3333,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    41.0333,
+    0.35,
+    1.0,
+    0.0,
+    4.0,
+    1.4167,
+    1.0,
+    0.0398,
+    0.0,
+    0.0186,
+    0.0,
+    0.0275,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.0398,
+    0.0,
+    0.059,
+    0.0,
+    0.0
+   ],
+   "locked": 0.68
   },
   {
    "player_id": "00-0040782",
@@ -36122,7 +36756,7 @@
    "av": [
     0.0,
     0.0,
-    0.0,
+    0.3443,
     0.0,
     0.0
    ],
@@ -36215,7 +36849,7 @@
    "av": [
     0.0545,
     0.0,
-    0.0098,
+    0.0851,
     0.0,
     0.0
    ],
@@ -36313,99 +36947,6 @@
     0.0,
     0.0
    ]
-  },
-  {
-   "player_id": "00-0038738",
-   "name": "Hunter Luepke",
-   "position": "RB",
-   "team": "DAL",
-   "opponent": "JAX",
-   "projection": 0.72,
-   "recent_avg": 0.57,
-   "season_avg": 0.91,
-   "games": 12,
-   "last_season_avg": 2.64,
-   "opp_allowed": 10.6,
-   "matchup": "Very tough",
-   "proj_v1": 1.68,
-   "opp_rank": 31,
-   "opp_n": 32,
-   "low": 0.0,
-   "high": 6.0,
-   "why": [
-    [
-     "Recent points",
-     -0.13
-    ],
-    [
-     "Recent usage",
-     -2.42
-    ],
-    [
-     "Season so far",
-     -2.83
-    ],
-    [
-     "Last season",
-     -0.57
-    ],
-    [
-     "Teammates and QB",
-     0.26
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     -0.11
-    ],
-    [
-     "Position",
-     -0.16
-    ]
-   ],
-   "x": [
-    0.5667,
-    0.3333,
-    0.3333,
-    1.0,
-    1.3333,
-    0.0,
-    0.3333,
-    0.0,
-    1.0,
-    0.0,
-    0.0,
-    10.6,
-    0.9083,
-    0.5,
-    0.5,
-    12.0,
-    2.6429,
-    1.0,
-    0.0757,
-    0.0,
-    0.0429,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0757,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "locked": 0.72
   },
   {
    "player_id": "00-0039798",
@@ -36591,99 +37132,6 @@
     0.0,
     0.0
    ]
-  },
-  {
-   "player_id": "00-0038938",
-   "name": "Jalin Hyatt",
-   "position": "WR",
-   "team": "NYG",
-   "opponent": "DET",
-   "projection": 0.68,
-   "recent_avg": 0.47,
-   "season_avg": 0.35,
-   "games": 4,
-   "last_season_avg": 1.42,
-   "opp_allowed": 41.03,
-   "matchup": "Great",
-   "proj_v1": 2.92,
-   "opp_rank": 8,
-   "opp_n": 32,
-   "low": 0.0,
-   "high": 6.3,
-   "why": [
-    [
-     "Recent points",
-     -0.13
-    ],
-    [
-     "Recent usage",
-     -2.31
-    ],
-    [
-     "Season so far",
-     -2.75
-    ],
-    [
-     "Last season",
-     -0.73
-    ],
-    [
-     "Teammates and QB",
-     0.0
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     0.14
-    ],
-    [
-     "Position",
-     -0.23
-    ]
-   ],
-   "x": [
-    0.4667,
-    1.0,
-    0.0,
-    1.3333,
-    0.0,
-    0.0,
-    0.3333,
-    0.0,
-    0.0,
-    1.0,
-    0.0,
-    41.0333,
-    0.35,
-    1.0,
-    0.0,
-    4.0,
-    1.4167,
-    1.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "locked": 0.68
   },
   {
    "player_id": "00-0041129",
@@ -36879,99 +37327,6 @@
    "locked": 0.67
   },
   {
-   "player_id": "00-0040886",
-   "name": "Nicholas Singleton",
-   "position": "RB",
-   "team": "TEN",
-   "opponent": "LV",
-   "projection": 0.66,
-   "recent_avg": 0.73,
-   "season_avg": 0.68,
-   "games": 5,
-   "last_season_avg": null,
-   "opp_allowed": 19.17,
-   "matchup": "Tough",
-   "proj_v1": 2.02,
-   "opp_rank": 21,
-   "opp_n": 32,
-   "low": 0.0,
-   "high": 6.7,
-   "why": [
-    [
-     "Recent points",
-     -0.13
-    ],
-    [
-     "Recent usage",
-     -2.33
-    ],
-    [
-     "Season so far",
-     -2.92
-    ],
-    [
-     "Last season",
-     -0.45
-    ],
-    [
-     "Teammates and QB",
-     0.0
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     -0.04
-    ],
-    [
-     "Position",
-     -0.16
-    ]
-   ],
-   "x": [
-    0.7333,
-    0.3333,
-    0.6667,
-    1.6667,
-    2.3333,
-    0.0,
-    0.3333,
-    0.0,
-    1.0,
-    0.0,
-    0.0,
-    19.1667,
-    0.68,
-    0.2,
-    1.8,
-    5.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0,
-    0.0,
-    0.0762,
-    0.0,
-    0.0
-   ],
-   "locked": 0.66
-  },
-  {
    "player_id": "00-0038397",
    "name": "Evan Hull",
    "position": "RB",
@@ -37068,43 +37423,43 @@
    "locked": 0.99
   },
   {
-   "player_id": "00-0036876",
-   "name": "Kylen Granson",
-   "position": "TE",
+   "player_id": "00-0040886",
+   "name": "Nicholas Singleton",
+   "position": "RB",
    "team": "TEN",
    "opponent": "LV",
-   "projection": 0.6,
-   "recent_avg": 0.0,
-   "season_avg": 0.0,
-   "games": 2,
-   "last_season_avg": 0.92,
-   "opp_allowed": 13.57,
-   "matchup": "Good",
-   "proj_v1": 2.06,
-   "opp_rank": 15,
+   "projection": 0.63,
+   "recent_avg": 0.73,
+   "season_avg": 0.68,
+   "games": 5,
+   "last_season_avg": null,
+   "opp_allowed": 19.17,
+   "matchup": "Tough",
+   "proj_v1": 2.02,
+   "opp_rank": 21,
    "opp_n": 32,
    "low": 0.0,
-   "high": 5.8,
+   "high": 6.6,
    "why": [
     [
      "Recent points",
-     -0.14
+     -0.13
     ],
     [
      "Recent usage",
-     -2.46
+     -2.33
     ],
     [
      "Season so far",
-     -3.06
+     -2.92
     ],
     [
      "Last season",
-     -0.8
+     -0.45
     ],
     [
      "Teammates and QB",
-     0.3
+     -0.03
     ],
     [
      "First game back",
@@ -37112,40 +37467,36 @@
     ],
     [
      "Opponent",
-     -0.09
+     -0.04
     ],
     [
      "Position",
-     0.16
+     -0.16
     ]
    ],
-   "context": [
-    "Wan'Dale Robinson (WR) out",
-    "Tyjae Spears (RB) out"
-   ],
    "x": [
+    0.7333,
+    0.3333,
+    0.6667,
+    1.6667,
+    2.3333,
     0.0,
-    0.5,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
+    0.3333,
     0.0,
     1.0,
-    13.5667,
-    0.0,
-    0.5,
-    0.0,
-    2.0,
-    0.9167,
-    1.0,
-    0.1038,
     0.0,
     0.0,
+    19.1667,
+    0.68,
+    0.2,
+    1.8,
+    5.0,
     0.0,
+    0.0,
+    0.0,
+    0.0189,
+    0.0,
+    0.0138,
     0.0,
     0.0,
     0.0,
@@ -37156,13 +37507,13 @@
     0.0
    ],
    "av": [
-    0.1038,
     0.0,
-    0.2857,
+    0.0189,
+    0.3759,
     0.0,
     0.0
    ],
-   "locked": 0.6
+   "locked": 0.66
   },
   {
    "player_id": "00-0040673",
@@ -37258,103 +37609,6 @@
    "locked": 0.6
   },
   {
-   "player_id": "00-0040894",
-   "name": "Malik Benson",
-   "position": "WR",
-   "team": "LV",
-   "opponent": "TEN",
-   "projection": 0.58,
-   "recent_avg": 0.0,
-   "season_avg": 0.3,
-   "games": 8,
-   "last_season_avg": null,
-   "opp_allowed": 31.37,
-   "matchup": "Tough",
-   "proj_v1": 2.03,
-   "opp_rank": 19,
-   "opp_n": 32,
-   "low": 0.0,
-   "high": 5.1,
-   "why": [
-    [
-     "Recent points",
-     -0.14
-    ],
-    [
-     "Recent usage",
-     -2.51
-    ],
-    [
-     "Season so far",
-     -2.71
-    ],
-    [
-     "Last season",
-     -0.45
-    ],
-    [
-     "Teammates and QB",
-     0.11
-    ],
-    [
-     "First game back",
-     -0.24
-    ],
-    [
-     "Opponent",
-     0.06
-    ],
-    [
-     "Position",
-     -0.23
-    ]
-   ],
-   "context": [
-    "QB Kirk Cousins out"
-   ],
-   "returning_weeks": 4,
-   "x": [
-    0.0,
-    0.3333,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    1.0,
-    0.0,
-    31.3667,
-    0.3,
-    1.125,
-    0.125,
-    8.0,
-    0.0,
-    0.0,
-    0.0282,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    1.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    1.0,
-    0.0
-   ],
-   "av": [
-    0.0282,
-    0.0,
-    0.0409,
-    1.0,
-    0.0
-   ],
-   "locked": 0.58
-  },
-  {
    "player_id": "00-0039359",
    "name": "Cade Stover",
    "position": "TE",
@@ -37445,6 +37699,102 @@
     0.0,
     0.0
    ]
+  },
+  {
+   "player_id": "00-0038738",
+   "name": "Hunter Luepke",
+   "position": "RB",
+   "team": "DAL",
+   "opponent": "JAX",
+   "projection": 0.56,
+   "recent_avg": 0.57,
+   "season_avg": 0.91,
+   "games": 12,
+   "last_season_avg": 2.64,
+   "opp_allowed": 10.6,
+   "matchup": "Very tough",
+   "proj_v1": 1.68,
+   "opp_rank": 31,
+   "opp_n": 32,
+   "low": 0.0,
+   "high": 5.3,
+   "why": [
+    [
+     "Recent points",
+     -0.13
+    ],
+    [
+     "Recent usage",
+     -2.42
+    ],
+    [
+     "Season so far",
+     -2.83
+    ],
+    [
+     "Last season",
+     -0.57
+    ],
+    [
+     "Teammates and QB",
+     0.09
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     -0.11
+    ],
+    [
+     "Position",
+     -0.16
+    ]
+   ],
+   "context": [
+    "Tyler Goodson (RB) back"
+   ],
+   "x": [
+    0.5667,
+    0.3333,
+    0.3333,
+    1.0,
+    1.3333,
+    0.0,
+    0.3333,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    10.6,
+    0.9083,
+    0.5,
+    0.5,
+    12.0,
+    2.6429,
+    1.0,
+    0.0757,
+    0.1188,
+    0.0429,
+    0.0673,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.0757,
+    0.1188,
+    0.0243,
+    0.0,
+    0.0
+   ],
+   "locked": 0.72
   },
   {
    "player_id": "00-0039050",
@@ -37669,7 +38019,7 @@
     ],
     [
      "Teammates and QB",
-     -0.25
+     -0.24
     ],
     [
      "First game back",
@@ -37711,7 +38061,7 @@
     0.1427,
     0.0,
     0.1498,
-    0.0,
+    0.0375,
     0.0,
     0.0,
     0.0,
@@ -37723,11 +38073,108 @@
    "av": [
     0.0,
     0.1427,
-    0.0,
+    0.0357,
     0.0,
     0.0
    ],
    "locked": 0.5
+  },
+  {
+   "player_id": "00-0039648",
+   "name": "David Martin-Robinson",
+   "position": "TE",
+   "team": "TEN",
+   "opponent": "LV",
+   "projection": 0.49,
+   "recent_avg": 0.0,
+   "season_avg": 0.0,
+   "games": 2,
+   "last_season_avg": 1.18,
+   "opp_allowed": 13.57,
+   "matchup": "Good",
+   "proj_v1": 1.59,
+   "opp_rank": 15,
+   "opp_n": 32,
+   "low": 0.0,
+   "high": 6.3,
+   "why": [
+    [
+     "Recent points",
+     -0.14
+    ],
+    [
+     "Recent usage",
+     -2.61
+    ],
+    [
+     "Season so far",
+     -3.28
+    ],
+    [
+     "Last season",
+     -0.77
+    ],
+    [
+     "Teammates and QB",
+     0.53
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     -0.09
+    ],
+    [
+     "Position",
+     0.16
+    ]
+   ],
+   "context": [
+    "Wan'Dale Robinson (WR) out",
+    "Carnell Tate (WR) out"
+   ],
+   "x": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    13.5667,
+    0.0,
+    0.0,
+    0.0,
+    2.0,
+    1.1818,
+    1.0,
+    0.1843,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.1843,
+    0.0,
+    0.3077,
+    0.0,
+    0.0
+   ],
+   "locked": 0.24
   },
   {
    "player_id": "00-0041099",
@@ -37824,6 +38271,102 @@
    "locked": 0.49
   },
   {
+   "player_id": "00-0036345",
+   "name": "K.J. Osborn",
+   "position": "WR",
+   "team": "TEN",
+   "opponent": "LV",
+   "projection": 0.47,
+   "recent_avg": 0.0,
+   "season_avg": 0.0,
+   "games": 3,
+   "last_season_avg": null,
+   "opp_allowed": 43.83,
+   "matchup": "Great",
+   "proj_v1": 1.95,
+   "opp_rank": 4,
+   "opp_n": 32,
+   "low": 0.0,
+   "high": 8.3,
+   "why": [
+    [
+     "Recent points",
+     -0.14
+    ],
+    [
+     "Recent usage",
+     -2.61
+    ],
+    [
+     "Season so far",
+     -3.29
+    ],
+    [
+     "Last season",
+     -0.45
+    ],
+    [
+     "Teammates and QB",
+     0.34
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     0.17
+    ],
+    [
+     "Position",
+     -0.23
+    ]
+   ],
+   "context": [
+    "Carnell Tate (WR) out"
+   ],
+   "x": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    43.8333,
+    0.0,
+    0.0,
+    0.0,
+    3.0,
+    0.0,
+    0.0,
+    0.1176,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.1176,
+    0.0,
+    0.2434,
+    0.0,
+    0.0
+   ],
+   "locked": 0.14
+  },
+  {
    "player_id": "00-0035500",
    "name": "Greg Dortch",
    "position": "WR",
@@ -37914,6 +38457,103 @@
     0.0,
     0.0
    ]
+  },
+  {
+   "player_id": "00-0038643",
+   "name": "Brayden Willis",
+   "position": "TE",
+   "team": "SF",
+   "opponent": "KC",
+   "projection": 0.44,
+   "recent_avg": 0.0,
+   "season_avg": 0.0,
+   "games": 10,
+   "last_season_avg": 0.0,
+   "opp_allowed": 20.53,
+   "matchup": "Great",
+   "proj_v1": 1.73,
+   "opp_rank": 2,
+   "opp_n": 32,
+   "low": 0.0,
+   "high": 6.7,
+   "why": [
+    [
+     "Recent points",
+     -0.14
+    ],
+    [
+     "Recent usage",
+     -2.61
+    ],
+    [
+     "Season so far",
+     -3.3
+    ],
+    [
+     "Last season",
+     -0.92
+    ],
+    [
+     "Teammates and QB",
+     0.59
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     -0.03
+    ],
+    [
+     "Position",
+     0.16
+    ]
+   ],
+   "context": [
+    "Mike Evans (WR) out",
+    "Deebo Samuel Sr. (WR) out"
+   ],
+   "x": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    20.5333,
+    0.0,
+    0.0,
+    0.0,
+    10.0,
+    0.0,
+    1.0,
+    0.2195,
+    0.0345,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.2195,
+    0.0345,
+    0.3677,
+    0.0,
+    0.0
+   ],
+   "locked": 0.0
   },
   {
    "player_id": "00-0040058",
@@ -38106,6 +38746,99 @@
    "locked": 0.43
   },
   {
+   "player_id": "00-0039920",
+   "name": "Malachi Corley",
+   "position": "WR",
+   "team": "CLE",
+   "opponent": "BAL",
+   "projection": 0.42,
+   "recent_avg": 0.5,
+   "season_avg": 0.63,
+   "games": 13,
+   "last_season_avg": 2.63,
+   "opp_allowed": 40.5,
+   "matchup": "Good",
+   "proj_v1": 2.29,
+   "opp_rank": 9,
+   "opp_n": 32,
+   "low": 0.0,
+   "high": 6.1,
+   "why": [
+    [
+     "Recent points",
+     -0.13
+    ],
+    [
+     "Recent usage",
+     -2.5
+    ],
+    [
+     "Season so far",
+     -2.99
+    ],
+    [
+     "Last season",
+     -0.57
+    ],
+    [
+     "Teammates and QB",
+     0.0
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     0.14
+    ],
+    [
+     "Position",
+     -0.23
+    ]
+   ],
+   "x": [
+    0.5,
+    0.3333,
+    0.0,
+    1.6667,
+    0.0,
+    0.0,
+    0.3333,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    40.5,
+    0.6308,
+    0.3846,
+    0.0,
+    13.0,
+    2.6333,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "locked": 0.42
+  },
+  {
    "player_id": "00-0041376",
    "name": "Gregory Desrosiers",
    "position": "RB",
@@ -38194,99 +38927,6 @@
     0.0,
     0.0,
     0.0208,
-    0.0,
-    0.0
-   ],
-   "locked": 0.42
-  },
-  {
-   "player_id": "00-0039920",
-   "name": "Malachi Corley",
-   "position": "WR",
-   "team": "CLE",
-   "opponent": "BAL",
-   "projection": 0.42,
-   "recent_avg": 0.5,
-   "season_avg": 0.63,
-   "games": 13,
-   "last_season_avg": 2.63,
-   "opp_allowed": 40.5,
-   "matchup": "Good",
-   "proj_v1": 2.29,
-   "opp_rank": 9,
-   "opp_n": 32,
-   "low": 0.0,
-   "high": 6.1,
-   "why": [
-    [
-     "Recent points",
-     -0.13
-    ],
-    [
-     "Recent usage",
-     -2.5
-    ],
-    [
-     "Season so far",
-     -2.99
-    ],
-    [
-     "Last season",
-     -0.57
-    ],
-    [
-     "Teammates and QB",
-     0.0
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     0.14
-    ],
-    [
-     "Position",
-     -0.23
-    ]
-   ],
-   "x": [
-    0.5,
-    0.3333,
-    0.0,
-    1.6667,
-    0.0,
-    0.0,
-    0.3333,
-    0.0,
-    0.0,
-    1.0,
-    0.0,
-    40.5,
-    0.6308,
-    0.3846,
-    0.0,
-    13.0,
-    2.6333,
-    1.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0,
-    0.0,
-    0.0,
     0.0,
     0.0
    ],
@@ -38577,192 +39217,100 @@
    "locked": 0.37
   },
   {
-   "player_id": "00-0036887",
-   "name": "Luke Farrell",
-   "position": "TE",
-   "team": "SF",
-   "opponent": "KC",
-   "projection": 0.37,
-   "recent_avg": 4.33,
-   "season_avg": 1.75,
-   "games": 11,
-   "last_season_avg": 2.27,
-   "opp_allowed": 20.53,
-   "matchup": "Great",
-   "proj_v1": 4.11,
-   "opp_rank": 2,
-   "opp_n": 32,
-   "low": 0.0,
-   "high": 4.3,
-   "why": [
-    [
-     "Recent points",
-     -0.06
-    ],
-    [
-     "Recent usage",
-     -2.0
-    ],
-    [
-     "Season so far",
-     -2.44
-    ],
-    [
-     "Last season",
-     -0.62
-    ],
-    [
-     "Teammates and QB",
-     -0.35
-    ],
-    [
-     "First game back",
-     -0.98
-    ],
-    [
-     "Opponent",
-     -0.03
-    ],
-    [
-     "Position",
-     0.16
-    ]
-   ],
-   "returning_weeks": 3,
-   "x": [
-    4.3333,
-    1.6667,
-    0.0,
-    10.0,
-    0.0,
-    0.0,
-    1.3333,
-    0.0,
-    0.0,
-    0.0,
-    1.0,
-    20.5333,
-    1.7545,
-    1.0,
-    0.0,
-    11.0,
-    2.2692,
-    1.0,
-    0.0,
-    0.0927,
-    0.0,
-    0.4015,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    1.0,
-    4.3333
-   ],
-   "av": [
-    0.0,
-    0.0927,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "locked": 0.37
-  },
-  {
-   "player_id": "00-0040930",
-   "name": "Camden Brown",
+   "player_id": "00-0037093",
+   "name": "Dareke Young",
    "position": "WR",
-   "team": "DAL",
-   "opponent": "JAX",
-   "projection": 0.33,
-   "recent_avg": 0.97,
-   "season_avg": 0.72,
-   "games": 4,
-   "last_season_avg": null,
-   "opp_allowed": 39.4,
-   "matchup": "Good",
-   "proj_v1": 2.76,
-   "opp_rank": 10,
+   "team": "LV",
+   "opponent": "TEN",
+   "projection": 0.35,
+   "recent_avg": 0.0,
+   "season_avg": 0.51,
+   "games": 11,
+   "last_season_avg": 0.85,
+   "opp_allowed": 31.37,
+   "matchup": "Tough",
+   "proj_v1": 2.03,
+   "opp_rank": 19,
    "opp_n": 32,
    "low": 0.0,
-   "high": 5.7,
+   "high": 6.6,
    "why": [
     [
      "Recent points",
-     -0.12
+     -0.14
     ],
     [
      "Recent usage",
-     -2.32
+     -2.51
     ],
     [
      "Season so far",
-     -2.89
+     -3.02
     ],
     [
      "Last season",
-     -0.45
+     -0.81
     ],
     [
      "Teammates and QB",
-     -0.07
+     0.31
     ],
     [
      "First game back",
-     -0.4
+     0.0
     ],
     [
      "Opponent",
-     0.13
+     0.06
     ],
     [
      "Position",
      -0.23
     ]
    ],
-   "returning_weeks": 3,
+   "context": [
+    "Michael Mayer (TE) out"
+   ],
    "x": [
-    0.9667,
-    0.6667,
-    0.0,
-    6.3333,
-    0.0,
     0.0,
     0.3333,
     0.0,
     0.0,
-    1.0,
-    0.0,
-    39.4,
-    0.725,
-    0.5,
-    0.0,
-    4.0,
-    0.0,
-    0.0,
-    0.0,
-    0.042,
-    0.0,
-    0.0406,
-    0.0066,
     0.0,
     0.0,
     0.0,
     0.0,
     0.0,
     1.0,
-    0.9667
-   ],
-   "av": [
     0.0,
-    0.042,
-    0.0068,
+    31.3667,
+    0.5091,
+    0.3636,
+    0.0,
+    11.0,
+    0.85,
+    1.0,
+    0.108,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
     0.0,
     0.0
    ],
-   "locked": 0.33
+   "av": [
+    0.108,
+    0.0,
+    0.2781,
+    0.0,
+    0.0
+   ],
+   "locked": 0.07
   },
   {
    "player_id": "00-0037557",
@@ -38944,7 +39492,7 @@
    "av": [
     0.0,
     0.0,
-    0.0159,
+    0.2781,
     0.0,
     0.0
    ],
@@ -39137,102 +39685,6 @@
    "locked": 0.25
   },
   {
-   "player_id": "00-0039648",
-   "name": "David Martin-Robinson",
-   "position": "TE",
-   "team": "TEN",
-   "opponent": "LV",
-   "projection": 0.24,
-   "recent_avg": 0.0,
-   "season_avg": 0.0,
-   "games": 2,
-   "last_season_avg": 1.18,
-   "opp_allowed": 13.57,
-   "matchup": "Good",
-   "proj_v1": 1.59,
-   "opp_rank": 15,
-   "opp_n": 32,
-   "low": 0.0,
-   "high": 5.1,
-   "why": [
-    [
-     "Recent points",
-     -0.14
-    ],
-    [
-     "Recent usage",
-     -2.61
-    ],
-    [
-     "Season so far",
-     -3.28
-    ],
-    [
-     "Last season",
-     -0.77
-    ],
-    [
-     "Teammates and QB",
-     0.28
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     -0.09
-    ],
-    [
-     "Position",
-     0.16
-    ]
-   ],
-   "context": [
-    "Wan'Dale Robinson (WR) out"
-   ],
-   "x": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    1.0,
-    13.5667,
-    0.0,
-    0.0,
-    0.0,
-    2.0,
-    1.1818,
-    1.0,
-    0.097,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.097,
-    0.0,
-    0.1667,
-    0.0,
-    0.0
-   ],
-   "locked": 0.24
-  },
-  {
    "player_id": "00-0036187",
    "name": "Reggie Gilliam",
    "position": "RB",
@@ -39324,100 +39776,6 @@
     0.0
    ],
    "locked": 0.24
-  },
-  {
-   "player_id": "00-0039365",
-   "name": "Jacob Cowing",
-   "position": "WR",
-   "team": "SF",
-   "opponent": "KC",
-   "projection": 0.21,
-   "recent_avg": 0.0,
-   "season_avg": 0.95,
-   "games": 12,
-   "last_season_avg": null,
-   "opp_allowed": 18.57,
-   "matchup": "Very tough",
-   "proj_v1": 1.46,
-   "opp_rank": 31,
-   "opp_n": 32,
-   "low": 0.0,
-   "high": 5.0,
-   "why": [
-    [
-     "Recent points",
-     -0.14
-    ],
-    [
-     "Recent usage",
-     -2.61
-    ],
-    [
-     "Season so far",
-     -2.66
-    ],
-    [
-     "Last season",
-     -0.45
-    ],
-    [
-     "Teammates and QB",
-     -0.1
-    ],
-    [
-     "First game back",
-     -0.24
-    ],
-    [
-     "Opponent",
-     -0.05
-    ],
-    [
-     "Position",
-     -0.23
-    ]
-   ],
-   "returning_weeks": 3,
-   "x": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    1.0,
-    0.0,
-    18.5667,
-    0.95,
-    0.9167,
-    0.1667,
-    12.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0927,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    1.0,
-    0.0
-   ],
-   "av": [
-    0.0,
-    0.0927,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "locked": 0.21
   },
   {
    "player_id": "00-0040394",
@@ -40082,6 +40440,103 @@
    "locked": 0.16
   },
   {
+   "player_id": "00-0031484",
+   "name": "Chris Manhertz",
+   "position": "TE",
+   "team": "NYG",
+   "opponent": "DET",
+   "projection": 0.14,
+   "recent_avg": 0.8,
+   "season_avg": 0.48,
+   "games": 5,
+   "last_season_avg": 0.42,
+   "opp_allowed": 14.27,
+   "matchup": "Good",
+   "proj_v1": 2.12,
+   "opp_rank": 12,
+   "opp_n": 32,
+   "low": 0.0,
+   "high": 3.5,
+   "why": [
+    [
+     "Recent points",
+     -0.13
+    ],
+    [
+     "Recent usage",
+     -2.45
+    ],
+    [
+     "Season so far",
+     -3.09
+    ],
+    [
+     "Last season",
+     -0.87
+    ],
+    [
+     "Teammates and QB",
+     0.28
+    ],
+    [
+     "First game back",
+     -0.37
+    ],
+    [
+     "Opponent",
+     -0.08
+    ],
+    [
+     "Position",
+     0.16
+    ]
+   ],
+   "context": [
+    "Darnell Mooney (WR) out"
+   ],
+   "returning_weeks": 3,
+   "x": [
+    0.8,
+    0.3333,
+    0.0,
+    4.6667,
+    0.0,
+    0.0,
+    0.3333,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    14.2667,
+    0.48,
+    0.2,
+    0.0,
+    5.0,
+    0.425,
+    1.0,
+    0.0841,
+    0.0188,
+    0.0673,
+    0.015,
+    0.1214,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.8
+   ],
+   "av": [
+    0.0841,
+    0.0188,
+    0.1517,
+    0.0,
+    0.0
+   ],
+   "locked": 0.0
+  },
+  {
    "player_id": "00-0036590",
    "name": "Quintin Morris",
    "position": "TE",
@@ -40168,197 +40623,11 @@
    "av": [
     0.0,
     0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "locked": 0.14
-  },
-  {
-   "player_id": "00-0036345",
-   "name": "K.J. Osborn",
-   "position": "WR",
-   "team": "TEN",
-   "opponent": "LV",
-   "projection": 0.14,
-   "recent_avg": 0.0,
-   "season_avg": 0.0,
-   "games": 3,
-   "last_season_avg": null,
-   "opp_allowed": 43.83,
-   "matchup": "Great",
-   "proj_v1": 1.95,
-   "opp_rank": 4,
-   "opp_n": 32,
-   "low": 0.0,
-   "high": 6.8,
-   "why": [
-    [
-     "Recent points",
-     -0.14
-    ],
-    [
-     "Recent usage",
-     -2.61
-    ],
-    [
-     "Season so far",
-     -3.29
-    ],
-    [
-     "Last season",
-     -0.45
-    ],
-    [
-     "Teammates and QB",
-     0.0
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     0.17
-    ],
-    [
-     "Position",
-     -0.23
-    ]
-   ],
-   "x": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    1.0,
-    0.0,
-    43.8333,
-    0.0,
-    0.0,
-    0.0,
-    3.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0,
-    0.0,
-    0.0,
+    0.0238,
     0.0,
     0.0
    ],
    "locked": 0.14
-  },
-  {
-   "player_id": "00-0037093",
-   "name": "Dareke Young",
-   "position": "WR",
-   "team": "LV",
-   "opponent": "TEN",
-   "projection": 0.07,
-   "recent_avg": 0.0,
-   "season_avg": 0.51,
-   "games": 11,
-   "last_season_avg": 0.85,
-   "opp_allowed": 31.37,
-   "matchup": "Tough",
-   "proj_v1": 2.03,
-   "opp_rank": 19,
-   "opp_n": 32,
-   "low": 0.0,
-   "high": 5.3,
-   "why": [
-    [
-     "Recent points",
-     -0.14
-    ],
-    [
-     "Recent usage",
-     -2.51
-    ],
-    [
-     "Season so far",
-     -3.02
-    ],
-    [
-     "Last season",
-     -0.81
-    ],
-    [
-     "Teammates and QB",
-     0.03
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     0.06
-    ],
-    [
-     "Position",
-     -0.23
-    ]
-   ],
-   "x": [
-    0.0,
-    0.3333,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    1.0,
-    0.0,
-    31.3667,
-    0.5091,
-    0.3636,
-    0.0,
-    11.0,
-    0.85,
-    1.0,
-    0.0097,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0097,
-    0.0,
-    0.0159,
-    0.0,
-    0.0
-   ],
-   "locked": 0.07
   },
   {
    "player_id": "00-0036741",
@@ -40551,102 +40820,6 @@
    "locked": 0.03
   },
   {
-   "player_id": "00-0037156",
-   "name": "Irvin Charles",
-   "position": "WR",
-   "team": "SEA",
-   "opponent": "LA",
-   "projection": 0.01,
-   "recent_avg": 0.0,
-   "season_avg": 0.0,
-   "games": 7,
-   "last_season_avg": null,
-   "opp_allowed": 29.93,
-   "matchup": "Tough",
-   "proj_v1": 1.68,
-   "opp_rank": 22,
-   "opp_n": 32,
-   "low": 0.0,
-   "high": 6.5,
-   "why": [
-    [
-     "Recent points",
-     -0.14
-    ],
-    [
-     "Recent usage",
-     -2.61
-    ],
-    [
-     "Season so far",
-     -3.29
-    ],
-    [
-     "Last season",
-     -0.45
-    ],
-    [
-     "Teammates and QB",
-     0.0
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     0.05
-    ],
-    [
-     "Position",
-     -0.23
-    ]
-   ],
-   "context": [
-    "Zach Charbonnet (RB) out"
-   ],
-   "x": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    1.0,
-    0.0,
-    29.9333,
-    0.0,
-    0.0,
-    0.0,
-    7.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0,
-    0.0,
-    0.1145,
-    0.0,
-    0.0
-   ],
-   "locked": 0.01
-  },
-  {
    "player_id": "00-0037340",
    "name": "Zaire Mitchell-Paden",
    "position": "TE",
@@ -40837,39 +41010,39 @@
    "locked": 0.01
   },
   {
-   "player_id": "00-0038896",
-   "name": "Jacob Saylors",
-   "position": "RB",
-   "team": "DET",
-   "opponent": "NYG",
-   "projection": 0.0,
-   "recent_avg": 0.6,
-   "season_avg": 0.21,
-   "games": 13,
-   "last_season_avg": 0.1,
-   "opp_allowed": 24.43,
-   "matchup": "Great",
-   "proj_v1": 2.17,
-   "opp_rank": 7,
+   "player_id": "00-0037156",
+   "name": "Irvin Charles",
+   "position": "WR",
+   "team": "SEA",
+   "opponent": "LA",
+   "projection": 0.01,
+   "recent_avg": 0.0,
+   "season_avg": 0.0,
+   "games": 7,
+   "last_season_avg": null,
+   "opp_allowed": 29.93,
+   "matchup": "Tough",
+   "proj_v1": 1.68,
+   "opp_rank": 22,
    "opp_n": 32,
    "low": 0.0,
-   "high": 4.3,
+   "high": 6.5,
    "why": [
     [
      "Recent points",
-     -0.13
+     -0.14
     ],
     [
      "Recent usage",
-     -2.31
+     -2.61
     ],
     [
      "Season so far",
-     -3.2
+     -3.29
     ],
     [
      "Last season",
-     -0.91
+     -0.45
     ],
     [
      "Teammates and QB",
@@ -40881,7 +41054,103 @@
     ],
     [
      "Opponent",
+     0.05
+    ],
+    [
+     "Position",
+     -0.23
+    ]
+   ],
+   "context": [
+    "Zach Charbonnet (RB) out"
+   ],
+   "x": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    29.9333,
+    0.0,
+    0.0,
+    0.0,
+    7.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.0,
+    0.0,
+    0.1145,
+    0.0,
+    0.0
+   ],
+   "locked": 0.01
+  },
+  {
+   "player_id": "00-0038409",
+   "name": "Lew Nichols III",
+   "position": "RB",
+   "team": "PIT",
+   "opponent": "CAR",
+   "projection": 0.0,
+   "recent_avg": 0.1,
+   "season_avg": 0.58,
+   "games": 11,
+   "last_season_avg": 0.0,
+   "opp_allowed": 20.8,
+   "matchup": "Good",
+   "proj_v1": 1.59,
+   "opp_rank": 15,
+   "opp_n": 32,
+   "low": 0.0,
+   "high": 4.0,
+   "why": [
+    [
+     "Recent points",
+     -0.14
+    ],
+    [
+     "Recent usage",
+     -2.48
+    ],
+    [
+     "Season so far",
+     -3.07
+    ],
+    [
+     "Last season",
+     -0.92
+    ],
+    [
+     "Teammates and QB",
      0.0
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     -0.03
     ],
     [
      "Position",
@@ -40889,23 +41158,23 @@
     ]
    ],
    "x": [
-    0.6,
-    0.3333,
-    1.0,
-    1.3333,
-    1.3333,
-    0.0,
-    0.3333,
-    0.0,
-    1.0,
-    0.0,
-    0.0,
-    24.4333,
-    0.2077,
-    0.0769,
-    0.3846,
-    13.0,
     0.1,
+    0.0,
+    0.6667,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    20.8,
+    0.5818,
+    0.0909,
+    0.9091,
+    11.0,
+    0.0,
     1.0,
     0.0,
     0.0,
@@ -40946,7 +41215,7 @@
    "opp_rank": 26,
    "opp_n": 32,
    "low": 0.0,
-   "high": 0.5,
+   "high": 1.4,
    "why": [
     [
      "Recent points",
@@ -40966,7 +41235,7 @@
     ],
     [
      "Teammates and QB",
-     -0.2
+     -0.01
     ],
     [
      "First game back",
@@ -40982,6 +41251,7 @@
     ]
    ],
    "context": [
+    "Michael Mayer (TE) out",
     "Brock Bowers (TE) back"
    ],
    "returning_weeks": 5,
@@ -41004,7 +41274,7 @@
     1.0,
     0.4333,
     1.0,
-    0.0,
+    0.0656,
     0.1883,
     0.0,
     0.0,
@@ -41018,196 +41288,9 @@
     0.0
    ],
    "av": [
-    0.0,
+    0.0656,
     0.1883,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "locked": 0.0
-  },
-  {
-   "player_id": "00-0036842",
-   "name": "Kene Nwangwu",
-   "position": "RB",
-   "team": "NYJ",
-   "opponent": "NE",
-   "projection": 0.0,
-   "recent_avg": 0.0,
-   "season_avg": 0.0,
-   "games": 8,
-   "last_season_avg": 1.09,
-   "opp_allowed": 22.2,
-   "matchup": "Good",
-   "proj_v1": 1.36,
-   "opp_rank": 12,
-   "opp_n": 32,
-   "low": 0.0,
-   "high": 3.7,
-   "why": [
-    [
-     "Recent points",
-     -0.14
-    ],
-    [
-     "Recent usage",
-     -2.61
-    ],
-    [
-     "Season so far",
-     -3.3
-    ],
-    [
-     "Last season",
-     -0.78
-    ],
-    [
-     "Teammates and QB",
-     0.0
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     -0.02
-    ],
-    [
-     "Position",
-     -0.16
-    ]
-   ],
-   "x": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    1.0,
-    0.0,
-    0.0,
-    22.2,
-    0.0,
-    0.0,
-    0.0,
-    8.0,
-    1.09,
-    1.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0,
-    0.0,
-    0.0333,
-    0.0,
-    0.0
-   ],
-   "locked": 0.0
-  },
-  {
-   "player_id": "00-0041267",
-   "name": "Malik McClain",
-   "position": "WR",
-   "team": "NYJ",
-   "opponent": "NE",
-   "projection": 0.0,
-   "recent_avg": 0.0,
-   "season_avg": 0.0,
-   "games": 6,
-   "last_season_avg": null,
-   "opp_allowed": 21.5,
-   "matchup": "Very tough",
-   "proj_v1": 1.52,
-   "opp_rank": 29,
-   "opp_n": 32,
-   "low": 0.0,
-   "high": 4.3,
-   "why": [
-    [
-     "Recent points",
-     -0.14
-    ],
-    [
-     "Recent usage",
-     -2.61
-    ],
-    [
-     "Season so far",
-     -3.29
-    ],
-    [
-     "Last season",
-     -0.45
-    ],
-    [
-     "Teammates and QB",
-     -0.02
-    ],
-    [
-     "First game back",
-     -0.24
-    ],
-    [
-     "Opponent",
-     -0.02
-    ],
-    [
-     "Position",
-     -0.23
-    ]
-   ],
-   "returning_weeks": 4,
-   "x": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    1.0,
-    0.0,
-    21.5,
-    0.0,
-    0.0,
-    0.0,
-    6.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0179,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    1.0,
-    0.0
-   ],
-   "av": [
-    0.0,
-    0.0179,
-    0.0,
+    0.1081,
     0.0,
     0.0
    ],
@@ -41311,494 +41394,23 @@
    "locked": 0.0
   },
   {
-   "player_id": "00-0031484",
-   "name": "Chris Manhertz",
-   "position": "TE",
-   "team": "NYG",
-   "opponent": "DET",
-   "projection": 0.0,
-   "recent_avg": 0.8,
-   "season_avg": 0.48,
-   "games": 5,
-   "last_season_avg": 0.42,
-   "opp_allowed": 14.27,
-   "matchup": "Good",
-   "proj_v1": 2.12,
-   "opp_rank": 12,
-   "opp_n": 32,
-   "low": 0.0,
-   "high": 2.3,
-   "why": [
-    [
-     "Recent points",
-     -0.13
-    ],
-    [
-     "Recent usage",
-     -2.45
-    ],
-    [
-     "Season so far",
-     -3.09
-    ],
-    [
-     "Last season",
-     -0.87
-    ],
-    [
-     "Teammates and QB",
-     -0.03
-    ],
-    [
-     "First game back",
-     -0.37
-    ],
-    [
-     "Opponent",
-     -0.08
-    ],
-    [
-     "Position",
-     0.16
-    ]
-   ],
-   "returning_weeks": 3,
-   "x": [
-    0.8,
-    0.3333,
-    0.0,
-    4.6667,
-    0.0,
-    0.0,
-    0.3333,
-    0.0,
-    0.0,
-    0.0,
-    1.0,
-    14.2667,
-    0.48,
-    0.2,
-    0.0,
-    5.0,
-    0.425,
-    1.0,
-    0.0,
-    0.0188,
-    0.0,
-    0.015,
-    0.0078,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    1.0,
-    0.8
-   ],
-   "av": [
-    0.0,
-    0.0188,
-    0.0098,
-    0.0,
-    0.0
-   ],
-   "locked": 0.0
-  },
-  {
-   "player_id": "00-0041397",
-   "name": "Kaden Wetjen",
+   "player_id": "00-0041267",
+   "name": "Malik McClain",
    "position": "WR",
-   "team": "PIT",
-   "opponent": "CAR",
+   "team": "NYJ",
+   "opponent": "NE",
    "projection": 0.0,
    "recent_avg": 0.0,
    "season_avg": 0.0,
-   "games": 9,
+   "games": 6,
    "last_season_avg": null,
-   "opp_allowed": 52.33,
-   "matchup": "Great",
-   "proj_v1": 2.12,
-   "opp_rank": 1,
+   "opp_allowed": 21.5,
+   "matchup": "Very tough",
+   "proj_v1": 1.52,
+   "opp_rank": 29,
    "opp_n": 32,
    "low": 0.0,
-   "high": 3.8,
-   "why": [
-    [
-     "Recent points",
-     -0.14
-    ],
-    [
-     "Recent usage",
-     -2.61
-    ],
-    [
-     "Season so far",
-     -3.3
-    ],
-    [
-     "Last season",
-     -0.45
-    ],
-    [
-     "Teammates and QB",
-     -0.02
-    ],
-    [
-     "First game back",
-     -0.24
-    ],
-    [
-     "Opponent",
-     0.24
-    ],
-    [
-     "Position",
-     -0.23
-    ]
-   ],
-   "context": [
-    "Roman Wilson (WR) back",
-    "QB Aaron Rodgers out"
-   ],
-   "returning_weeks": 6,
-   "x": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    1.0,
-    0.0,
-    52.3333,
-    0.0,
-    0.0,
-    0.0,
-    9.0,
-    0.0,
-    0.0,
-    0.0433,
-    0.1585,
-    0.0,
-    0.0,
-    0.0,
-    1.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    1.0,
-    0.0
-   ],
-   "av": [
-    0.0433,
-    0.1585,
-    0.0857,
-    1.0,
-    0.0
-   ],
-   "locked": 0.0
-  },
-  {
-   "player_id": "00-0037594",
-   "name": "Julius Chestnut",
-   "position": "RB",
-   "team": "TEN",
-   "opponent": "LV",
-   "projection": 0.0,
-   "recent_avg": 0.0,
-   "season_avg": 0.0,
-   "games": 11,
-   "last_season_avg": 0.25,
-   "opp_allowed": 19.17,
-   "matchup": "Tough",
-   "proj_v1": 1.3,
-   "opp_rank": 21,
-   "opp_n": 32,
-   "low": 0.0,
-   "high": 3.4,
-   "why": [
-    [
-     "Recent points",
-     -0.14
-    ],
-    [
-     "Recent usage",
-     -2.61
-    ],
-    [
-     "Season so far",
-     -3.3
-    ],
-    [
-     "Last season",
-     -0.89
-    ],
-    [
-     "Teammates and QB",
-     0.0
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     -0.04
-    ],
-    [
-     "Position",
-     -0.16
-    ]
-   ],
-   "x": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    1.0,
-    0.0,
-    0.0,
-    19.1667,
-    0.0,
-    0.0,
-    0.0,
-    11.0,
-    0.25,
-    1.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "locked": 0.0
-  },
-  {
-   "player_id": "00-0039796",
-   "name": "Rasheen Ali",
-   "position": "RB",
-   "team": "BAL",
-   "opponent": "CLE",
-   "projection": 0.0,
-   "recent_avg": 0.0,
-   "season_avg": 0.24,
-   "games": 10,
-   "last_season_avg": 1.61,
-   "opp_allowed": 23.47,
-   "matchup": "Great",
-   "proj_v1": 1.39,
-   "opp_rank": 8,
-   "opp_n": 32,
-   "low": 0.0,
-   "high": 4.1,
-   "why": [
-    [
-     "Recent points",
-     -0.14
-    ],
-    [
-     "Recent usage",
-     -2.61
-    ],
-    [
-     "Season so far",
-     -3.21
-    ],
-    [
-     "Last season",
-     -0.71
-    ],
-    [
-     "Teammates and QB",
-     0.0
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     -0.01
-    ],
-    [
-     "Position",
-     -0.16
-    ]
-   ],
-   "x": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    1.0,
-    0.0,
-    0.0,
-    23.4667,
-    0.24,
-    0.0,
-    0.6,
-    10.0,
-    1.6133,
-    1.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0,
-    0.0,
-    0.1287,
-    0.0,
-    0.0
-   ],
-   "locked": 0.0
-  },
-  {
-   "player_id": "00-0038643",
-   "name": "Brayden Willis",
-   "position": "TE",
-   "team": "SF",
-   "opponent": "KC",
-   "projection": 0.0,
-   "recent_avg": 0.0,
-   "season_avg": 0.0,
-   "games": 10,
-   "last_season_avg": 0.0,
-   "opp_allowed": 20.53,
-   "matchup": "Great",
-   "proj_v1": 1.73,
-   "opp_rank": 2,
-   "opp_n": 32,
-   "low": 0.0,
-   "high": 3.8,
-   "why": [
-    [
-     "Recent points",
-     -0.14
-    ],
-    [
-     "Recent usage",
-     -2.61
-    ],
-    [
-     "Season so far",
-     -3.3
-    ],
-    [
-     "Last season",
-     -0.92
-    ],
-    [
-     "Teammates and QB",
-     -0.04
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     -0.03
-    ],
-    [
-     "Position",
-     0.16
-    ]
-   ],
-   "x": [
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    1.0,
-    20.5333,
-    0.0,
-    0.0,
-    0.0,
-    10.0,
-    0.0,
-    1.0,
-    0.0,
-    0.0345,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0,
-    0.0345,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "locked": 0.0
-  },
-  {
-   "player_id": "00-0038614",
-   "name": "Scott Matlock",
-   "position": "RB",
-   "team": "LAC",
-   "opponent": "MIA",
-   "projection": 0.0,
-   "recent_avg": 0.0,
-   "season_avg": 0.0,
-   "games": 3,
-   "last_season_avg": 2.8,
-   "opp_allowed": 29.23,
-   "matchup": "Great",
-   "proj_v1": 1.5,
-   "opp_rank": 2,
-   "opp_n": 32,
-   "low": 0.0,
-   "high": 4.2,
+   "high": 4.3,
    "why": [
     [
      "Recent points",
@@ -41814,25 +41426,26 @@
     ],
     [
      "Last season",
-     -0.55
+     -0.45
     ],
     [
      "Teammates and QB",
-     0.0
+     -0.02
     ],
     [
      "First game back",
-     0.0
+     -0.24
     ],
     [
      "Opponent",
-     0.04
+     -0.02
     ],
     [
      "Position",
-     -0.16
+     -0.23
     ]
    ],
+   "returning_weeks": 4,
    "x": [
     0.0,
     0.0,
@@ -41842,32 +41455,32 @@
     0.0,
     0.0,
     0.0,
+    0.0,
     1.0,
     0.0,
-    0.0,
-    29.2333,
-    0.0,
+    21.5,
     0.0,
     0.0,
-    3.0,
-    2.8,
+    0.0,
+    6.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0179,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
     1.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
     0.0
    ],
    "av": [
     0.0,
-    0.0,
+    0.0179,
     0.0,
     0.0,
     0.0
@@ -42063,6 +41676,569 @@
    ]
   },
   {
+   "player_id": "00-0038614",
+   "name": "Scott Matlock",
+   "position": "RB",
+   "team": "LAC",
+   "opponent": "MIA",
+   "projection": 0.0,
+   "recent_avg": 0.0,
+   "season_avg": 0.0,
+   "games": 3,
+   "last_season_avg": 2.8,
+   "opp_allowed": 29.23,
+   "matchup": "Great",
+   "proj_v1": 1.5,
+   "opp_rank": 2,
+   "opp_n": 32,
+   "low": 0.0,
+   "high": 4.2,
+   "why": [
+    [
+     "Recent points",
+     -0.14
+    ],
+    [
+     "Recent usage",
+     -2.61
+    ],
+    [
+     "Season so far",
+     -3.29
+    ],
+    [
+     "Last season",
+     -0.55
+    ],
+    [
+     "Teammates and QB",
+     0.0
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     0.04
+    ],
+    [
+     "Position",
+     -0.16
+    ]
+   ],
+   "x": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    29.2333,
+    0.0,
+    0.0,
+    0.0,
+    3.0,
+    2.8,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "locked": 0.0
+  },
+  {
+   "player_id": "00-0036842",
+   "name": "Kene Nwangwu",
+   "position": "RB",
+   "team": "NYJ",
+   "opponent": "NE",
+   "projection": 0.0,
+   "recent_avg": 0.0,
+   "season_avg": 0.0,
+   "games": 8,
+   "last_season_avg": 1.09,
+   "opp_allowed": 22.2,
+   "matchup": "Good",
+   "proj_v1": 1.36,
+   "opp_rank": 12,
+   "opp_n": 32,
+   "low": 0.0,
+   "high": 3.7,
+   "why": [
+    [
+     "Recent points",
+     -0.14
+    ],
+    [
+     "Recent usage",
+     -2.61
+    ],
+    [
+     "Season so far",
+     -3.3
+    ],
+    [
+     "Last season",
+     -0.78
+    ],
+    [
+     "Teammates and QB",
+     0.0
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     -0.02
+    ],
+    [
+     "Position",
+     -0.16
+    ]
+   ],
+   "x": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    22.2,
+    0.0,
+    0.0,
+    0.0,
+    8.0,
+    1.09,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.0,
+    0.0,
+    0.0333,
+    0.0,
+    0.0
+   ],
+   "locked": 0.0
+  },
+  {
+   "player_id": "00-0038896",
+   "name": "Jacob Saylors",
+   "position": "RB",
+   "team": "DET",
+   "opponent": "NYG",
+   "projection": 0.0,
+   "recent_avg": 0.6,
+   "season_avg": 0.21,
+   "games": 13,
+   "last_season_avg": 0.1,
+   "opp_allowed": 24.43,
+   "matchup": "Great",
+   "proj_v1": 2.17,
+   "opp_rank": 7,
+   "opp_n": 32,
+   "low": 0.0,
+   "high": 4.3,
+   "why": [
+    [
+     "Recent points",
+     -0.13
+    ],
+    [
+     "Recent usage",
+     -2.31
+    ],
+    [
+     "Season so far",
+     -3.2
+    ],
+    [
+     "Last season",
+     -0.91
+    ],
+    [
+     "Teammates and QB",
+     0.0
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     0.0
+    ],
+    [
+     "Position",
+     -0.16
+    ]
+   ],
+   "x": [
+    0.6,
+    0.3333,
+    1.0,
+    1.3333,
+    1.3333,
+    0.0,
+    0.3333,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    24.4333,
+    0.2077,
+    0.0769,
+    0.3846,
+    13.0,
+    0.1,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "locked": 0.0
+  },
+  {
+   "player_id": "00-0037594",
+   "name": "Julius Chestnut",
+   "position": "RB",
+   "team": "TEN",
+   "opponent": "LV",
+   "projection": 0.0,
+   "recent_avg": 0.0,
+   "season_avg": 0.0,
+   "games": 11,
+   "last_season_avg": 0.25,
+   "opp_allowed": 19.17,
+   "matchup": "Tough",
+   "proj_v1": 1.3,
+   "opp_rank": 21,
+   "opp_n": 32,
+   "low": 0.0,
+   "high": 3.3,
+   "why": [
+    [
+     "Recent points",
+     -0.14
+    ],
+    [
+     "Recent usage",
+     -2.61
+    ],
+    [
+     "Season so far",
+     -3.3
+    ],
+    [
+     "Last season",
+     -0.89
+    ],
+    [
+     "Teammates and QB",
+     -0.02
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     -0.04
+    ],
+    [
+     "Position",
+     -0.16
+    ]
+   ],
+   "x": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    19.1667,
+    0.0,
+    0.0,
+    0.0,
+    11.0,
+    0.25,
+    1.0,
+    0.0,
+    0.0189,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.0,
+    0.0189,
+    0.2434,
+    0.0,
+    0.0
+   ],
+   "locked": 0.0
+  },
+  {
+   "player_id": "00-0039796",
+   "name": "Rasheen Ali",
+   "position": "RB",
+   "team": "BAL",
+   "opponent": "CLE",
+   "projection": 0.0,
+   "recent_avg": 0.0,
+   "season_avg": 0.24,
+   "games": 10,
+   "last_season_avg": 1.61,
+   "opp_allowed": 23.47,
+   "matchup": "Great",
+   "proj_v1": 1.39,
+   "opp_rank": 8,
+   "opp_n": 32,
+   "low": 0.0,
+   "high": 4.1,
+   "why": [
+    [
+     "Recent points",
+     -0.14
+    ],
+    [
+     "Recent usage",
+     -2.61
+    ],
+    [
+     "Season so far",
+     -3.21
+    ],
+    [
+     "Last season",
+     -0.71
+    ],
+    [
+     "Teammates and QB",
+     0.0
+    ],
+    [
+     "First game back",
+     0.0
+    ],
+    [
+     "Opponent",
+     -0.01
+    ],
+    [
+     "Position",
+     -0.16
+    ]
+   ],
+   "x": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    23.4667,
+    0.24,
+    0.0,
+    0.6,
+    10.0,
+    1.6133,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "av": [
+    0.0,
+    0.0,
+    0.1287,
+    0.0,
+    0.0
+   ],
+   "locked": 0.0
+  },
+  {
+   "player_id": "00-0041397",
+   "name": "Kaden Wetjen",
+   "position": "WR",
+   "team": "PIT",
+   "opponent": "CAR",
+   "projection": 0.0,
+   "recent_avg": 0.0,
+   "season_avg": 0.0,
+   "games": 9,
+   "last_season_avg": null,
+   "opp_allowed": 52.33,
+   "matchup": "Great",
+   "proj_v1": 2.12,
+   "opp_rank": 1,
+   "opp_n": 32,
+   "low": 0.0,
+   "high": 3.8,
+   "why": [
+    [
+     "Recent points",
+     -0.14
+    ],
+    [
+     "Recent usage",
+     -2.61
+    ],
+    [
+     "Season so far",
+     -3.3
+    ],
+    [
+     "Last season",
+     -0.45
+    ],
+    [
+     "Teammates and QB",
+     -0.02
+    ],
+    [
+     "First game back",
+     -0.24
+    ],
+    [
+     "Opponent",
+     0.24
+    ],
+    [
+     "Position",
+     -0.23
+    ]
+   ],
+   "context": [
+    "Roman Wilson (WR) back",
+    "QB Aaron Rodgers out"
+   ],
+   "returning_weeks": 6,
+   "x": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    52.3333,
+    0.0,
+    0.0,
+    0.0,
+    9.0,
+    0.0,
+    0.0,
+    0.0433,
+    0.1585,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "av": [
+    0.0433,
+    0.1585,
+    0.0857,
+    1.0,
+    0.0
+   ],
+   "locked": 0.0
+  },
+  {
    "player_id": "00-0040597",
    "name": "Brennan Presley",
    "position": "WR",
@@ -42151,99 +42327,6 @@
     0.0069,
     0.0,
     0.0192,
-    0.0,
-    0.0
-   ],
-   "locked": 0.0
-  },
-  {
-   "player_id": "00-0038409",
-   "name": "Lew Nichols III",
-   "position": "RB",
-   "team": "PIT",
-   "opponent": "CAR",
-   "projection": 0.0,
-   "recent_avg": 0.1,
-   "season_avg": 0.58,
-   "games": 11,
-   "last_season_avg": 0.0,
-   "opp_allowed": 20.8,
-   "matchup": "Good",
-   "proj_v1": 1.59,
-   "opp_rank": 15,
-   "opp_n": 32,
-   "low": 0.0,
-   "high": 4.0,
-   "why": [
-    [
-     "Recent points",
-     -0.14
-    ],
-    [
-     "Recent usage",
-     -2.48
-    ],
-    [
-     "Season so far",
-     -3.07
-    ],
-    [
-     "Last season",
-     -0.92
-    ],
-    [
-     "Teammates and QB",
-     0.0
-    ],
-    [
-     "First game back",
-     0.0
-    ],
-    [
-     "Opponent",
-     -0.03
-    ],
-    [
-     "Position",
-     -0.16
-    ]
-   ],
-   "x": [
-    0.1,
-    0.0,
-    0.6667,
-    0.0,
-    1.0,
-    0.0,
-    0.0,
-    0.0,
-    1.0,
-    0.0,
-    0.0,
-    20.8,
-    0.5818,
-    0.0909,
-    0.9091,
-    11.0,
-    0.0,
-    1.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "av": [
-    0.0,
-    0.0,
-    0.0,
     0.0,
     0.0
    ],
@@ -42420,7 +42503,7 @@
       "in_window": true,
       "season_use": 0.0159,
       "season_games": 1,
-      "available": false
+      "available": true
      },
      {
       "id": "00-0033307",
@@ -42600,7 +42683,7 @@
       "in_window": true,
       "season_use": 0.0319,
       "season_games": 3,
-      "available": true
+      "available": false
      },
      {
       "id": "00-0040534",
@@ -42762,7 +42845,7 @@
       "in_window": true,
       "season_use": 0.1475,
       "season_games": 14,
-      "available": true
+      "available": false
      },
      {
       "id": "00-0037317",
@@ -42810,7 +42893,7 @@
       "in_window": true,
       "season_use": 0.4033,
       "season_games": 14,
-      "available": true
+      "available": false
      },
      {
       "id": "00-0039917",
@@ -43032,7 +43115,7 @@
       "in_window": true,
       "season_use": 0.0,
       "season_games": 2,
-      "available": false
+      "available": true
      },
      {
       "id": "00-0040870",
@@ -43332,7 +43415,7 @@
       "in_window": true,
       "season_use": 0.0678,
       "season_games": 12,
-      "available": true
+      "available": false
      },
      {
       "id": "00-0033589",
@@ -43344,7 +43427,7 @@
       "in_window": true,
       "season_use": 0.0095,
       "season_games": 7,
-      "available": false
+      "available": true
      },
      {
       "id": "00-0036555",
@@ -44232,7 +44315,7 @@
       "in_window": false,
       "season_use": 0.1188,
       "season_games": 6,
-      "available": false
+      "available": true
      },
      {
       "id": "00-0037247",
@@ -44388,7 +44471,7 @@
       "in_window": true,
       "season_use": 0.0085,
       "season_games": 4,
-      "available": true
+      "available": false
      },
      {
       "id": "00-0040934",
@@ -45660,7 +45743,7 @@
       "in_window": true,
       "season_use": 0.0227,
       "season_games": 11,
-      "available": true
+      "available": false
      },
      {
       "id": "00-0040719",
@@ -46422,7 +46505,7 @@
       "in_window": true,
       "season_use": 0.0864,
       "season_games": 11,
-      "available": true
+      "available": false
      },
      {
       "id": "00-0041550",
@@ -46524,7 +46607,7 @@
       "in_window": true,
       "season_use": 0.086,
       "season_games": 14,
-      "available": true
+      "available": false
      },
      {
       "id": "00-0039338",
@@ -46638,7 +46721,7 @@
       "in_window": true,
       "season_use": 0.0154,
       "season_games": 3,
-      "available": true
+      "available": false
      },
      {
       "id": "00-0037252",
@@ -47118,7 +47201,7 @@
       "in_window": true,
       "season_use": 0.0154,
       "season_games": 4,
-      "available": true
+      "available": false
      },
      {
       "id": "00-0036875",
@@ -47190,7 +47273,7 @@
       "in_window": false,
       "season_use": 0.0823,
       "season_games": 10,
-      "available": true
+      "available": false
      },
      {
       "id": "00-0040131",
@@ -47364,7 +47447,7 @@
       "in_window": true,
       "season_use": 0.0078,
       "season_games": 2,
-      "available": false
+      "available": true
      },
      {
       "id": "00-0038740",
@@ -47376,7 +47459,7 @@
       "in_window": true,
       "season_use": 0.0,
       "season_games": 3,
-      "available": false
+      "available": true
      },
      {
       "id": "00-0038979",
@@ -47448,7 +47531,7 @@
       "in_window": false,
       "season_use": 0.0684,
       "season_games": 11,
-      "available": true
+      "available": false
      },
      {
       "id": "00-0041029",
@@ -47496,7 +47579,7 @@
       "in_window": true,
       "season_use": 0.0147,
       "season_games": 11,
-      "available": true
+      "available": false
      },
      {
       "id": "00-0041326",
@@ -47586,7 +47669,7 @@
       "in_window": true,
       "season_use": 0.0611,
       "season_games": 13,
-      "available": true
+      "available": false
      },
      {
       "id": "00-0037838",
@@ -48252,7 +48335,7 @@
       "in_window": true,
       "season_use": 0.0415,
       "season_games": 7,
-      "available": true
+      "available": false
      },
      {
       "id": "00-0035594",
@@ -48336,7 +48419,7 @@
       "in_window": true,
       "season_use": 0.0835,
       "season_games": 14,
-      "available": true
+      "available": false
      },
      {
       "id": "00-0037228",
@@ -48720,7 +48803,7 @@
       "in_window": true,
       "season_use": 0.1139,
       "season_games": 11,
-      "available": true
+      "available": false
      },
      {
       "id": "00-0032775",
@@ -48780,7 +48863,7 @@
       "in_window": true,
       "season_use": 0.1213,
       "season_games": 10,
-      "available": true
+      "available": false
      },
      {
       "id": "00-0036887",
@@ -48990,7 +49073,7 @@
       "in_window": true,
       "season_use": 0.371,
       "season_games": 13,
-      "available": true
+      "available": false
      },
      {
       "id": "00-0039589",
@@ -49236,7 +49319,7 @@
       "in_window": false,
       "season_use": 0.0189,
       "season_games": 1,
-      "available": false
+      "available": true
      },
      {
       "id": "00-0040522",
@@ -49308,7 +49391,7 @@
       "in_window": true,
       "season_use": 0.132,
       "season_games": 12,
-      "available": true
+      "available": false
      }
     ]
    },
@@ -49578,7 +49661,7 @@
       "in_window": true,
       "season_use": 0.0,
       "season_games": 1,
-      "available": false
+      "available": true
      }
     ]
    }
