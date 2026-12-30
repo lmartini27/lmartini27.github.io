@@ -1,0 +1,449 @@
+{
+ "season": 2026,
+ "week": 17,
+ "h2h": [
+  {
+   "position": "QB",
+   "a": {
+    "player_id": "00-0036971",
+    "name": "Trevor Lawrence",
+    "position": "QB",
+    "team": "JAX",
+    "opponent": "WAS",
+    "projection": 14.25,
+    "low": 4.8,
+    "high": 27.8
+   },
+   "b": {
+    "player_id": "00-0036355",
+    "name": "Justin Herbert",
+    "position": "QB",
+    "team": "LAC",
+    "opponent": "KC",
+    "projection": 17.23,
+    "low": 6.7,
+    "high": 29.1
+   },
+   "model_pick": "b",
+   "model_prob": 0.566,
+   "kickoff": "2027-01-02T21:30:00+00:00",
+   "id": 0
+  },
+  {
+   "position": "QB",
+   "a": {
+    "player_id": "00-0039732",
+    "name": "Bo Nix",
+    "position": "QB",
+    "team": "DEN",
+    "opponent": "NE",
+    "projection": 18.17,
+    "low": 7.3,
+    "high": 27.9
+   },
+   "b": {
+    "player_id": "00-0040676",
+    "name": "Cam Ward",
+    "position": "QB",
+    "team": "TEN",
+    "opponent": "PIT",
+    "projection": 15.6,
+    "low": 5.7,
+    "high": 25.9
+   },
+   "model_pick": "a",
+   "model_prob": 0.569,
+   "kickoff": "2027-01-03T18:00:00+00:00",
+   "id": 1
+  },
+  {
+   "position": "RB",
+   "a": {
+    "player_id": "00-0037248",
+    "name": "James Cook",
+    "position": "RB",
+    "team": "BUF",
+    "opponent": "MIA",
+    "projection": 14.8,
+    "low": 5.7,
+    "high": 28.5
+   },
+   "b": {
+    "player_id": "00-0035700",
+    "name": "Josh Jacobs",
+    "position": "RB",
+    "team": "GB",
+    "opponent": "HOU",
+    "projection": 12.18,
+    "low": 4.0,
+    "high": 25.6
+   },
+   "model_pick": "a",
+   "model_prob": 0.573,
+   "kickoff": "2027-01-03T18:00:00+00:00",
+   "id": 2
+  },
+  {
+   "position": "RB",
+   "a": {
+    "player_id": "00-0036997",
+    "name": "Javonte Williams",
+    "position": "RB",
+    "team": "DAL",
+    "opponent": "NYG",
+    "projection": 12.65,
+    "low": 4.4,
+    "high": 25.3
+   },
+   "b": {
+    "player_id": "00-0036973",
+    "name": "Travis Etienne",
+    "position": "RB",
+    "team": "NO",
+    "opponent": "ATL",
+    "projection": 10.77,
+    "low": 3.5,
+    "high": 21.4
+   },
+   "model_pick": "a",
+   "model_prob": 0.569,
+   "kickoff": "2027-01-03T18:00:00+00:00",
+   "id": 3
+  },
+  {
+   "position": "RB",
+   "a": {
+    "player_id": "00-0038597",
+    "name": "Chase Brown",
+    "position": "RB",
+    "team": "CIN",
+    "opponent": "BAL",
+    "projection": 13.47,
+    "low": 4.7,
+    "high": 27.1
+   },
+   "b": {
+    "player_id": "00-0038134",
+    "name": "Kenneth Walker III",
+    "position": "RB",
+    "team": "KC",
+    "opponent": "LAC",
+    "projection": 16.61,
+    "low": 5.7,
+    "high": 30.8
+   },
+   "model_pick": "b",
+   "model_prob": 0.573,
+   "kickoff": "2027-01-01T01:15:00+00:00",
+   "id": 4
+  },
+  {
+   "position": "WR",
+   "a": {
+    "player_id": "00-0040124",
+    "name": "Tetairoa McMillan",
+    "position": "WR",
+    "team": "CAR",
+    "opponent": "SEA",
+    "projection": 12.85,
+    "low": 3.5,
+    "high": 27.2
+   },
+   "b": {
+    "player_id": "00-0036900",
+    "name": "Ja'Marr Chase",
+    "position": "WR",
+    "team": "CIN",
+    "opponent": "BAL",
+    "projection": 15.54,
+    "low": 4.9,
+    "high": 31.3
+   },
+   "model_pick": "b",
+   "model_prob": 0.57,
+   "kickoff": "2027-01-01T01:15:00+00:00",
+   "id": 5
+  },
+  {
+   "position": "WR",
+   "a": {
+    "player_id": "00-0036410",
+    "name": "Tee Higgins",
+    "position": "WR",
+    "team": "CIN",
+    "opponent": "BAL",
+    "projection": 11.07,
+    "low": 3.2,
+    "high": 23.1
+   },
+   "b": {
+    "player_id": "00-0037239",
+    "name": "Chris Olave",
+    "position": "WR",
+    "team": "NO",
+    "opponent": "ATL",
+    "projection": 13.86,
+    "low": 3.8,
+    "high": 26.9
+   },
+   "model_pick": "b",
+   "model_prob": 0.572,
+   "kickoff": "2027-01-01T01:15:00+00:00",
+   "id": 6
+  },
+  {
+   "position": "WR",
+   "a": {
+    "player_id": "00-0036554",
+    "name": "Nico Collins",
+    "position": "WR",
+    "team": "HOU",
+    "opponent": "GB",
+    "projection": 10.64,
+    "low": 3.1,
+    "high": 23.1
+   },
+   "b": {
+    "player_id": "00-0038124",
+    "name": "Christian Watson",
+    "position": "WR",
+    "team": "GB",
+    "opponent": "HOU",
+    "projection": 13.38,
+    "low": 3.9,
+    "high": 26.5
+   },
+   "model_pick": "b",
+   "model_prob": 0.572,
+   "kickoff": "2027-01-05T01:15:00+00:00",
+   "id": 7
+  },
+  {
+   "position": "TE",
+   "a": {
+    "player_id": "00-0030506",
+    "name": "Travis Kelce",
+    "position": "TE",
+    "team": "KC",
+    "opponent": "LAC",
+    "projection": 11.36,
+    "low": 3.3,
+    "high": 23.0
+   },
+   "b": {
+    "player_id": "00-0037744",
+    "name": "Trey McBride",
+    "position": "TE",
+    "team": "ARI",
+    "opponent": "LV",
+    "projection": 13.63,
+    "low": 4.0,
+    "high": 27.4
+   },
+   "model_pick": "b",
+   "model_prob": 0.569,
+   "kickoff": "2027-01-03T01:00:00+00:00",
+   "id": 8
+  },
+  {
+   "position": "TE",
+   "a": {
+    "player_id": "00-0040126",
+    "name": "Colston Loveland",
+    "position": "TE",
+    "team": "CHI",
+    "opponent": "DET",
+    "projection": 6.89,
+    "low": 1.7,
+    "high": 16.2
+   },
+   "b": {
+    "player_id": "00-0036970",
+    "name": "Kyle Pitts",
+    "position": "TE",
+    "team": "ATL",
+    "opponent": "NO",
+    "projection": 8.43,
+    "low": 2.4,
+    "high": 18.8
+   },
+   "model_pick": "b",
+   "model_prob": 0.567,
+   "kickoff": "2027-01-03T18:00:00+00:00",
+   "id": 9
+  }
+ ],
+ "ou": [
+  {
+   "player": {
+    "player_id": "00-0036555",
+    "name": "Chuba Hubbard",
+    "position": "RB",
+    "team": "CAR",
+    "opponent": "SEA",
+    "projection": 18.67,
+    "low": 6.7,
+    "high": 33.6
+   },
+   "line": 23.5,
+   "model_pick": "under",
+   "model_prob": 0.629,
+   "kickoff": "2027-01-03T18:00:00+00:00",
+   "id": 0
+  },
+  {
+   "player": {
+    "player_id": "00-0037834",
+    "name": "Brock Purdy",
+    "position": "QB",
+    "team": "SF",
+    "opponent": "PHI",
+    "projection": 18.23,
+    "low": 7.1,
+    "high": 29.8
+   },
+   "line": 21.5,
+   "model_pick": "under",
+   "model_prob": 0.613,
+   "kickoff": "2027-01-03T21:25:00+00:00",
+   "id": 1
+  },
+  {
+   "player": {
+    "player_id": "00-0039918",
+    "name": "Caleb Williams",
+    "position": "QB",
+    "team": "CHI",
+    "opponent": "DET",
+    "projection": 18.06,
+    "low": 6.9,
+    "high": 30.1
+   },
+   "line": 16.5,
+   "model_pick": "over",
+   "model_prob": 0.554,
+   "kickoff": "2027-01-03T21:25:00+00:00",
+   "id": 2
+  },
+  {
+   "player": {
+    "player_id": "00-0038543",
+    "name": "Jaxon Smith-Njigba",
+    "position": "WR",
+    "team": "SEA",
+    "opponent": "CAR",
+    "projection": 17.95,
+    "low": 5.8,
+    "high": 34.5
+   },
+   "line": 26.5,
+   "model_pick": "under",
+   "model_prob": 0.708,
+   "kickoff": "2027-01-03T18:00:00+00:00",
+   "id": 3
+  },
+  {
+   "player": {
+    "player_id": "00-0033280",
+    "name": "Christian McCaffrey",
+    "position": "RB",
+    "team": "SF",
+    "opponent": "PHI",
+    "projection": 17.44,
+    "low": 6.2,
+    "high": 33.1
+   },
+   "line": 21.5,
+   "model_pick": "under",
+   "model_prob": 0.604,
+   "kickoff": "2027-01-03T21:25:00+00:00",
+   "id": 4
+  },
+  {
+   "player": {
+    "player_id": "00-0036264",
+    "name": "Jordan Love",
+    "position": "QB",
+    "team": "GB",
+    "opponent": "HOU",
+    "projection": 17.32,
+    "low": 6.7,
+    "high": 28.0
+   },
+   "line": 19.5,
+   "model_pick": "under",
+   "model_prob": 0.583,
+   "kickoff": "2027-01-05T01:15:00+00:00",
+   "id": 5
+  },
+  {
+   "player": {
+    "player_id": "00-0039376",
+    "name": "Spencer Rattler",
+    "position": "QB",
+    "team": "NO",
+    "opponent": "ATL",
+    "projection": 17.14,
+    "low": 6.6,
+    "high": 26.5
+   },
+   "line": 13.5,
+   "model_pick": "over",
+   "model_prob": 0.637,
+   "kickoff": "2027-01-03T18:00:00+00:00",
+   "id": 6
+  },
+  {
+   "player": {
+    "player_id": "00-0040122",
+    "name": "Ashton Jeanty",
+    "position": "RB",
+    "team": "LV",
+    "opponent": "ARI",
+    "projection": 16.78,
+    "low": 5.6,
+    "high": 32.3
+   },
+   "line": 13.5,
+   "model_pick": "over",
+   "model_prob": 0.617,
+   "kickoff": "2027-01-03T21:05:00+00:00",
+   "id": 7
+  },
+  {
+   "player": {
+    "player_id": "00-0036223",
+    "name": "Jonathan Taylor",
+    "position": "RB",
+    "team": "IND",
+    "opponent": "CLE",
+    "projection": 15.45,
+    "low": 5.6,
+    "high": 30.4
+   },
+   "line": 13.5,
+   "model_pick": "over",
+   "model_prob": 0.579,
+   "kickoff": "2027-01-03T18:00:00+00:00",
+   "id": 8
+  },
+  {
+   "player": {
+    "player_id": "00-0035261",
+    "name": "Tony Pollard",
+    "position": "RB",
+    "team": "TEN",
+    "opponent": "PIT",
+    "projection": 15.27,
+    "low": 5.4,
+    "high": 29.4
+   },
+   "line": 13.5,
+   "model_pick": "over",
+   "model_prob": 0.571,
+   "kickoff": "2027-01-03T18:00:00+00:00",
+   "id": 9
+  }
+ ],
+ "graded": false
+}
