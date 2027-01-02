@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 17,
- "updated_at": "2026-12-31T20:28:47+00:00",
+ "updated_at": "2027-01-02T01:49:00+00:00",
  "players": {
   "00-0032965": {
    "status": "Out",
@@ -37,6 +37,102 @@
   },
   "00-0040756": {
    "status": "Out",
+   "injury": "Knee"
+  },
+  "00-0034675": {
+   "status": "Questionable",
+   "injury": "Concussion"
+  },
+  "00-0038570": {
+   "status": "Questionable",
+   "injury": "Knee"
+  },
+  "00-0039893": {
+   "status": "Out",
+   "injury": "Hamstring"
+  },
+  "00-0040146": {
+   "status": "Out",
+   "injury": "Ankle"
+  },
+  "00-0040238": {
+   "status": "Questionable",
+   "injury": "Shoulder"
+  },
+  "00-0040718": {
+   "status": "Questionable",
+   "injury": "Thumb"
+  },
+  "00-0041122": {
+   "status": "Out",
+   "injury": "Oblique"
+  },
+  "00-0036374": {
+   "status": "Questionable",
+   "injury": "Knee"
+  },
+  "00-0039006": {
+   "status": "Out",
+   "injury": "Elbow"
+  },
+  "00-0039894": {
+   "status": "Out",
+   "injury": "Shoulder"
+  },
+  "00-0040748": {
+   "status": "Out",
+   "injury": "Knee"
+  },
+  "00-0041497": {
+   "status": "Out",
+   "injury": "Shoulder"
+  },
+  "00-0041501": {
+   "status": "Questionable",
+   "injury": "Ankle"
+  },
+  "00-0037320": {
+   "status": "Questionable",
+   "injury": "Groin"
+  },
+  "00-0038553": {
+   "status": "Out",
+   "injury": "Knee"
+  },
+  "00-0040727": {
+   "status": "Questionable",
+   "injury": "Back"
+  },
+  "00-0041387": {
+   "status": "Out",
+   "injury": "Knee"
+  },
+  "00-0031588": {
+   "status": "Questionable",
+   "injury": "Illness"
+  },
+  "00-0033082": {
+   "status": "Questionable",
+   "injury": "Elbow"
+  },
+  "00-0035279": {
+   "status": "Questionable",
+   "injury": "Calf"
+  },
+  "00-0037742": {
+   "status": "Out",
+   "injury": "Quadricep"
+  },
+  "00-0038100": {
+   "status": "Out",
+   "injury": "Hamstring"
+  },
+  "00-0039149": {
+   "status": "Out",
+   "injury": "Groin"
+  },
+  "00-0039913": {
+   "status": "Questionable",
    "injury": "Knee"
   },
   "00-0030070": {
@@ -212,6 +308,10 @@
    "injury": ""
   },
   "00-0034987": {
+   "status": "IR",
+   "injury": ""
+  },
+  "00-0034993": {
    "status": "IR",
    "injury": ""
   },
@@ -595,10 +695,6 @@
    "status": "IR",
    "injury": ""
   },
-  "00-0037320": {
-   "status": "IR",
-   "injury": ""
-  },
   "00-0037327": {
    "status": "IR",
    "injury": ""
@@ -632,6 +728,10 @@
    "injury": ""
   },
   "00-0037664": {
+   "status": "IR",
+   "injury": ""
+  },
+  "00-0037757": {
    "status": "IR",
    "injury": ""
   },
@@ -724,6 +824,10 @@
    "injury": ""
   },
   "00-0038540": {
+   "status": "IR",
+   "injury": ""
+  },
+  "00-0038547": {
    "status": "IR",
    "injury": ""
   },
@@ -828,6 +932,10 @@
    "injury": ""
   },
   "00-0039059": {
+   "status": "IR",
+   "injury": ""
+  },
+  "00-0039062": {
    "status": "IR",
    "injury": ""
   },
@@ -1088,6 +1196,10 @@
    "injury": ""
   },
   "00-0039936": {
+   "status": "IR",
+   "injury": ""
+  },
+  "00-0040008": {
    "status": "IR",
    "injury": ""
   },
@@ -1383,10 +1495,6 @@
    "status": "IR",
    "injury": ""
   },
-  "00-0041122": {
-   "status": "IR",
-   "injury": ""
-  },
   "00-0041127": {
    "status": "IR",
    "injury": ""
@@ -1440,10 +1548,6 @@
    "injury": ""
   },
   "00-0041381": {
-   "status": "IR",
-   "injury": ""
-  },
-  "00-0041387": {
    "status": "IR",
    "injury": ""
   },
